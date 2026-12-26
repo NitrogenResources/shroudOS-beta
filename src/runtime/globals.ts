@@ -17,8 +17,10 @@ export type BufferLike = Uint8Array & {
   writeUInt8(value: number, offset?: number): number;
   writeInt8(value: number, offset?: number): number;
   writeUInt16LE(value: number, offset?: number): number;
+  writeUInt16BE(value: number, offset?: number): number;
   writeInt16LE(value: number, offset?: number): number;
   writeUInt32LE(value: number, offset?: number): number;
+  writeUInt32BE(value: number, offset?: number): number;
   writeInt32LE(value: number, offset?: number): number;
   writeFloatLE(value: number, offset?: number): number;
   slice(start?: number, end?: number): BufferLike;
@@ -166,12 +168,20 @@ export function wrapBuffer(u8: Uint8Array): BufferLike {
       getDV(this).setUint16(offset, value, true);
       return offset + 2;
     },
+    writeUInt16BE(this: Uint8Array, value: number, offset = 0) {
+      getDV(this).setUint16(offset, value, false);
+      return offset + 2;
+    },
     writeInt16LE(this: Uint8Array, value: number, offset = 0) {
       getDV(this).setInt16(offset, value, true);
       return offset + 2;
     },
     writeUInt32LE(this: Uint8Array, value: number, offset = 0) {
       getDV(this).setUint32(offset, value, true);
+      return offset + 4;
+    },
+    writeUInt32BE(this: Uint8Array, value: number, offset = 0) {
+      getDV(this).setUint32(offset, value, false);
       return offset + 4;
     },
     writeInt32LE(this: Uint8Array, value: number, offset = 0) {
@@ -278,38 +288,55 @@ export function installBrowserGlobals(): void {
 
   const listeners = new Map<string, Set<(...args: unknown[]) => void>>();
 
-  if (!g.process) {
-    g.process = {
-      env: {},
-      version: 'v22.0.0-web',
-      platform: 'browser',
-      arch: 'wasm',
-      pid: 1,
-      cwd: () => '/',
-      exit: (code = 0) => {
-        window.dispatchEvent(new CustomEvent('shroudos:exit', { detail: { code } }));
-      },
-      on: (event: string, fn: (...args: unknown[]) => void) => {
-        let set = listeners.get(event);
-        if (!set) {
-          set = new Set();
-          listeners.set(event, set);
-        }
-        set.add(fn);
-      },
-      off: (event: string, fn: (...args: unknown[]) => void) => {
-        listeners.get(event)?.delete(fn);
-      },
-      removeListener: (event: string, fn: (...args: unknown[]) => void) => {
-        listeners.get(event)?.delete(fn);
-      },
-      nextTick: (fn: (...args: unknown[]) => void, ...args: unknown[]) => {
-        queueMicrotask(() => fn(...args));
-      },
-      stdout: { write: () => true, isTTY: false },
-      stderr: { write: () => true, isTTY: false },
-    };
-  }
+  const existingProc = (g.process && typeof g.process === 'object' ? g.process : {}) as Record<string, unknown>;
+  const procPatch: Record<string, unknown> = {
+    env: existingProc.env && typeof existingProc.env === 'object' ? existingProc.env : {},
+    argv: Array.isArray(existingProc.argv) ? existingProc.argv : ['/shroudos'],
+    execPath: typeof existingProc.execPath === 'string' ? existingProc.execPath : '/shroudos',
+    version: typeof existingProc.version === 'string' ? existingProc.version : 'v22.0.0-web',
+    platform: typeof existingProc.platform === 'string' ? existingProc.platform : 'browser',
+    arch: typeof existingProc.arch === 'string' ? existingProc.arch : 'wasm',
+    pid: typeof existingProc.pid === 'number' ? existingProc.pid : 1,
+    cwd: typeof existingProc.cwd === 'function' ? existingProc.cwd : () => '/',
+    exit:
+      typeof existingProc.exit === 'function'
+        ? existingProc.exit
+        : (code = 0) => {
+            window.dispatchEvent(new CustomEvent('shroudos:exit', { detail: { code } }));
+          },
+    on:
+      typeof existingProc.on === 'function'
+        ? existingProc.on
+        : (event: string, fn: (...args: unknown[]) => void) => {
+            let set = listeners.get(event);
+            if (!set) {
+              set = new Set();
+              listeners.set(event, set);
+            }
+            set.add(fn);
+          },
+    off:
+      typeof existingProc.off === 'function'
+        ? existingProc.off
+        : (event: string, fn: (...args: unknown[]) => void) => {
+            listeners.get(event)?.delete(fn);
+          },
+    removeListener:
+      typeof existingProc.removeListener === 'function'
+        ? existingProc.removeListener
+        : (event: string, fn: (...args: unknown[]) => void) => {
+            listeners.get(event)?.delete(fn);
+          },
+    nextTick:
+      typeof existingProc.nextTick === 'function'
+        ? existingProc.nextTick
+        : (fn: (...args: unknown[]) => void, ...args: unknown[]) => {
+            queueMicrotask(() => fn(...args));
+          },
+    stdout: existingProc.stdout ?? { write: () => true, isTTY: false },
+    stderr: existingProc.stderr ?? { write: () => true, isTTY: false },
+  };
+  g.process = Object.assign(existingProc, procPatch);
 
   // Pace setImmediate via requestAnimationFrame so the engine loop naturally vsyncs cleanly in browsers.
   let nextImmediateId = 1;
