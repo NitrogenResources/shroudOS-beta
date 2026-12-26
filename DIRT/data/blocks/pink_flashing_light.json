@@ -1,0 +1,51 @@
+{
+  "id": "pink_flashing_light",
+  "numericId": 102,
+  "name": "PINK FLASHING LIGHT",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "dropSelf": false,
+  "emissive": true,
+  "flashing": true,
+  "lightLevel": 0.9,
+  "lightColor": [
+    1,
+    0.06,
+    0.76
+  ],
+  "ambient_sound": "light_buzz",
+  "ambient_particle": "fluorescent_mote",
+  "ambient_interval": 4.2,
+  "offTexture": "pink_flashing_light_off.png",
+  "faces": {
+    "all": {
+      "color": [
+        1,
+        0.28,
+        0.8
+      ],
+      "texture": "pink_flashing_light_on.png"
+    },
+    "off": {
+      "color": [
+        0.24,
+        0.08,
+        0.2
+      ],
+      "texture": "pink_flashing_light_off.png"
+    }
+  },
+  "sounds": {
+    "break": "glass_break",
+    "place": "glass_place",
+    "step": "glass_step"
+  },
+  "acousticReflectance": 0.66,
+  "emitOffset": [
+    0,
+    -0.48,
+    0
+  ],
+  "minToolTier": 1
+}

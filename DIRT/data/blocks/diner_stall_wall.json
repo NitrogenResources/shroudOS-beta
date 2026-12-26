@@ -1,0 +1,26 @@
+{
+  "id": "diner_stall_wall",
+  "numericId": 138,
+  "name": "STALL PANEL",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "minToolTier": 2,
+  "breakTime": 1.6,
+  "faces": {
+    "all": {
+      "color": [
+        0.46,
+        0.46,
+        0.48
+      ],
+      "texture": "diner_stall_wall.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "acousticReflectance": 0.72
+}

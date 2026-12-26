@@ -1,0 +1,6 @@
+{
+  "name": "shroudOS",
+  "description": "1993 analog horror exploration game built on shroudOS. Installable PWA playable fullscreen on PC and mobile with full offline support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

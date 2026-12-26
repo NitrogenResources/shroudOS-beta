@@ -1,0 +1,101 @@
+{
+  "id": "car_wheel",
+  "numericId": 160,
+  "name": "CAR WHEEL",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "model": "car_wheel.geo.json",
+  "directional": true,
+  "components": {
+    "light_passthrough": true
+  },
+  "collisionBox": [
+    [
+      0.2,
+      0,
+      0.1,
+      0.8,
+      0.72,
+      0.9
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.18,
+      0,
+      0.08,
+      0.82,
+      0.75,
+      0.92
+    ]
+  ],
+  "collisionBoxStates": {
+    "flat": [
+      [
+        0.15625,
+        0,
+        0.125,
+        0.84375,
+        0.5,
+        0.875
+      ]
+    ],
+    "ceiling": [
+      [
+        0.15625,
+        0.5,
+        0.125,
+        0.84375,
+        1.0,
+        0.875
+      ]
+    ]
+  },
+  "selectionBoxStates": {
+    "flat": [
+      [
+        0.14,
+        0,
+        0.1,
+        0.86,
+        0.52,
+        0.9
+      ]
+    ],
+    "ceiling": [
+      [
+        0.14,
+        0.48,
+        0.1,
+        0.86,
+        1.0,
+        0.9
+      ]
+    ]
+  },
+  "breakTime": 1.2,
+  "defaultBreakTime": 1.6,
+  "maxStack": 32,
+  "faces": {
+    "all": {
+      "color": [
+        0.16,
+        0.17,
+        0.18
+      ],
+      "texture": "car_wheel.png"
+    }
+  },
+  "sounds": {
+    "break": "cloth_break",
+    "place": "cloth_place",
+    "step": "cloth_step"
+  },
+  "acousticReflectance": 0.65,
+  "placement": {
+    "faceTowardPlayer": true,
+    "allowFlat": true,
+    "flatAxis": "x"
+  }
+}

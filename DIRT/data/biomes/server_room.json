@@ -1,0 +1,65 @@
+{
+  "id": "server_room",
+  "name": "Facility // Server Room",
+  "dimension": "main",
+  "builtin": true,
+  "enabled": true,
+  "floorBlock": "concrete",
+  "wallBlock": "concrete",
+  "ceilingBlock": "power_ceiling",
+  "lightBlock": "flashing_light",
+  "pillarBlock": "bricks",
+  "trimBlock": "pipe",
+  "ceilingHeight": 7,
+  "corridorScale": 20,
+  "corridorWidth": 4,
+  "wallDensity": 0.4,
+  "roomChance": 1,
+  "pillarDensity": 0.3,
+  "voidChance": 0,
+  "lightSpacing": 6,
+  "propDensity": 0.8,
+  "waterLevel": 0,
+  "regionScale": 0.01,
+  "spawnThreshold": 0.6,
+  "outdoor": false,
+  "ambientColor": [
+    0.14,
+    0.17,
+    0.16
+  ],
+  "fogColor": [
+    0.015,
+    0.025,
+    0.02
+  ],
+  "ambientMinGap": 4,
+  "ambientMaxGap": 13,
+  "ambientVolMin": 0.35,
+  "ambientVolMax": 0.55,
+  "includeInDreamAmalgam": true,
+  "dreamTechFragment": true,
+  "wallText": {
+    "enabled": true,
+    "messages": [
+      "> LOC.PING",
+      "> CACHE.DROP",
+      "> THREAT.MUTE"
+    ]
+  },
+  "surroundingPalette": {
+    "wall": "yellow_wall",
+    "floor": "yellow_floor"
+  },
+  "runPalette": {
+    "floor": "concrete",
+    "wall": "server_rack",
+    "ceiling": "power_ceiling",
+    "trim": "bricks",
+    "propHurdle": "hazard_stripe",
+    "propTall": "server_rack",
+    "propAccent": "server_rack",
+    "outdoor": false
+  },
+  "notes": "Encrypted 20x20 facility holding Floppy Consoles and dense Server Racks."
+}

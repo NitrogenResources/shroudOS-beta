@@ -1,0 +1,22 @@
+{
+  "id": "arcade_complex",
+  "kind": "procedural",
+  "size": [52, 8, 52],
+  "palette": {
+    "F": { "id": "arcade_floor", "meta": 0 },
+    "W": { "id": "arcade_wall", "meta": 0 },
+    "C": { "id": "arcade_ceiling", "meta": 0 },
+    "T": { "id": "arcade_trim", "meta": 0 },
+    "M": { "id": "arcade_machine", "meta": 0 },
+    "V": { "id": "vending_machine", "meta": 0 },
+    "H": { "id": "chest", "meta": 0 }
+  },
+  "blocks": [],
+  "placement": { "enabled": false, "biomes": ["arcade"], "dimension": "substructure" },
+  "proceduralConfig": {
+    "cellSize": 576,
+    "lootTableId": "arcade_chest",
+    "prizeCounterStructure": "arcade_prize_counter",
+    "cabinetIslandStructure": "arcade_cabinet_island"
+  }
+}

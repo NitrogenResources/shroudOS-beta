@@ -1,0 +1,87 @@
+{
+  "id": "binary_terminal",
+  "numericId": 144,
+  "name": "KERNEL TERMINAL",
+  "solid": true,
+  "opaque": false,
+  "shape": "control_panel",
+  "components": {
+    "light_passthrough": true,
+    "procedural_shape": true,
+    "console_screen": true,
+    "active_on_texture": true,
+    "box_icon": true
+  },
+  "directional": true,
+  "indestructible": true,
+  "breakTime": 999999,
+  "defaultBreakTime": 999999,
+  "dropSelf": false,
+  "emissive": true,
+  "lightLevel": 0.72,
+  "lightColor": [
+    0.14,
+    0.96,
+    0.42
+  ],
+  "collisionBox": [
+    [
+      0.04,
+      0,
+      0.08,
+      0.96,
+      0.96,
+      0.92
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.04,
+      0,
+      0.08,
+      0.96,
+      0.96,
+      0.92
+    ]
+  ],
+  "ambient_sound": "workstation_hum",
+  "ambient_sound_interval": 5.5,
+  "maxStack": 16,
+  "faces": {
+    "all": {
+      "color": [
+        0.05,
+        0.08,
+        0.06
+      ],
+      "texture": "binary_terminal.png"
+    },
+    "front": {
+      "color": [
+        0.12,
+        0.88,
+        0.36
+      ],
+      "texture": "binary_terminal_front.png"
+    },
+    "on": {
+      "color": [
+        0.96,
+        0.22,
+        0.24
+      ],
+      "texture": "binary_terminal_on.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "acousticReflectance": 0.68,
+  "interact": {
+    "type": "open_ui",
+    "ui": "binary_terminal",
+    "hudAction": "use"
+  }
+}

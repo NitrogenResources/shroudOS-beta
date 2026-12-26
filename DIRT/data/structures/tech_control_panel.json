@@ -1,0 +1,19 @@
+{
+  "id": "tech_control_panel",
+  "kind": "procedural",
+  "size": [22, 9, 22],
+  "palette": {
+    "F": { "id": "concrete", "meta": 0 },
+    "W": { "id": "concrete", "meta": 0 },
+    "C": { "id": "power_ceiling", "meta": 0 },
+    "P": { "id": "control_panel", "meta": 0 },
+    "M": { "id": "control_monitor", "meta": 0 }
+  },
+  "blocks": [],
+  "placement": { "enabled": false, "biomes": ["control_panel"], "dimension": "main" },
+  "proceduralConfig": {
+    "cellSize": 560,
+    "ceilY": 11,
+    "commandHubStructure": "control_command_hub"
+  }
+}

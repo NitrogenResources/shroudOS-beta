@@ -1,0 +1,57 @@
+{
+  "id": "dream",
+  "name": "REM POCKET // THE AMALGAM",
+  "builtin": true,
+  "baseDimension": "dream",
+  "parentDimension": "dream",
+  "isDefaultVariant": true,
+  "variantPriority": 0,
+  "doorRanges": [
+    {
+      "min": 901,
+      "max": 999
+    }
+  ],
+  "halfExtent": 250,
+  "defaultBiome": "dream",
+  "outdoor": false,
+  "lightsOutEnabled": false,
+  "rainEnabled": false,
+  "ephemeral": true,
+  "persistChunks": false,
+  "persistentWaypoints": false,
+  "allowProceduralWallText": false,
+  "biomeGlitchEnabled": false,
+  "franticLights": false,
+  "topCapY": 24,
+  "voidThreshold": 1.5,
+  "voidBehavior": "wake",
+  "mobSpawnTimer": 0.95,
+  "mobDespawnDist": 68,
+  "disableLightReaction": false,
+  "maxBlockEntityDist": null,
+  "ambientBiomeOverride": null,
+  "allowedLightBlocks": null,
+  "multiplayerSynced": false,
+  "defaultSpawn": {
+    "x": 0.5,
+    "y": 4,
+    "z": 112.5
+  },
+  "castleBedPos": {
+    "x": 0.5,
+    "y": 4.5,
+    "z": -14.5
+  },
+  "fogColor": [
+    0.72,
+    0.18,
+    0.56
+  ],
+  "ambientColor": [
+    0.52,
+    0.28,
+    0.48
+  ],
+  "notes": "Bounded 500x500 astral castle over void abyss. Entered via REM sleep."
+}

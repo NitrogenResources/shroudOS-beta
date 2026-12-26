@@ -1,0 +1,56 @@
+{
+  "id": "power_pole",
+  "numericId": 158,
+  "name": "UTILITY POLE",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "model": "power_pole.geo.json",
+  "directional": true,
+  "components": {
+    "light_passthrough": true
+  },
+  "collisionBox": [
+    [
+      0.34,
+      0,
+      0.34,
+      0.66,
+      1,
+      0.66
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.25,
+      0,
+      0.25,
+      0.75,
+      1,
+      0.75
+    ]
+  ],
+  "tool": "axe",
+  "breakTime": 1.4,
+  "defaultBreakTime": 2,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.36,
+        0.28,
+        0.21
+      ],
+      "texture": "power_pole.png"
+    }
+  },
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "wood_step"
+  },
+  "acousticReflectance": 0.62,
+  "placement": {
+    "faceTowardPlayer": true
+  }
+}

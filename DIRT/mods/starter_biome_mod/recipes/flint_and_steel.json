@@ -1,0 +1,11 @@
+{
+  "type": "velum:crafting_shapeless",
+  "ingredients": [
+    "iron_ingot",
+    "flint"
+  ],
+  "result": {
+    "item": "flint_and_steel",
+    "count": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "parking_line",
+  "numericId": 177,
+  "name": "PARKING LINE",
+  "solid": true,
+  "shape": "cube",
+  "directional": true,
+  "rotateTopUV": true,
+  "tool": "pickaxe",
+  "breakTime": 2.4,
+  "defaultBreakTime": 2.8,
+  "maxStack": 64,
+  "faces": {
+    "top": {
+      "color": [0.16, 0.17, 0.19],
+      "texture": "parking_line_top.png"
+    },
+    "bottom": {
+      "color": [0.16, 0.17, 0.19],
+      "texture": "asphalt.png"
+    },
+    "side": {
+      "color": [0.16, 0.17, 0.19],
+      "texture": "asphalt.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.84,
+  "minToolTier": 2
+}

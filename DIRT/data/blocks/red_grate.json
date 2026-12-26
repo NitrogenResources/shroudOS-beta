@@ -1,0 +1,33 @@
+{
+  "id": "red_grate",
+  "name": "SECTOR GRATE",
+  "solid": true,
+  "opaque": false,
+  "cullSameNeighbor": true,
+  "shape": "cube",
+  "components": {
+    "light_passthrough": true
+  },
+  "tool": "pickaxe",
+  "breakTime": 1.2,
+  "defaultBreakTime": 2.4,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.72,
+        0.54,
+        0.56
+      ],
+      "texture": "red_grate.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "acousticSemiTransparent": true,
+  "acousticReflectance": 0.62,
+  "minToolTier": 2
+}

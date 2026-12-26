@@ -1,0 +1,98 @@
+{
+  "id": "power_calibrator",
+  "numericId": 69,
+  "name": "POWER CALIBRATOR",
+  "solid": true,
+  "opaque": false,
+  "shape": "power_calibrator",
+  "components": {
+    "light_passthrough": true,
+    "procedural_shape": true,
+    "console_screen": true,
+    "active_on_texture": true,
+    "box_icon": true
+  },
+  "directional": true,
+  "indestructible": true,
+  "breakTime": 999999,
+  "defaultBreakTime": 999999,
+  "dropSelf": false,
+  "emissive": true,
+  "lightLevel": 0.5,
+  "lightColor": [
+    0.22,
+    0.96,
+    0.44
+  ],
+  "collisionBox": [
+    [
+      0.04,
+      0,
+      0.06,
+      0.96,
+      0.96,
+      0.94
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.04,
+      0,
+      0.06,
+      0.96,
+      0.96,
+      0.94
+    ]
+  ],
+  "ambient_particle": "electrical_spark",
+  "ambient_interval": 4.2,
+  "ambient_sound": "workstation_hum",
+  "ambient_sound_interval": 5,
+  "maxStack": 16,
+  "faces": {
+    "all": {
+      "color": [
+        0.18,
+        0.24,
+        0.2
+      ],
+      "texture": "console_side.png"
+    },
+    "front": {
+      "color": [
+        0.2,
+        0.38,
+        0.24
+      ],
+      "texture": "power_calibrator_front.png"
+    },
+    "on": {
+      "color": [
+        0.22,
+        0.54,
+        0.3
+      ],
+      "texture": "power_calibrator_on.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "model": "power_calibrator.geo.json",
+  "acousticReflectance": 0.66,
+  "emitOffset": [
+    0,
+    -0.48,
+    0
+  ],
+  "interact": {
+    "type": "open_ui",
+    "ui": "power_calibrator",
+    "hudAction": "use"
+  },
+  "placement": {
+    "faceTowardPlayer": true
+  }
+}

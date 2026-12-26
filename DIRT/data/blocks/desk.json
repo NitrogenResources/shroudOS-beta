@@ -1,0 +1,72 @@
+{
+  "id": "desk",
+  "numericId": 18,
+  "name": "DESK",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "components": {
+    "light_passthrough": true
+  },
+  "model": "desk.geo.json",
+  "directional": true,
+  "collisionBox": [
+    [
+      0,
+      0.8125,
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      0.0625,
+      0,
+      0.0625,
+      0.9375,
+      0.8125,
+      0.9375
+    ]
+  ],
+  "selectionBox": [
+    [
+      0,
+      0.8125,
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      0.0625,
+      0,
+      0.0625,
+      0.9375,
+      0.8125,
+      0.9375
+    ]
+  ],
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.68,
+        0.5,
+        0.3
+      ],
+      "texture": "desk.png"
+    }
+  },
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "wood_step"
+  },
+  "acousticSemiTransparent": true,
+  "acousticReflectance": 0.66,
+  "emitOffset": [
+    0,
+    -0.02,
+    0
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "velum:crafting_shaped",
+  "pattern": [
+    "P",
+    "P"
+  ],
+  "key": {
+    "P": [
+      "oak_planks",
+      "pine_planks"
+    ]
+  },
+  "result": {
+    "item": "stick",
+    "count": 4
+  }
+}

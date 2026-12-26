@@ -1,0 +1,52 @@
+{
+  "id": "paper_note",
+  "numericId": 170,
+  "name": "PAPER NOTE",
+  "solid": false,
+  "opaque": false,
+  "shape": "model",
+  "model": "paper_note.geo.json",
+  "components": {
+    "light_passthrough": true,
+    "lore_note": "paper_note"
+  },
+  "directional": true,
+  "iconFacing": 0,
+  "breakTime": 0.15,
+  "maxStack": 64,
+  "selectionBox": [
+    0.18,
+    0.0,
+    0.1,
+    0.82,
+    0.08,
+    0.9
+  ],
+  "faces": {
+    "all": {
+      "color": [
+        0.91,
+        0.85,
+        0.72
+      ],
+      "texture": "paper_note.png"
+    }
+  },
+  "sounds": {
+    "break": "cloth_break",
+    "place": "cloth_place",
+    "step": "cloth_step"
+  },
+  "itemTexture": "paper_note.png",
+  "useAction": "read_lore_note",
+  "hudUseAction": "read",
+  "acousticReflectance": 0.18,
+  "placement": {
+    "faceTowardPlayer": true
+  },
+  "interact": {
+    "type": "read_lore_note",
+    "docType": "paper_note",
+    "hudAction": "read"
+  }
+}

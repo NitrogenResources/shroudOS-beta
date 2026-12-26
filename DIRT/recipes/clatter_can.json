@@ -1,0 +1,15 @@
+{
+  "type": "velum:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "empty_can"
+    },
+    {
+      "item": "stone_shard"
+    }
+  ],
+  "result": {
+    "item": "clatter_can",
+    "count": 1
+  }
+}

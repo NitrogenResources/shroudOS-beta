@@ -1,0 +1,34 @@
+{
+  "id": "office_cubicle_pod",
+  "size": [5, 2, 4],
+  "palette": {
+    "W": { "id": "cubicle_wall", "meta": 0 },
+    "D": { "id": "desk", "meta": 2 },
+    "M": { "id": "computer", "meta": 2 },
+    "C": { "id": "chair", "meta": 0 },
+    "F": { "id": "filing_cabinet", "meta": 2 }
+  },
+  "blocks": [
+    { "pos": [0, 0, 0], "key": "W" },
+    { "pos": [1, 0, 0], "key": "W" },
+    { "pos": [2, 0, 0], "key": "W" },
+    { "pos": [3, 0, 0], "key": "W" },
+    { "pos": [4, 0, 0], "key": "W" },
+    { "pos": [0, 0, 1], "key": "W" },
+    { "pos": [4, 0, 1], "key": "W" },
+    { "pos": [0, 0, 2], "key": "W" },
+    { "pos": [4, 0, 2], "key": "W" },
+    { "pos": [0, 0, 3], "key": "W" },
+    { "pos": [1, 0, 3], "key": "W" },
+    { "pos": [4, 0, 3], "key": "W" },
+    { "pos": [0, 1, 0], "key": "W" },
+    { "pos": [4, 1, 0], "key": "W" },
+    { "pos": [0, 1, 3], "key": "W" },
+    { "pos": [4, 1, 3], "key": "W" },
+    { "pos": [1, 0, 1], "key": "D" },
+    { "pos": [2, 0, 1], "key": "D" },
+    { "pos": [2, 1, 1], "key": "M" },
+    { "pos": [2, 0, 2], "key": "C" },
+    { "pos": [3, 0, 1], "key": "F" }
+  ]
+}

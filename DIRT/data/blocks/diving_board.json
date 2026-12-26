@@ -1,0 +1,56 @@
+{
+  "id": "diving_board",
+  "numericId": 110,
+  "name": "DIVING BOARD",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "components": {
+    "light_passthrough": true
+  },
+  "model": "diving_board.geo.json",
+  "directional": true,
+  "collisionBox": [
+    [
+      0.1875,
+      0,
+      0.03125,
+      0.8125,
+      0.5,
+      1
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.125,
+      0,
+      0.03125,
+      0.875,
+      0.6875,
+      1
+    ]
+  ],
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.85,
+        0.9,
+        0.94
+      ],
+      "texture": "diving_board.png"
+    }
+  },
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "wood_step"
+  },
+  "acousticSemiTransparent": true,
+  "acousticReflectance": 0.72,
+  "emitOffset": [
+    0,
+    -0.02,
+    0
+  ]
+}

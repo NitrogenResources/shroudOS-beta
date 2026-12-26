@@ -1,0 +1,17 @@
+{
+  "type": "velum:crafting_shaped",
+  "pattern": [
+    "MMM",
+    "M M",
+    "M M"
+  ],
+  "key": {
+    "M": {
+      "item": "metal_scraps"
+    }
+  },
+  "result": {
+    "item": "scrap_legs",
+    "count": 1
+  }
+}

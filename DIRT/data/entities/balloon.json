@@ -1,0 +1,51 @@
+{
+  "id": "balloon",
+  "name": "BALLOON",
+  "hostile": false,
+  "passive": true,
+  "floating": true,
+  "popsOnHit": true,
+  "provokesGroup": "partygoer",
+  "provokeRadius": 24,
+  "maxHealth": 1,
+  "speed": 1.35,
+  "hitbox": { "width": 0.65, "height": 1.45 },
+  "lookReaction": {
+    "behavior": "none"
+  },
+  "lightReaction": {
+    "behavior": "none"
+  },
+  "spawnRules": {
+    "biomes": ["party", "sky_islands"],
+    "maxCount": 12,
+    "minDistFromPlayer": 6,
+    "maxDistFromPlayer": 44,
+    "minDistFromSpawn": 14,
+    "maxLightLevel": 1.0,
+    "biomeOverrides": {
+      "party": {
+        "maxCount": 16,
+        "minDistFromPlayer": 6,
+        "maxDistFromPlayer": 44,
+        "attempts": 12,
+        "maxSpawnsPerTick": 2
+      }
+    }
+  },
+  "lootTable": [],
+  "model": "balloon.geo.json",
+  "animation": "balloon.animation.json",
+  "texture": "balloon.png",
+  "animations": {
+    "idle": "animation.balloon.idle",
+    "walk": "animation.balloon.idle",
+    "death": "animation.balloon.death"
+  },
+  "sounds": {
+    "hurt": "balloon_pop",
+    "death": "balloon_pop"
+  },
+  "deathParticle": "confetti_explosion",
+  "deathParticleYOffset": 1.55
+}

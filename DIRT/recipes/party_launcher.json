@@ -1,0 +1,26 @@
+{
+  "type": "velum:crafting_shaped",
+  "pattern": [
+    "MTM",
+    "MWM",
+    " I "
+  ],
+  "key": {
+    "M": {
+      "item": "metal_scraps"
+    },
+    "W": {
+      "item": "wires"
+    },
+    "T": {
+      "item": "launcher_tube"
+    },
+    "I": {
+      "item": "confetti_igniter"
+    }
+  },
+  "result": {
+    "item": "party_launcher",
+    "count": 1
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "red_suburb_lamp_post",
+  "numericId": 147,
+  "name": "RED SUBURBAN LAMP POST",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "components": {
+    "light_passthrough": true
+  },
+  "directional": true,
+  "collisionBox": [
+    0.375,
+    0,
+    0.375,
+    0.625,
+    1,
+    0.625
+  ],
+  "selectionBox": [
+    0.375,
+    0,
+    0.375,
+    0.625,
+    1,
+    0.625
+  ],
+  "lightLevel": 0.86,
+  "lightColor": [
+    1.0,
+    0.16,
+    0.14
+  ],
+  "lightTopOnly": true,
+  "lightsOutOff": true,
+  "tool": "pickaxe",
+  "breakTime": 0.9,
+  "defaultBreakTime": 1.6,
+  "maxStack": 64,
+  "color": [
+    0.42,
+    0.24,
+    0.2
+  ],
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "entityRender": true,
+  "topEntityOnly": true,
+  "entityTexture": "red_suburb_lamp_post.png",
+  "model": "suburb_lamp_post.geo.json",
+  "shaftModel": "suburb_lamp_post_post.geo.json",
+  "shaftTexture": "red_suburb_lamp_post_post.png",
+  "acousticSemiTransparent": true,
+  "acousticReflectance": 0.72,
+  "placement": {
+    "faceTowardPlayer": true
+  },
+  "minToolTier": 1
+}

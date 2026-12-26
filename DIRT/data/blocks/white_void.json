@@ -1,0 +1,26 @@
+{
+  "id": "white_void",
+  "numericId": 116,
+  "name": "WHT VOID",
+  "solid": true,
+  "opaque": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "dropSelf": false,
+  "indestructible": true,
+  "emissive": true,
+  "forceFullLight": true,
+  "lightLevel": 0,
+  "faces": {
+    "all": {
+      "color": [1.0, 1.0, 1.0],
+      "texture": "white_void.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.95
+}

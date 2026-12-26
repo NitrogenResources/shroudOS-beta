@@ -1,0 +1,15 @@
+{
+  "type": "velum:crafting_shaped",
+  "pattern": [
+    "M M",
+    "MMM",
+    "MMM"
+  ],
+  "key": {
+    "M": "iron_ingot"
+  },
+  "result": {
+    "item": "iron_chestplate",
+    "count": 1
+  }
+}

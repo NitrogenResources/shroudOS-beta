@@ -1,0 +1,109 @@
+{
+  "id": "recluse",
+  "name": "RECLUSE",
+  "damage_particle": "blood",
+  "hostile": true,
+  "canClimb": true,
+  "maxHealth": 22,
+  "speed": 3.2,
+  "chaseSpeed": 6.4,
+  "hitbox": {
+    "width": 0.92,
+    "height": 0.78
+  },
+  "senseMode": "spider_ambush",
+  "trackThroughWalls": true,
+  "visionFovDot": 0.15,
+  "bumpDetectRange": 2.1,
+  "loseSightTime": 7.0,
+  "aggroRange": 30,
+  "leashRange": 44,
+  "attack": {
+    "damage": 5,
+    "range": 1.9,
+    "cooldown": 1.15,
+    "knockback": 5.2
+  },
+  "lunge": {
+    "minRange": 2.3,
+    "maxRange": 7.8,
+    "speed": 14.5,
+    "prepTime": 0.24,
+    "cooldown": 3.4,
+    "damage": 6,
+    "knockback": 6.8,
+    "faceGrabChance": 0.45,
+    "faceGrabDamage": 1,
+    "faceGrabInterval": 1.0,
+    "faceGrabHitsToBreak": 3,
+    "faceGrabAttachRange": 1.95
+  },
+  "lookReaction": {
+    "behavior": "spider_stealth",
+    "fovDot": 0.72,
+    "maxDistance": 26,
+    "chaseSpeedMult": 1.0,
+    "hurtOnLook": 0
+  },
+  "lightReaction": {
+    "behavior": "flee",
+    "threshold": 0.65,
+    "burnDamagePerSec": 0,
+    "fleeSpeedMult": 1.28
+  },
+  "spawnRules": {
+    "dimensions": ["substructure"],
+    "biomes": ["hotel"],
+    "weight": 12,
+    "maxCount": 4,
+    "minDistFromPlayer": 16,
+    "maxDistFromPlayer": 44,
+    "minDistFromSpawn": 18,
+    "maxLightLevel": 0.55,
+    "biomeOverrides": {
+      "hotel_garage": {
+        "maxCount": 2,
+        "spawnChance": 0.34,
+        "minDistFromPlayer": 18,
+        "maxDistFromPlayer": 46,
+        "maxLightLevel": 0.72,
+        "attempts": 9,
+        "substructureMinY": 8,
+        "substructureMaxY": 13
+      }
+    }
+  },
+  "lootTable": [
+    { "itemId": "wires", "min": 1, "max": 2, "chance": 0.50 },
+    { "itemId": "glass_shard", "min": 1, "max": 2, "chance": 0.40 },
+    { "itemId": "metal_scraps", "min": 1, "max": 2, "chance": 0.30 },
+    { "itemId": "battery", "min": 1, "max": 1, "chance": 0.22 }
+  ],
+  "sounds": {
+    "idle": "recluse_idle",
+    "aggro": "recluse_aggro",
+    "attack": "recluse_attack",
+    "hurt": "recluse_hurt",
+    "death": "recluse_death"
+  },
+  "model": "recluse.geo.json",
+  "animation": "recluse.animation.json",
+  "texture": "recluse.png",
+  "emissiveAlpha": true,
+  "emissiveIntensity": 1.22,
+  "animations": {
+    "idle": "animation.recluse.idle",
+    "walk": "animation.recluse.walk",
+    "run": "animation.recluse.run",
+    "jump": "animation.recluse.jump",
+    "airborne": "animation.recluse.airborne",
+    "land": "animation.recluse.land",
+    "attack": "animation.recluse.attack",
+    "frozen": "animation.recluse.frozen",
+    "lunge_prep": "animation.recluse.lunge_prep",
+    "lunge": "animation.recluse.lunge",
+    "face_grab": "animation.recluse.face_grab",
+    "face_grab_hit": "animation.recluse.face_grab_hit",
+    "death": "animation.recluse.death"
+  }
+}

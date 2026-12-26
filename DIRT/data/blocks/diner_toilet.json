@@ -1,0 +1,52 @@
+{
+  "id": "diner_toilet",
+  "numericId": 135,
+  "name": "DINER TOILET",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "model": "diner_toilet.geo.json",
+  "components": {
+    "light_passthrough": true
+  },
+  "directional": true,
+  "maxStack": 16,
+  "minToolTier": 2,
+  "breakTime": 1.6,
+  "collisionBox": [
+    [
+      0.18,
+      0,
+      0.16,
+      0.82,
+      0.94,
+      0.96
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.18,
+      0,
+      0.16,
+      0.82,
+      0.96,
+      0.96
+    ]
+  ],
+  "faces": {
+    "all": {
+      "color": [
+        0.9,
+        0.9,
+        0.92
+      ],
+      "texture": "diner_toilet.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.86
+}

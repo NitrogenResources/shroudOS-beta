@@ -1,0 +1,31 @@
+{
+  "id": "diner_tile_gray",
+  "numericId": 141,
+  "name": "DINER GRY TILE",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "minToolTier": 2,
+  "breakTime": 1.6,
+  "faces": {
+    "all": {
+      "color": [
+        0.5,
+        0.5,
+        0.52
+      ],
+      "texture": "diner_tile_gray.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.84,
+  "components": {
+    "protected_in_dimensions": [
+      "dream_diner"
+    ]
+  }
+}

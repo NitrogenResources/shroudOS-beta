@@ -1,0 +1,39 @@
+{
+  "id": "power_calibrator_bay",
+  "size": [3, 7, 2],
+  "palette": {
+    "K": { "id": "power_calibrator", "meta": 2 },
+    "M": { "id": "control_monitor", "meta": 2 },
+    "R": { "id": "rusted_metal", "meta": 0 },
+    "H": { "id": "hazard_stripe", "meta": 0 },
+    "P": { "id": "pipe", "meta": 0 }
+  },
+  "blocks": [
+    { "pos": [0, 0, 0], "key": "R" },
+    { "pos": [0, 1, 0], "key": "H" },
+    { "pos": [1, 0, 0], "key": "K" },
+    { "pos": [2, 0, 0], "key": "R" },
+    { "pos": [2, 1, 0], "key": "H" },
+    { "pos": [0, 0, 1], "key": "H" },
+    { "pos": [0, 1, 1], "key": "R" },
+    { "pos": [0, 2, 1], "key": "R" },
+    { "pos": [0, 3, 1], "key": "P" },
+    { "pos": [0, 4, 1], "key": "P" },
+    { "pos": [0, 5, 1], "key": "P" },
+    { "pos": [0, 6, 1], "key": "P" },
+    { "pos": [1, 0, 1], "key": "R" },
+    { "pos": [1, 1, 1], "key": "M" },
+    { "pos": [1, 2, 1], "key": "P" },
+    { "pos": [1, 3, 1], "key": "P" },
+    { "pos": [1, 4, 1], "key": "P" },
+    { "pos": [1, 5, 1], "key": "P" },
+    { "pos": [1, 6, 1], "key": "P" },
+    { "pos": [2, 0, 1], "key": "H" },
+    { "pos": [2, 1, 1], "key": "R" },
+    { "pos": [2, 2, 1], "key": "R" },
+    { "pos": [2, 3, 1], "key": "P" },
+    { "pos": [2, 4, 1], "key": "P" },
+    { "pos": [2, 5, 1], "key": "P" },
+    { "pos": [2, 6, 1], "key": "P" }
+  ]
+}

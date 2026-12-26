@@ -1,0 +1,29 @@
+{
+  "id": "castle_carpet",
+  "numericId": 65,
+  "name": "ROYAL CARPET",
+  "solid": true,
+  "opaque": true,
+  "connectedTextures": true,
+  "connectedTexture": "castle_carpet_connected.png",
+  "shape": "cube",
+  "breakTime": 0.45,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.46,
+        0.1,
+        0.22
+      ],
+      "texture": "castle_carpet.png"
+    }
+  },
+  "sounds": {
+    "break": "cloth_break",
+    "place": "cloth_place",
+    "step": "cloth_step"
+  },
+  "acousticReflectance": 0.66,
+  "minToolTier": 1
+}

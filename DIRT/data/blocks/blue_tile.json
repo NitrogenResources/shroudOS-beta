@@ -1,0 +1,32 @@
+{
+  "id": "blue_tile",
+  "numericId": 15,
+  "name": "BLU TILE",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.28,
+        0.62,
+        0.86
+      ],
+      "texture": "blue_tile.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.88,
+  "proceduralWall": true,
+  "minToolTier": 1,
+  "components": {
+    "grunge": {
+      "dirt": 0.46,
+      "rust": 0.32
+    }
+  }
+}

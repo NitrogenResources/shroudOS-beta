@@ -1,0 +1,70 @@
+{
+  "id": "suburb_bush",
+  "size": [
+    3,
+    2,
+    3
+  ],
+  "palette": {
+    "A": {
+      "id": "pine_leaves"
+    }
+  },
+  "blocks": [
+    {
+      "pos": [
+        1,
+        0,
+        0
+      ],
+      "key": "A"
+    },
+    {
+      "pos": [
+        0,
+        0,
+        1
+      ],
+      "key": "A"
+    },
+    {
+      "pos": [
+        1,
+        0,
+        1
+      ],
+      "key": "A"
+    },
+    {
+      "pos": [
+        2,
+        0,
+        1
+      ],
+      "key": "A"
+    },
+    {
+      "pos": [
+        1,
+        0,
+        2
+      ],
+      "key": "A"
+    },
+    {
+      "pos": [
+        1,
+        1,
+        1
+      ],
+      "key": "A"
+    }
+  ],
+  "placement": {
+    "enabled": false,
+    "biomes": [
+      "suburb"
+    ],
+    "dimension": "main"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "triage_cabinet",
+  "name": "TRIAGE CABINET",
+  "solid": true,
+  "opaque": false,
+  "shape": "chest",
+  "components": {
+    "light_passthrough": true,
+    "procedural_shape": true,
+    "box_icon": true,
+    "container": {
+      "lootable": true,
+      "lockable": false
+    }
+  },
+  "directional": true,
+  "isContainer": true,
+  "slots": 8,
+  "collisionBox": [
+    0.0625,
+    0,
+    0.0625,
+    0.9375,
+    0.875,
+    0.9375
+  ],
+  "selectionBox": [
+    0.0625,
+    0,
+    0.0625,
+    0.9375,
+    0.875,
+    0.9375
+  ],
+  "tool": "pickaxe",
+  "breakTime": 1.6,
+  "defaultBreakTime": 2.4,
+  "maxStack": 16,
+  "faces": {
+    "all": {
+      "color": [
+        0.66,
+        0.64,
+        0.66
+      ],
+      "texture": "triage_cabinet_side.png"
+    },
+    "front": {
+      "color": [
+        0.76,
+        0.24,
+        0.24
+      ],
+      "texture": "triage_cabinet_front.png"
+    },
+    "top": {
+      "color": [
+        0.7,
+        0.68,
+        0.7
+      ],
+      "texture": "triage_cabinet_top.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step",
+    "open": "chest_open",
+    "close": "chest_close"
+  },
+  "entityRender": true,
+  "entityTexture": "triage_cabinet.png",
+  "animation": "chest.animation.json",
+  "model": "chest.geo.json",
+  "acousticReflectance": 0.68,
+  "interact": {
+    "type": "open_container",
+    "hudAction": "open"
+  },
+  "minToolTier": 2,
+  "iconFacing": 2
+}

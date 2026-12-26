@@ -1,0 +1,83 @@
+{
+  "id": "partygoer",
+  "name": "PARTYGOER",
+  "hostile": true,
+  "disguiseItem": "party_hat",
+  "groupId": "partygoer",
+  "groupAggroRadius": 18,
+  "groupProvokeDuration": 24,
+  "maxHealth": 30,
+  "damage_particle": "blood",
+  "speed": 2.7,
+  "chaseSpeed": 5.4,
+  "hitbox": { "width": 0.72, "height": 2.38 },
+  "senseMode": "sight",
+  "visionFovDot": 0.38,
+  "bumpDetectRange": 2.2,
+  "loseSightTime": 4.5,
+  "aggroRange": 20,
+  "leashRange": 28,
+  "attack": {
+    "damage": 5,
+    "range": 2.0,
+    "cooldown": 1.0,
+    "knockback": 6.5
+  },
+  "lookReaction": {
+    "behavior": "none",
+    "fovDot": 0.90,
+    "maxDistance": 24,
+    "chaseSpeedMult": 1.0,
+    "hurtOnLook": 0
+  },
+  "lightReaction": {
+    "behavior": "none",
+    "threshold": 1.0,
+    "burnDamagePerSec": 0,
+    "fleeSpeedMult": 1.0
+  },
+  "spawnRules": {
+    "biomes": ["party"],
+    "maxCount": 3,
+    "minDistFromPlayer": 18,
+    "maxDistFromPlayer": 46,
+    "minDistFromSpawn": 16,
+    "maxLightLevel": 1.0,
+    "biomeOverrides": {
+      "party": {
+        "maxCount": 10,
+        "minDistFromPlayer": 12,
+        "maxDistFromPlayer": 44,
+        "attempts": 20,
+        "maxSpawnsPerTick": 2
+      }
+    }
+  },
+  "partyHatChance": 0.55,
+  "lootTable": [
+    { "itemId": "party_hat", "min": 1, "max": 1, "chance": 1.0 }
+  ],
+  "model": "partygoer.geo.json",
+  "animation": "partygoer.animation.json",
+  "texture": "partygoer.png",
+  "animations": {
+    "idle": "animation.partygoer.idle",
+    "walk": "animation.partygoer.walk",
+    "run": "animation.partygoer_creepy.chase",
+    "party_crowd": "animation.partygoer.party_crowd",
+    "party_stare": "animation.partygoer.party_stare",
+    "hold_balloon": "animation.partygoer.hold_balloon",
+    "jump": "animation.partygoer.jump",
+    "airborne": "animation.partygoer.airborne",
+    "land": "animation.partygoer.land",
+    "attack": "animation.partygoer.attack",
+    "death": "animation.humanoid.death"
+  },
+  "sounds": {
+    "idle": "partygoer_idle",
+    "aggro": "partygoer_aggro",
+    "attack": "partygoer_attack",
+    "hurt": "partygoer_hurt",
+    "death": "partygoer_death"
+  }
+}

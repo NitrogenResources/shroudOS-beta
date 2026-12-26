@@ -1,0 +1,41 @@
+{
+  "id": "stone",
+  "numericId": 3,
+  "name": "STONE",
+  "solid": true,
+  "indestructible": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "breakTime": 999999,
+  "defaultBreakTime": 999999,
+  "faces": {
+    "all": {
+      "color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "texture": "stone.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.88,
+  "components": {
+    "stone_chipping": {
+      "tools": {
+        "hammer": 0.25,
+        "crowbar": 0.45
+      },
+      "dropItem": "stone_shard",
+      "particle": "stone_chip"
+    },
+    "grunge": {
+      "dirt": 0.66,
+      "rust": 0.45
+    }
+  }
+}

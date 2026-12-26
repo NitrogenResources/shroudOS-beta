@@ -1,0 +1,23 @@
+{
+  "id": "office_complex",
+  "kind": "procedural",
+  "size": [56, 7, 50],
+  "palette": {
+    "F": { "id": "office_carpet", "meta": 0 },
+    "W": { "id": "office_wall", "meta": 0 },
+    "C": { "id": "office_ceiling", "meta": 0 },
+    "P": { "id": "cubicle_wall", "meta": 0 },
+    "D": { "id": "desk", "meta": 0 },
+    "M": { "id": "computer", "meta": 0 },
+    "H": { "id": "chest", "meta": 0 }
+  },
+  "blocks": [],
+  "placement": { "enabled": false, "biomes": ["office"], "dimension": "substructure" },
+  "proceduralConfig": {
+    "cellSize": 576,
+    "lootTableId": "office_chest",
+    "cubiclePodStructure": "office_cubicle_pod",
+    "conferenceTableStructure": "office_conference_table",
+    "breakTableStructure": "office_break_table"
+  }
+}

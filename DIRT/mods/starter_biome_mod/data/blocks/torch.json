@@ -1,0 +1,43 @@
+{
+  "id": "torch",
+  "name": "TORCH",
+  "solid": false,
+  "opaque": false,
+  "shape": "cube",
+  "components": {
+    "light_passthrough": true
+  },
+  "emissive": true,
+  "forceFullLight": true,
+  "lightLevel": 0.94,
+  "emissiveLevel": 1,
+  "ambient_particle": "mc_flame",
+  "collisionBox": [],
+  "selectionBox": [
+    0.375,
+    0,
+    0.375,
+    0.625,
+    0.625,
+    0.625
+  ],
+  "breakTime": 0.05,
+  "maxStack": 64,
+  "model": "torch.geo.json",
+  "texture": "torch.png",
+  "faces": {
+    "all": {
+      "color": [
+        0.95,
+        0.72,
+        0.32
+      ],
+      "texture": "torch.png"
+    }
+  },
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "wood_step"
+  }
+}

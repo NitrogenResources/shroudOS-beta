@@ -1,0 +1,27 @@
+{
+  "id": "hotel_ceiling",
+  "numericId": 78,
+  "name": "HOTEL CEILING",
+  "solid": true,
+  "opaque": true,
+  "tool": "pickaxe",
+  "breakTime": 1.1,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.76,
+        0.72,
+        0.64
+      ],
+      "texture": "hotel_ceiling.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.66,
+  "minToolTier": 1
+}

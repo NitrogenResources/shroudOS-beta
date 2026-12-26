@@ -1,0 +1,13 @@
+{
+  "type": "velum:crafting_shaped",
+  "pattern": [
+    "WWW"
+  ],
+  "key": {
+    "W": "wheat"
+  },
+  "result": {
+    "item": "bread",
+    "count": 1
+  }
+}

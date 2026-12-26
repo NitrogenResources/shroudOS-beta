@@ -1,0 +1,24 @@
+{
+  "id": "red_vault_chest",
+  "slots": 8,
+  "maxPopulatedSlots": 7,
+  "flagPrefix": "rvlt",
+  "hashSeed": 7307,
+  "countHashSeed": 7321,
+  "rolls": [
+    { "id": "pistol_ammo", "min": 6, "max": 14, "chance": 0.90, "forceOnSalt": 0 },
+    { "id": "adrenaline_shot", "min": 1, "max": 2, "chance": 0.85, "forceOnSalt": 1 },
+    { "id": "strobe_flare", "min": 1, "max": 2, "chance": 0.78, "forceOnSalt": 2 },
+    { "id": "trauma_vest", "min": 1, "max": 1, "chance": 0.48, "forceOnSalt": 3 },
+    { "id": "battery", "min": 2, "max": 3, "chance": 0.82 },
+    { "id": "mre", "min": 1, "max": 2, "chance": 0.72 },
+    { "id": "coin", "min": 6, "max": 14, "chance": 0.88 },
+    { "id": "lockpick", "min": 2, "max": 4, "chance": 0.62 },
+    { "id": "flashlight", "min": 1, "max": 1, "chance": 0.36, "chargeMin": 80, "chargeSpan": 40 }
+  ],
+  "fallback": [
+    { "slot": 0, "id": "pistol_ammo", "count": 8 },
+    { "slot": 1, "id": "adrenaline_shot", "count": 1 },
+    { "slot": 2, "id": "strobe_flare", "count": 1 }
+  ]
+}

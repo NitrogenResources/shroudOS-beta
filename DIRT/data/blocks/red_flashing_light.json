@@ -1,0 +1,51 @@
+{
+  "id": "red_flashing_light",
+  "numericId": 12,
+  "name": "Red Flashing Light",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "dropSelf": false,
+  "emissive": true,
+  "flashing": true,
+  "lightLevel": 1,
+  "lightColor": [
+    1,
+    0.16,
+    0.14
+  ],
+  "ambient_sound": "light_buzz",
+  "ambient_particle": "fluorescent_mote",
+  "ambient_interval": 4.2,
+  "offTexture": "red_flashing_light_off.png",
+  "faces": {
+    "all": {
+      "color": [
+        0.95,
+        0.18,
+        0.16
+      ],
+      "texture": "red_flashing_light_on.png"
+    },
+    "off": {
+      "color": [
+        0.3,
+        0.1,
+        0.1
+      ],
+      "texture": "red_flashing_light_off.png"
+    }
+  },
+  "sounds": {
+    "break": "glass_break",
+    "place": "glass_place",
+    "step": "glass_step"
+  },
+  "acousticReflectance": 0.66,
+  "emitOffset": [
+    0,
+    -0.48,
+    0
+  ],
+  "minToolTier": 1
+}

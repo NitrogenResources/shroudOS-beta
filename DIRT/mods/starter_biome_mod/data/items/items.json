@@ -1,0 +1,67 @@
+[
+  { "id": "stick", "name": "STICK", "category": "material", "maxStack": 64, "color": [0.58, 0.42, 0.22], "texture": "stick.png" },
+  { "id": "coal", "name": "COAL", "category": "material", "maxStack": 64, "color": [0.18, 0.18, 0.2], "texture": "coal.png" },
+  { "id": "charcoal", "name": "CHARCOAL", "category": "material", "maxStack": 64, "color": [0.24, 0.2, 0.18], "texture": "charcoal.png" },
+  { "id": "iron_ingot", "name": "IRON INGOT", "category": "material", "maxStack": 64, "color": [0.82, 0.84, 0.86], "texture": "iron_ingot.png" },
+  { "id": "gold_ingot", "name": "GOLD INGOT", "category": "material", "maxStack": 64, "color": [0.95, 0.78, 0.18], "texture": "gold_ingot.png" },
+  { "id": "diamond", "name": "DIAMOND", "category": "material", "maxStack": 64, "color": [0.32, 0.9, 0.92], "texture": "diamond.png" },
+  { "id": "flint", "name": "FLINT", "category": "material", "maxStack": 64, "color": [0.32, 0.32, 0.36], "texture": "flint.png" },
+  { "id": "feather", "name": "FEATHER", "category": "material", "maxStack": 64, "color": [0.95, 0.95, 0.96], "texture": "feather.png" },
+  { "id": "string", "name": "STRING", "category": "material", "maxStack": 64, "color": [0.9, 0.9, 0.92], "texture": "string.png" },
+  { "id": "leather", "name": "LEATHER", "category": "material", "maxStack": 64, "color": [0.64, 0.36, 0.18], "texture": "leather.png" },
+  { "id": "bone", "name": "BONE", "category": "material", "maxStack": 64, "color": [0.92, 0.9, 0.85], "texture": "bone.png" },
+  { "id": "gunpowder", "name": "GUNPOWDER", "category": "material", "maxStack": 64, "color": [0.42, 0.42, 0.45], "texture": "gunpowder.png" },
+  { "id": "wheat", "name": "WHEAT", "category": "material", "maxStack": 64, "color": [0.88, 0.76, 0.28], "texture": "wheat.png" },
+  { "id": "arrow", "name": "ARROW", "category": "material", "maxStack": 64, "color": [0.78, 0.74, 0.68], "texture": "arrow.png" },
+
+  { "id": "apple", "name": "APPLE", "category": "food", "consumableType": "food", "maxStack": 64, "heal": 0, "food": 4, "saturation": 2.4, "consumeDuration": 1.1, "color": [0.85, 0.16, 0.16], "texture": "apple.png" },
+  { "id": "bread", "name": "BREAD", "category": "food", "consumableType": "food", "maxStack": 64, "heal": 0, "food": 5, "saturation": 6.0, "consumeDuration": 1.1, "color": [0.78, 0.56, 0.24], "texture": "bread.png" },
+  { "id": "raw_porkchop", "name": "RAW PORK", "category": "food", "consumableType": "food", "maxStack": 64, "heal": 0, "food": 3, "saturation": 1.8, "consumeDuration": 1.1, "color": [0.92, 0.56, 0.56], "texture": "raw_porkchop.png" },
+  { "id": "cooked_porkchop", "name": "COOKED PORK", "category": "food", "consumableType": "food", "maxStack": 64, "heal": 0, "food": 8, "saturation": 12.8, "consumeDuration": 1.1, "color": [0.68, 0.44, 0.24], "texture": "cooked_porkchop.png" },
+  { "id": "raw_beef", "name": "RAW BEEF", "category": "food", "consumableType": "food", "maxStack": 64, "heal": 0, "food": 3, "saturation": 1.8, "consumeDuration": 1.1, "color": [0.76, 0.18, 0.18], "texture": "raw_beef.png" },
+  { "id": "cooked_beef", "name": "STEAK", "category": "food", "consumableType": "food", "maxStack": 64, "heal": 0, "food": 8, "saturation": 12.8, "consumeDuration": 1.1, "color": [0.48, 0.26, 0.16], "texture": "cooked_beef.png" },
+  { "id": "raw_chicken", "name": "RAW CHICKEN", "category": "food", "consumableType": "food", "maxStack": 64, "heal": 0, "food": 2, "saturation": 1.2, "consumeDuration": 1.1, "color": [0.92, 0.78, 0.72], "texture": "raw_chicken.png" },
+  { "id": "cooked_chicken", "name": "COOKED CHKN", "category": "food", "consumableType": "food", "maxStack": 64, "heal": 0, "food": 6, "saturation": 7.2, "consumeDuration": 1.1, "color": [0.76, 0.48, 0.22], "texture": "cooked_chicken.png" },
+
+  { "id": "wood_pickaxe", "name": "WOOD PICK", "category": "tool", "toolType": "pickaxe", "toolTier": 1, "breakingTool": true, "maxStack": 1, "maxDurability": 59, "miningSpeed": 2.0, "attackCooldown": 0.55, "damage": 2, "color": [0.64, 0.48, 0.28], "texture": "wood_pickaxe.png" },
+  { "id": "wood_axe", "name": "WOOD AXE", "category": "tool", "toolType": "axe", "toolTier": 1, "breakingTool": true, "maxStack": 1, "maxDurability": 59, "miningSpeed": 2.0, "attackCooldown": 0.65, "damage": 4, "color": [0.64, 0.48, 0.28], "texture": "wood_axe.png" },
+  { "id": "wood_shovel", "name": "WOOD SHOVEL", "category": "tool", "toolType": "shovel", "toolTier": 1, "breakingTool": true, "maxStack": 1, "maxDurability": 59, "miningSpeed": 2.0, "attackCooldown": 0.55, "damage": 2, "color": [0.64, 0.48, 0.28], "texture": "wood_shovel.png" },
+  { "id": "wood_sword", "name": "WOOD SWORD", "category": "tool", "toolType": "sword", "toolTier": 1, "breakingTool": false, "components": { "can_break_in_creative": false }, "maxStack": 1, "maxDurability": 59, "attackCooldown": 0.42, "damage": 4, "color": [0.64, 0.48, 0.28], "texture": "wood_sword.png" },
+
+  { "id": "stone_pickaxe", "name": "STONE PICK", "category": "tool", "toolType": "pickaxe", "toolTier": 2, "breakingTool": true, "maxStack": 1, "maxDurability": 131, "miningSpeed": 4.0, "attackCooldown": 0.55, "damage": 3, "color": [0.58, 0.58, 0.6], "texture": "stone_pickaxe.png" },
+  { "id": "stone_axe", "name": "STONE AXE", "category": "tool", "toolType": "axe", "toolTier": 2, "breakingTool": true, "maxStack": 1, "maxDurability": 131, "miningSpeed": 4.0, "attackCooldown": 0.65, "damage": 5, "color": [0.58, 0.58, 0.6], "texture": "stone_axe.png" },
+  { "id": "stone_shovel", "name": "STONE SHOVEL", "category": "tool", "toolType": "shovel", "toolTier": 2, "breakingTool": true, "maxStack": 1, "maxDurability": 131, "miningSpeed": 4.0, "attackCooldown": 0.55, "damage": 3, "color": [0.58, 0.58, 0.6], "texture": "stone_shovel.png" },
+  { "id": "stone_sword", "name": "STONE SWORD", "category": "tool", "toolType": "sword", "toolTier": 2, "breakingTool": false, "components": { "can_break_in_creative": false }, "maxStack": 1, "maxDurability": 131, "attackCooldown": 0.42, "damage": 5, "color": [0.58, 0.58, 0.6], "texture": "stone_sword.png" },
+
+  { "id": "iron_pickaxe", "name": "IRON PICK", "category": "tool", "toolType": "pickaxe", "toolTier": 3, "breakingTool": true, "maxStack": 1, "maxDurability": 250, "miningSpeed": 6.0, "attackCooldown": 0.52, "damage": 4, "color": [0.84, 0.86, 0.9], "texture": "iron_pickaxe.png" },
+  { "id": "iron_axe", "name": "IRON AXE", "category": "tool", "toolType": "axe", "toolTier": 3, "breakingTool": true, "maxStack": 1, "maxDurability": 250, "miningSpeed": 6.0, "attackCooldown": 0.62, "damage": 6, "color": [0.84, 0.86, 0.9], "texture": "iron_axe.png" },
+  { "id": "iron_shovel", "name": "IRON SHOVEL", "category": "tool", "toolType": "shovel", "toolTier": 3, "breakingTool": true, "maxStack": 1, "maxDurability": 250, "miningSpeed": 6.0, "attackCooldown": 0.52, "damage": 4, "color": [0.84, 0.86, 0.9], "texture": "iron_shovel.png" },
+  { "id": "iron_sword", "name": "IRON SWORD", "category": "tool", "toolType": "sword", "toolTier": 3, "breakingTool": false, "components": { "can_break_in_creative": false }, "maxStack": 1, "maxDurability": 250, "attackCooldown": 0.4, "damage": 6, "color": [0.84, 0.86, 0.9], "texture": "iron_sword.png" },
+
+  { "id": "diamond_pickaxe", "name": "DIAMOND PICK", "category": "tool", "toolType": "pickaxe", "toolTier": 4, "breakingTool": true, "maxStack": 1, "maxDurability": 1561, "miningSpeed": 8.0, "attackCooldown": 0.5, "damage": 5, "color": [0.34, 0.92, 0.9], "texture": "diamond_pickaxe.png" },
+  { "id": "diamond_axe", "name": "DIAMOND AXE", "category": "tool", "toolType": "axe", "toolTier": 4, "breakingTool": true, "maxStack": 1, "maxDurability": 1561, "miningSpeed": 8.0, "attackCooldown": 0.6, "damage": 7, "color": [0.34, 0.92, 0.9], "texture": "diamond_axe.png" },
+  { "id": "diamond_shovel", "name": "DIAMOND SHVL", "category": "tool", "toolType": "shovel", "toolTier": 4, "breakingTool": true, "maxStack": 1, "maxDurability": 1561, "miningSpeed": 8.0, "attackCooldown": 0.5, "damage": 5, "color": [0.34, 0.92, 0.9], "texture": "diamond_shovel.png" },
+  { "id": "diamond_sword", "name": "DIAMOND SWD", "category": "tool", "toolType": "sword", "toolTier": 4, "breakingTool": false, "components": { "can_break_in_creative": false }, "maxStack": 1, "maxDurability": 1561, "attackCooldown": 0.38, "damage": 7, "color": [0.34, 0.92, 0.9], "texture": "diamond_sword.png" },
+
+  { "id": "bow", "name": "BOW", "category": "tool", "toolType": "bow", "breakingTool": false, "maxStack": 1, "maxDurability": 384, "attackCooldown": 0.45, "damage": 2, "color": [0.58, 0.38, 0.2], "texture": "bow.png" },
+  { "id": "bucket", "name": "BUCKET", "category": "tool", "toolType": "bucket", "breakingTool": false, "maxStack": 16, "color": [0.8, 0.82, 0.86], "texture": "bucket.png" },
+  { "id": "water_bucket", "name": "WATER BUCKET", "category": "tool", "toolType": "bucket", "breakingTool": false, "maxStack": 1, "color": [0.24, 0.52, 0.92], "texture": "water_bucket.png" },
+  { "id": "lava_bucket", "name": "LAVA BUCKET", "category": "tool", "toolType": "bucket", "breakingTool": false, "maxStack": 1, "color": [0.95, 0.48, 0.12], "texture": "lava_bucket.png" },
+  { "id": "shears", "name": "SHEARS", "category": "tool", "toolType": "shears", "toolTier": 2, "breakingTool": true, "maxStack": 1, "maxDurability": 238, "miningSpeed": 12.0, "attackCooldown": 0.45, "damage": 2, "color": [0.78, 0.8, 0.84], "texture": "shears.png" },
+  { "id": "flint_and_steel", "name": "FLINT STEEL", "category": "tool", "toolType": "utility", "breakingTool": false, "maxStack": 1, "maxDurability": 64, "attackCooldown": 0.45, "damage": 2, "color": [0.56, 0.58, 0.62], "texture": "flint_and_steel.png" },
+
+  { "id": "leather_helmet", "name": "LEATHER CAP", "category": "armor", "armorSlot": 0, "defense": 1, "maxStack": 1, "maxDurability": 55, "color": [0.64, 0.38, 0.2], "texture": "leather_helmet.png" },
+  { "id": "leather_chestplate", "name": "LEATHER CHST", "category": "armor", "armorSlot": 1, "defense": 3, "maxStack": 1, "maxDurability": 80, "color": [0.64, 0.38, 0.2], "texture": "leather_chestplate.png" },
+  { "id": "leather_leggings", "name": "LEATHER LEGS", "category": "armor", "armorSlot": 2, "defense": 2, "maxStack": 1, "maxDurability": 75, "color": [0.64, 0.38, 0.2], "texture": "leather_leggings.png" },
+  { "id": "leather_boots", "name": "LEATHER BOOT", "category": "armor", "armorSlot": 3, "defense": 1, "maxStack": 1, "maxDurability": 65, "color": [0.64, 0.38, 0.2], "texture": "leather_boots.png" },
+
+  { "id": "iron_helmet", "name": "IRON HELMET", "category": "armor", "armorSlot": 0, "defense": 2, "maxStack": 1, "maxDurability": 165, "color": [0.84, 0.86, 0.9], "texture": "iron_helmet.png" },
+  { "id": "iron_chestplate", "name": "IRON CHEST", "category": "armor", "armorSlot": 1, "defense": 6, "maxStack": 1, "maxDurability": 240, "color": [0.84, 0.86, 0.9], "texture": "iron_chestplate.png" },
+  { "id": "iron_leggings", "name": "IRON LEGS", "category": "armor", "armorSlot": 2, "defense": 5, "maxStack": 1, "maxDurability": 225, "color": [0.84, 0.86, 0.9], "texture": "iron_leggings.png" },
+  { "id": "iron_boots", "name": "IRON BOOTS", "category": "armor", "armorSlot": 3, "defense": 2, "maxStack": 1, "maxDurability": 195, "color": [0.84, 0.86, 0.9], "texture": "iron_boots.png" },
+
+  { "id": "diamond_helmet", "name": "DIAMND HELM", "category": "armor", "armorSlot": 0, "defense": 3, "maxStack": 1, "maxDurability": 363, "color": [0.34, 0.92, 0.9], "texture": "diamond_helmet.png" },
+  { "id": "diamond_chestplate", "name": "DIAMND CHEST", "category": "armor", "armorSlot": 1, "defense": 8, "maxStack": 1, "maxDurability": 528, "color": [0.34, 0.92, 0.9], "texture": "diamond_chestplate.png" },
+  { "id": "diamond_leggings", "name": "DIAMND LEGS", "category": "armor", "armorSlot": 2, "defense": 6, "maxStack": 1, "maxDurability": 495, "color": [0.34, 0.92, 0.9], "texture": "diamond_leggings.png" },
+  { "id": "diamond_boots", "name": "DIAMND BOOTS", "category": "armor", "armorSlot": 3, "defense": 3, "maxStack": 1, "maxDurability": 429, "color": [0.34, 0.92, 0.9], "texture": "diamond_boots.png" }
+]

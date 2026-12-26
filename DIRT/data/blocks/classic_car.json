@@ -1,0 +1,73 @@
+{
+  "id": "classic_car",
+  "numericId": 164,
+  "name": "CLASSIC 90S CAR",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "model": "classic_car.geo.json",
+  "directional": true,
+  "entityRender": true,
+  "entityTexture": "classic_car.png",
+  "customMesh": "classic_car",
+  "multiBlockCollision": true,
+  "lightsOutOff": true,
+  "renderBounds": [
+    -1.2,
+    0,
+    -2.5,
+    1.2,
+    1.6,
+    2.5
+  ],
+  "components": {
+    "light_passthrough": true
+  },
+  "collisionBox": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.86,
+      1.0
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  ],
+  "indestructible": true,
+  "breakTime": 999999,
+  "defaultBreakTime": 999999,
+  "tool": "pickaxe",
+  "maxStack": 1,
+  "faces": {
+    "all": {
+      "color": [
+        0.48,
+        0.12,
+        0.18
+      ],
+      "texture": "car_wheel.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "acousticReflectance": 0.72,
+  "placement": {
+    "faceTowardPlayer": true,
+    "randomVariantShift": 4,
+    "randomVariantMask": 15,
+    "randomVariantCount": 16
+  }
+}

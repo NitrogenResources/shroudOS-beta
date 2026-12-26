@@ -1,0 +1,66 @@
+{
+  "id": "gift_box",
+  "numericId": 113,
+  "name": "GIFT BOX",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "components": {
+    "light_passthrough": true
+  },
+  "model": "gift_box.geo.json",
+  "entityRender": true,
+  "entityTexture": "gift_box.png",
+  "animation": "gift_box.animation.json",
+  "directional": true,
+  "collisionBox": [
+    [
+      0.125,
+      0,
+      0.125,
+      0.875,
+      0.6875,
+      0.875
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.125,
+      0,
+      0.125,
+      0.875,
+      0.84375,
+      0.875
+    ]
+  ],
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.88,
+        0.34,
+        0.56
+      ],
+      "texture": "gift_box.png"
+    }
+  },
+  "sounds": {
+    "break": "cloth_break",
+    "place": "cloth_place",
+    "step": "cloth_step",
+    "open": "chest_open",
+    "close": "chest_close"
+  },
+  "acousticSemiTransparent": true,
+  "acousticReflectance": 0.62,
+  "interact": {
+    "type": "open_gift_box",
+    "hudAction": "open",
+    "openedBit": 4,
+    "placedBit": 16
+  },
+  "placement": {
+    "faceTowardPlayer": true,
+    "onPlaceMetaMask": 16
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "red_pipe_panel",
+  "name": "CONDUIT PANEL",
+  "solid": true,
+  "shape": "cube",
+  "tool": "pickaxe",
+  "breakTime": 1.5,
+  "defaultBreakTime": 2.8,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.78,
+        0.56,
+        0.58
+      ],
+      "texture": "red_pipe_panel.png"
+    },
+    "top": {
+      "color": [
+        0.56,
+        0.5,
+        0.52
+      ],
+      "texture": "red_trim_top.png"
+    },
+    "bottom": {
+      "color": [
+        0.46,
+        0.42,
+        0.44
+      ],
+      "texture": "red_trim_top.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "acousticReflectance": 0.82,
+  "minToolTier": 2,
+  "components": {
+    "grunge": {
+      "dirt": 0.7,
+      "rust": 0.72,
+      "blood": 0.26
+    }
+  }
+}

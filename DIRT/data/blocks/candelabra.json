@@ -1,0 +1,82 @@
+{
+  "id": "candelabra",
+  "numericId": 66,
+  "name": "CANDELABRA",
+  "solid": false,
+  "opaque": false,
+  "shape": "candelabra",
+  "components": {
+    "light_passthrough": true,
+    "procedural_shape": true,
+    "uses_model": true
+  },
+  "directional": true,
+  "selectionBox": [
+    0.18,
+    0,
+    0.18,
+    0.82,
+    0.88,
+    0.82
+  ],
+  "lightLevel": 0.5,
+  "lightColor": [
+    1,
+    0.45,
+    0.1
+  ],
+  "breakTime": 0.45,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.78,
+        0.62,
+        0.28
+      ],
+      "texture": "candelabra.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "model": "candelabra.geo.json",
+  "ambient_particle": "candle_flame",
+  "ambient_interval": 0.24,
+  "ambient_particles": [
+    {
+      "particle": "candle_flame",
+      "interval": 0.28,
+      "offset": [
+        -0.23,
+        -0.05,
+        0
+      ]
+    },
+    {
+      "particle": "candle_flame",
+      "interval": 0.28,
+      "offset": [
+        0.23,
+        -0.05,
+        0
+      ]
+    }
+  ],
+  "acousticReflectance": 0.66,
+  "emitOffset": [
+    0,
+    0.8,
+    0
+  ],
+  "ambientOffBit": 4,
+  "offBit": 4,
+  "interact": {
+    "type": "toggle_meta_bit",
+    "hudAction": null,
+    "bit": 4,
+    "sound": "fizz"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "format_version": "1.10.0",
+  "particle_effect": {
+    "description": {
+      "identifier": "velum:stone_chip",
+      "basic_render_parameters": {
+        "material": "particles_alpha",
+        "texture": "textures/particles/smoke_puff"
+      }
+    },
+    "components": {
+      "velum:emitter_rate_instant": {
+        "num_particles": [8, 13]
+      },
+      "velum:emitter_shape_box": {
+        "offset": [0.0, 0.0, 0.0],
+        "half_dimensions": [0.18, 0.18, 0.18],
+        "direction": "outwards"
+      },
+      "velum:particle_lifetime_expression": {
+        "max_lifetime": [0.32, 0.62]
+      },
+      "velum:particle_initial_speed": [2.2, 5.2],
+      "velum:particle_motion_dynamic": {
+        "linear_acceleration": [0.0, -14.0, 0.0],
+        "linear_drag_coefficient": 1.2
+      },
+      "velum:particle_motion_collision": {
+        "enabled": true,
+        "collision_drag": 3.0,
+        "coefficient_of_restitution": 0.34
+      },
+      "velum:particle_appearance_billboard": {
+        "size": [0.1, 0.1],
+        "facing_camera_mode": "lookat_xyz",
+        "uv": {
+          "texture_width": 16,
+          "texture_height": 16
+        }
+      },
+      "velum:particle_appearance_tinting": {
+        "color": {
+          "gradient": {
+            "0.0": "#d8dde6ff",
+            "0.45": "#9aa1acff",
+            "1.0": "#5c626cb0"
+          }
+        }
+      }
+    }
+  }
+}

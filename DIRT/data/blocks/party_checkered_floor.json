@@ -1,0 +1,25 @@
+{
+  "id": "party_checkered_floor",
+  "numericId": 112,
+  "name": "PARTY CHECKERED FLOOR",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.68,
+        0.58,
+        0.54
+      ],
+      "texture": "party_checkered_floor.png"
+    }
+  },
+  "sounds": {
+    "break": "cloth_break",
+    "place": "cloth_place",
+    "step": "cloth_step"
+  },
+  "acousticReflectance": 0.6,
+  "minToolTier": 1
+}

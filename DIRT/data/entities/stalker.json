@@ -1,0 +1,158 @@
+{
+  "id": "stalker",
+  "name": "STALKER",
+  "hostile": true,
+  "maxHealth": 24,
+  "damageImmune": true,
+  "choppyAnim": true,
+  "staticCorruption": true,
+  "staticAmbient": 0.12,
+  "preferEntityAnimations": true,
+  "damage_particle": "blood",
+  "speed": 2.8,
+  "chaseSpeed": 5.4,
+  "hitbox": {
+    "width": 0.68,
+    "height": 1.95
+  },
+  "senseMode": "stalk_ambush",
+  "trackThroughWalls": true,
+  "noRandomRoam": true,
+  "impassableLightThreshold": 0.5,
+  "visionFovDot": 0.3,
+  "bumpDetectRange": 2.2,
+  "loseSightTime": 6,
+  "aggroRange": 42,
+  "leashRange": 52,
+  "attack": {
+    "damage": 5,
+    "range": 2,
+    "cooldown": 1.35,
+    "knockback": 6
+  },
+  "lookReaction": {
+    "behavior": "freeze",
+    "fovDot": 0.9,
+    "maxDistance": 28,
+    "chaseSpeedMult": 0,
+    "hurtOnLook": 0
+  },
+  "lightReaction": {
+    "behavior": "flashlight_freeze_despawn",
+    "despawnTime": 2.5,
+    "threshold": 0.68,
+    "burnDamagePerSec": 0,
+    "fleeSpeedMult": 0
+  },
+  "perPlayer": true,
+  "respawnCooldown": {
+    "min": 45,
+    "max": 90
+  },
+  "redRespawnCooldown": {
+    "min": 25,
+    "max": 50
+  },
+  "jumpscare": {
+    "chance": 0.25,
+    "damage": 3,
+    "maxDistance": 22,
+    "duration": 0.62,
+    "distanceInFront": 1.15,
+    "cooldown": 20
+  },
+  "spawnRules": {
+    "biomes": [
+      "default",
+      "red",
+      "library",
+      "forest",
+      "suburb",
+      "hotel",
+      "office"
+    ],
+    "weight": 4,
+    "spawnChance": 0.45,
+    "maxCount": 1,
+    "minDistFromPlayer": 24,
+    "maxDistFromPlayer": 48,
+    "minDistFromSpawn": 20,
+    "maxLightLevel": 0.32
+  },
+  "lootTable": [
+    {
+      "itemId": "rusty_knife",
+      "min": 1,
+      "max": 1,
+      "chance": 0.15
+    },
+    {
+      "itemId": "flashing_light",
+      "min": 1,
+      "max": 1,
+      "chance": 0.35
+    },
+    {
+      "itemId": "battery",
+      "min": 1,
+      "max": 1,
+      "chance": 0.3
+    },
+    {
+      "itemId": "glass_shard",
+      "min": 1,
+      "max": 2,
+      "chance": 0.45
+    },
+    {
+      "itemId": "yellow_wall",
+      "min": 1,
+      "max": 3,
+      "chance": 0.55
+    }
+  ],
+  "sounds": {
+    "idle": [
+      "stalker_idle",
+      "stalker_idle_2",
+      "stalker_idle_3"
+    ],
+    "aggro": [
+      "stalker_aggro",
+      "stalker_aggro_2"
+    ],
+    "attack": [
+      "stalker_attack",
+      "stalker_attack_2"
+    ],
+    "retreat": "stalker_retreat",
+    "hurt": "stalker_hurt",
+    "burn": "stalker_burn",
+    "death": "stalker_death",
+    "staticHurt": "feed_glitch",
+    "staticGlitch": "feed_glitch",
+    "staticDespawn": "feed_glitch"
+  },
+  "model": "stalker.geo.json",
+  "animation": "stalker.animation.json",
+  "texture": "stalker.png",
+  "emissiveAlpha": "cutout",
+  "emissiveIntensity": 1.24,
+  "animations": {
+    "idle": "animation.stalker.idle",
+    "walk": "animation.stalker.walk",
+    "run": "animation.stalker.run",
+    "swim": "animation.stalker.swim",
+    "jump": "animation.stalker.jump",
+    "airborne": "animation.stalker.airborne",
+    "land": "animation.stalker.land",
+    "attack": "animation.stalker.attack",
+    "jumpscare": "animation.stalker.jumpscare",
+    "frozen": "animation.stalker.frozen",
+    "death": "animation.humanoid.death"
+  },
+  "components": {
+    "damage_immune": true,
+    "static_burst_on_hit": true
+  }
+}

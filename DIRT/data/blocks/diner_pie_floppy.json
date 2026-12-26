@@ -1,0 +1,20 @@
+{
+  "id": "diner_pie_floppy",
+  "numericId": 131,
+  "name": "PIE & FLOPPY",
+  "solid": false,
+  "opaque": false,
+  "shape": "model",
+  "model": "diner_pie_floppy.geo.json",
+  "components": { "light_passthrough": true },
+  "directional": true,
+  "maxStack": 16,
+  "indestructible": true,
+  "selectionBox": [[0.06, 0, 0.25, 0.94, 0.24, 0.75]],
+  "faces": {
+    "all": { "color": [0.76, 0.76, 0.78], "texture": "diner_pie_floppy.png" }
+  },
+  "sounds": { "break": "stone_break", "place": "stone_place", "step": "stone_step" },
+  "acousticReflectance": 0.45,
+  "interact": { "type": "diner_pie_floppy", "hudAction": "use" }
+}

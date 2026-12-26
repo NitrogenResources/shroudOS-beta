@@ -1,0 +1,50 @@
+{
+  "id": "forest_trail_post",
+  "size": [
+    1,
+    3,
+    1
+  ],
+  "palette": {
+    "P": {
+      "id": "wooden_pillar",
+      "meta": 0
+    },
+    "L": {
+      "id": "yellow_light",
+      "meta": 0
+    },
+    "A": {
+      "id": "flashing_light"
+    },
+    "B": {
+      "id": "wooden_lamp_post"
+    }
+  },
+  "blocks": [
+    {
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "key": "B"
+    },
+    {
+      "pos": [
+        0,
+        1,
+        0
+      ],
+      "key": "B"
+    },
+    {
+      "pos": [
+        0,
+        2,
+        0
+      ],
+      "key": "B"
+    }
+  ]
+}

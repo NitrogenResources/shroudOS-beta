@@ -1,0 +1,28 @@
+{
+  "id": "obsidian",
+  "name": "OBSIDIAN",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "breakTime": 24,
+  "faces": {
+    "all": {
+      "color": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "texture": "obsidian.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.9,
+  "tool": "pickaxe",
+  "minToolTier": 4,
+  "defaultBreakTime": 65,
+  "scaleBreakTimeWithTool": true
+}

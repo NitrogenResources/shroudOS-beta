@@ -1,0 +1,20 @@
+{
+  "id": "dream_castle",
+  "kind": "procedural",
+  "size": [43, 18, 43],
+  "palette": {
+    "B": { "id": "castle_brick", "meta": 0 },
+    "P": { "id": "castle_pillar", "meta": 0 },
+    "C": { "id": "castle_carpet", "meta": 0 },
+    "L": { "id": "candelabra", "meta": 0 },
+    "E": { "id": "bed", "meta": 0 },
+    "K": { "id": "black_blade_pedestal", "meta": 0 }
+  },
+  "blocks": [],
+  "placement": { "enabled": false, "biomes": ["dream"], "dimension": "dream" },
+  "proceduralConfig": {
+    "halfExtent": 21,
+    "pedestalPos": [0, 6, 0],
+    "bedPos": [0, 4, -15]
+  }
+}

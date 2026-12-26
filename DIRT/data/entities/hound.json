@@ -1,0 +1,87 @@
+{
+  "id": "hound",
+  "name": "HOUND",
+  "hostile": true,
+  "groupId": "hound",
+  "packAlertOnSight": true,
+  "groupAggroRadius": 16,
+  "groupProvokeDuration": 18,
+  "maxHealth": 16,
+  "damage_particle": "blood",
+  "speed": 2.9,
+  "chaseSpeed": 5.8,
+  "hitbox": { "width": 0.85, "height": 0.95 },
+  "senseMode": "sight",
+  "visionFovDot": 0.34,
+  "bumpDetectRange": 2.4,
+  "loseSightTime": 5.0,
+  "aggroRange": 19,
+  "leashRange": 28,
+  "attack": {
+    "damage": 4,
+    "range": 1.85,
+    "cooldown": 0.9,
+    "knockback": 5.0
+  },
+  "lookReaction": {
+    "behavior": "none",
+    "fovDot": 0.90,
+    "maxDistance": 24,
+    "chaseSpeedMult": 1.0,
+    "hurtOnLook": 0
+  },
+  "lightReaction": {
+    "behavior": "none",
+    "threshold": 1.0,
+    "burnDamagePerSec": 0,
+    "fleeSpeedMult": 1.0
+  },
+  "spawnRules": {
+    "biomes": ["power", "hotel"],
+    "maxCount": 3,
+    "minDistFromPlayer": 18,
+    "maxDistFromPlayer": 44,
+    "minDistFromSpawn": 16,
+    "maxLightLevel": 1.0,
+    "substructureMinY": 8,
+    "substructureMaxY": 13,
+    "biomeOverrides": {
+      "hotel_garage": {
+        "maxCount": 4,
+        "spawnChance": 0.62,
+        "minDistFromPlayer": 18,
+        "maxDistFromPlayer": 44,
+        "maxLightLevel": 1.0,
+        "attempts": 10,
+        "substructureMinY": 8,
+        "substructureMaxY": 13
+      }
+    }
+  },
+  "lootTable": [
+    { "itemId": "metal_scraps", "min": 1, "max": 2, "chance": 0.65 },
+    { "itemId": "battery", "min": 1, "max": 1, "chance": 0.45 },
+    { "itemId": "wires", "min": 1, "max": 2, "chance": 0.45 },
+    { "itemId": "glass_shard", "min": 1, "max": 2, "chance": 0.40 },
+    { "itemId": "berries", "min": 1, "max": 2, "chance": 0.35 }
+  ],
+  "model": "hound.geo.json",
+  "animation": "hound.animation.json",
+  "texture": "hound.png",
+  "animations": {
+    "idle": "animation.hound.idle",
+    "walk": "animation.hound.walk",
+    "run": "animation.hound.run",
+    "jump": "animation.hound.jump",
+    "airborne": "animation.hound.airborne",
+    "land": "animation.hound.land",
+    "attack": "animation.hound.attack"
+  },
+  "sounds": {
+    "idle": ["hound_idle", "hound_idle_2"],
+    "aggro": ["hound_aggro", "hound_aggro_2"],
+    "attack": ["hound_attack", "hound_attack_2"],
+    "hurt": "hound_hurt",
+    "death": "hound_death"
+  }
+}

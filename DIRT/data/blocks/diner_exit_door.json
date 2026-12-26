@@ -1,0 +1,130 @@
+{
+  "id": "diner_exit_door",
+  "numericId": 132,
+  "name": "DINER EXIT",
+  "solid": true,
+  "opaque": false,
+  "shape": "door",
+  "components": {
+    "light_passthrough": true,
+    "procedural_shape": true
+  },
+  "indestructible": true,
+  "dynamicSolid": true,
+  "directional": true,
+  "collisionBoxStates": {
+    "closed": [
+      0,
+      0,
+      0.36,
+      1,
+      1,
+      0.64
+    ],
+    "open": []
+  },
+  "selectionBoxStates": {
+    "closed": [
+      0,
+      0,
+      0.36,
+      1,
+      1,
+      0.64
+    ],
+    "open": [
+      [
+        0,
+        0,
+        0.36,
+        0.24,
+        1,
+        0.98
+      ],
+      [
+        0.88,
+        0,
+        0.36,
+        1,
+        1,
+        0.64
+      ]
+    ]
+  },
+  "breakTime": 999999,
+  "defaultBreakTime": 999999,
+  "maxStack": 16,
+  "faces": {
+    "frame": {
+      "color": [
+        0.22,
+        0.22,
+        0.24
+      ]
+    },
+    "top": {
+      "color": [
+        0.68,
+        0.68,
+        0.7
+      ]
+    },
+    "bottom": {
+      "color": [
+        0.62,
+        0.62,
+        0.64
+      ]
+    },
+    "all": {
+      "color": [
+        0.7,
+        0.7,
+        0.72
+      ]
+    },
+    "open": {
+      "color": [
+        0.6,
+        0.6,
+        0.62
+      ]
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step",
+    "open": "door_open",
+    "close": "door_close"
+  },
+  "entityRender": true,
+  "entityTexture": "diner_exit_door.png",
+  "animation": "wooden_door.animation.json",
+  "model": "wooden_door.geo.json",
+  "doorBadge": {
+    "glyphTexture": "hotel_door_glyphs.png",
+    "glyphCols": 10,
+    "glyphChars": "0123456789",
+    "minNumber": 1,
+    "maxNumber": 99,
+    "bone": "door_panel",
+    "centerX": 0,
+    "centerY": 1.5275,
+    "zOffset": 0.0655,
+    "digitWidth": 0.084,
+    "digitHeight": 0.155,
+    "digitGap": 0.015,
+    "maxDistance": 36
+  },
+  "acousticSemiTransparent": true,
+  "acousticReflectance": 0.78,
+  "interact": {
+    "type": "diner_exit_door",
+    "hudAction": "use"
+  },
+  "placement": {
+    "tallTwoBlock": true,
+    "onPlaceMetaMask": 16
+  }
+}

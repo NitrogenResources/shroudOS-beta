@@ -1,0 +1,956 @@
+{
+  "dimensions": [
+    {
+      "id": "backrooms",
+      "name": "DIMENSION // THE COMPLEX"
+    },
+    {
+      "id": "dream",
+      "name": "REM POCKETS // SHIFTING LAYERS"
+    },
+    {
+      "id": "substructure",
+      "name": "DIMENSION // THE SUBSTRUCTURE"
+    },
+    {
+      "id": "run",
+      "name": "DIMENSION // THE PURGE"
+    }
+  ],
+  "logs": [
+    {
+      "id": "SIGNAL_STATUS.LOG",
+      "label": "SIGNAL_STATUS.LOG",
+      "alwaysUnlocked": true,
+      "dimension": "backrooms",
+      "kind": "system",
+      "title": "shroudOS // DIAGNOSTIC STREAM",
+      "lines": [
+        "SYS-OP // CLEARANCE LEVEL 2",
+        "OS BUILD    : shroudOS v2.4",
+        "BIOMETRICS  : HP {hpText}  STM {stmText}",
+        "ADMIN MODS  : {unlockedMods}/{totalMods} INSTALLED",
+        "SYS_LOGS    : {unlockedLogs}/{totalLogs} DECRYPTED",
+        "",
+        "BALLAST HUM DETECTED ON ALL SUB-LEVELS.",
+        "RECOVER FIELD NOTES & DISKS TO DECRYPT",
+        "ADDITIONAL SECTOR ARCHIVES."
+      ]
+    },
+    {
+      "id": "LEVEL_0.TXT",
+      "label": "LEVEL_0.TXT",
+      "dimension": "backrooms",
+      "biome": "default",
+      "kind": "biome",
+      "unlock": {
+        "type": "note",
+        "docType": "sticky_note",
+        "noteId": 7
+      },
+      "lockedTitle": "SECTOR 00 // ENCRYPTED",
+      "lockedHint": "READ FIELD NOTE 'WET CARPET' IN THE YELLOW HALLS.",
+      "title": "SECTOR 00 // YELLOW CORRIDORS",
+      "lines": [
+        "YELLOW WALLPAPER, DAMP BROWN CARPET, AND",
+        "BUZZING FLUORESCENTS. CHAMBERS SHIFT",
+        "BETWEEN PILLARED HALLS AND PARTITIONED",
+        "LABYRINTHS WITHOUT BOUNDARY.",
+        "",
+        "FIELD NOTES:",
+        "- STALKERS FREEZE UNDER DIRECT GAZE AND",
+        "  FADE UNDER A FLASHLIGHT BEAM.",
+        "- SURGE HUNTS BY VIBRATION & SOUND."
+      ]
+    },
+    {
+      "id": "VOID_CHASM.TXT",
+      "label": "VOID_CHASM.TXT",
+      "dimension": "backrooms",
+      "biome": "default",
+      "kind": "anomaly",
+      "unlock": {
+        "type": "note",
+        "docType": "paper_note",
+        "noteId": 12
+      },
+      "lockedTitle": "ANOMALY 00-V // ENCRYPTED",
+      "lockedHint": "READ FIELD NOTE 'DRIPPING CEILING' IN SECTOR 00.",
+      "title": "ANOMALY // SUB-FLOOR VOID CHASMS",
+      "lines": [
+        "STRUCTURAL SCANNER DETECTED MISSING SUBFLOOR",
+        "PLATING BENEATH SECTOR 00 CORRIDORS.",
+        "",
+        "PITFALL GRIDS AND HANGING ATRIUMS DROP",
+        "DIRECTLY INTO UNBOUNDED ABYSSAL VOIDS.",
+        "WATCH YOUR STEP NEAR NARROW CARPET BRIDGES."
+      ]
+    },
+    {
+      "id": "RED_SECTOR.TXT",
+      "label": "RED_SECTOR.TXT",
+      "dimension": "backrooms",
+      "biome": "red",
+      "kind": "biome",
+      "unlock": {
+        "type": "note",
+        "docType": "sticky_note",
+        "noteId": 15
+      },
+      "lockedTitle": "SECTOR 01 // ENCRYPTED",
+      "lockedHint": "READ FIELD NOTE 'RED HALLS' IN THE CRIMSON CORRIDORS.",
+      "title": "SECTOR 01 // RED EMERGENCY CORRIDORS",
+      "lines": [
+        "LONG ARTERIAL CORRIDORS BATHED IN",
+        "STROBING CRIMSON EMERGENCY BALLASTS.",
+        "",
+        "SIGHTLINES EXTEND FOR DOZENS OF METERS,",
+        "ALLOWING HOSTILES TO SPOT PREY EARLY.",
+        "DO NOT LINGER WITHOUT FULL STAMINA."
+      ]
+    },
+    {
+      "id": "CRIMSON_HALLS.TXT",
+      "label": "CRIMSON_HALLS.TXT",
+      "dimension": "backrooms",
+      "biome": "red",
+      "kind": "feature",
+      "unlock": {
+        "type": "note",
+        "docType": "paper_note",
+        "noteId": 20
+      },
+      "lockedTitle": "FEATURE 01-H // ENCRYPTED",
+      "lockedHint": "READ 'JUNCTION LOG' INSIDE A RED GRAND HALL.",
+      "title": "ANOMALY // COLONNADED RED CHAMBERS",
+      "lines": [
+        "WIDE COLONNADED JUNCTIONS FORM ALONG",
+        "MAIN RED CORRIDOR INTERSECTIONS.",
+        "",
+        "FOUR CORNER PILLARS SUPPORT THE HIGH",
+        "CRIMSON CEILING WHILE FLASHING LIGHTS",
+        "PULSE OVERHEAD IN SYNCHRONIZED INTERVALS."
+      ]
+    },
+    {
+      "id": "TRIAGE_WARD.TXT",
+      "label": "TRIAGE_WARD.TXT",
+      "dimension": "backrooms",
+      "biome": "red",
+      "kind": "feature",
+      "unlock": {
+        "type": "note",
+        "docType": "sticky_note",
+        "noteId": 16
+      },
+      "lockedTitle": "FEATURE 01-T // ENCRYPTED",
+      "lockedHint": "READ 'MED BAY' INSIDE A SECTOR 01 TRIAGE BAY.",
+      "title": "FACILITY // EMERGENCY TRIAGE BAYS",
+      "lines": [
+        "SIDE MEDICAL BAYS CONTAIN WALL CABINETS",
+        "STOCKED WITH ALMOND WATER, ENERGY DRINKS,",
+        "ADRENALINE SHOTS, AND STROBE FLARES.",
+        "",
+        "THE CRIMSON SIRENS TRACK HEAT:",
+        "- LINGERING & SPRINTING BUILD ALARM HEAT.",
+        "- AT 35% HEAT THE WARDEN JOINS THE HUNT."
+      ]
+    },
+    {
+      "id": "QUARANTINE_VAULT.TXT",
+      "label": "QUARANTINE_VAULT.TXT",
+      "dimension": "backrooms",
+      "biome": "red",
+      "kind": "anomaly",
+      "unlock": {
+        "type": "note",
+        "docType": "paper_note",
+        "noteId": 21
+      },
+      "lockedTitle": "FEATURE 01-Q // ENCRYPTED",
+      "lockedHint": "READ 'VAULT ACCESS' NEAR A QUARANTINE VAULT.",
+      "title": "SECURITY // QUARANTINE LOCKDOWN VAULTS",
+      "lines": [
+        "GLASS-WALLED VAULTS SEAL HIGH-RISK GEAR",
+        "BEHIND POWER-BOX AIRLOCKS AND SAFES.",
+        "",
+        "SURVIVAL GUIDANCE:",
+        "- FLIP NEARBY BYPASS RELAYS TO COOL HEAT.",
+        "- EQUIP TRAUMA RIG ARMOR TO DAMP SIRENS.",
+        "- FIRE A STROBE FLARE TO STUN THE WARDEN."
+      ]
+    },
+    {
+      "id": "POOLROOMS.TXT",
+      "label": "POOLROOMS.TXT",
+      "dimension": "backrooms",
+      "biome": "pool",
+      "kind": "biome",
+      "unlock": {
+        "type": "note",
+        "docType": "sticky_note",
+        "noteId": 8
+      },
+      "lockedTitle": "SECTOR 05 // ENCRYPTED",
+      "lockedHint": "READ 'POOL RULES' INSIDE THE WHITE POOLROOMS.",
+      "title": "SECTOR 05 // THE POOLROOMS",
+      "lines": [
+        "VAST WHITE-AND-BLUE CERAMIC CHAMBERS",
+        "FILLED WITH STILL AQUA WATER AND ECHOES.",
+        "",
+        "ACOUSTIC TELEMETRY CONFIRMS ZERO HOSTILE",
+        "BIOLOGICAL SIGNATURES INSIDE POOL ZONES,",
+        "MAKING THEM IDEAL SAFE TRANSIT CORRIDORS."
+      ]
+    },
+    {
+      "id": "HYDRO_SLIDES.TXT",
+      "label": "HYDRO_SLIDES.TXT",
+      "dimension": "backrooms",
+      "biome": "pool",
+      "kind": "anomaly",
+      "unlock": {
+        "type": "note",
+        "docType": "sticky_note",
+        "noteId": 17
+      },
+      "lockedTitle": "ANOMALY 05-W // ENCRYPTED",
+      "lockedHint": "READ 'DEEP END' NEAR POOLROOMS WATER BASINS.",
+      "title": "ANOMALY // FLOODED ATRIUMS & SLIDES",
+      "lines": [
+        "SEVERAL POOLROOM CHAMBERS FEATURE DEEP",
+        "PLUNGE BASINS, ARCHED BRIDGES, AND TIERED",
+        "MEZZANINE WALKWAYS.",
+        "",
+        "WATER MAINTAINS CONSTANT WARMTH AND",
+        "CASCADES DOWN STEPPED CERAMIC CHANNELS."
+      ]
+    },
+    {
+      "id": "ARCHIVE_LIB.TXT",
+      "label": "ARCHIVE_LIB.TXT",
+      "dimension": "backrooms",
+      "biome": "library",
+      "kind": "biome",
+      "unlock": {
+        "type": "note",
+        "docType": "sticky_note",
+        "noteId": 9
+      },
+      "lockedTitle": "SECTOR 02 // ENCRYPTED",
+      "lockedHint": "READ 'STACKS B-4' INSIDE THE TIMBER LIBRARY.",
+      "title": "SECTOR 02 // ARCHIVE LIBRARY",
+      "lines": [
+        "TOWERING OAK BOOKSHELVES, DESKS, AND",
+        "ACTIVE shroudOS TERMINALS CLUSTER HERE.",
+        "",
+        "ARCHIVISTS LEFT FIELD JOURNALS BEARING",
+        "ADMIN OVERRIDE CIPHERS SCATTERED AMONG",
+        "DESKS AND READING TABLES."
+      ]
+    },
+    {
+      "id": "MEZZANINE_INDEX.TXT",
+      "label": "MEZZANINE_INDEX.TXT",
+      "dimension": "backrooms",
+      "biome": "library",
+      "kind": "feature",
+      "unlock": {
+        "type": "note",
+        "docType": "paper_note",
+        "noteId": 17
+      },
+      "lockedTitle": "FEATURE 02-M // ENCRYPTED",
+      "lockedHint": "READ 'ARCHIVIST SLIP' IN THE LIBRARY STACKS.",
+      "title": "FEATURE // UPPER OAK MEZZANINES",
+      "lines": [
+        "WALL-MOUNTED LADDERS ASCEND TO ELEVATED",
+        "OAK CATWALKS RINGING GRAND ARCHIVE HALLS.",
+        "",
+        "JOURNALS & SPARE TERMINALS FREQUENTLY",
+        "SPAWN ALONG UPPER-TIER LEDGES ABOVE THE",
+        "MAIN BOOKSHELF STACKS."
+      ]
+    },
+    {
+      "id": "LEVEL_FUN.TXT",
+      "label": "LEVEL_FUN.TXT",
+      "dimension": "backrooms",
+      "biome": "party",
+      "kind": "biome",
+      "unlock": {
+        "type": "note",
+        "docType": "sticky_note",
+        "noteId": 11
+      },
+      "lockedTitle": "SECTOR 06 // ENCRYPTED",
+      "lockedHint": "READ 'HAT ON' INSIDE SECTOR 06 PARTY HALLS.",
+      "title": "SECTOR 06 // PARTY HALLS",
+      "lines": [
+        "MUSTARD-YELLOW CLAY WALLS OVER DARK",
+        "CONFETTI CARPETING. BALLOONS DRIFT",
+        "SLOWLY ALONG THE CEILING.",
+        "",
+        "SECURITY ALERT:",
+        "- PARTYGOERS IGNORE SUBJECTS WEARING A",
+        "  PARTY HAT UNLESS PROVOKED OR A BALLOON",
+        "  IS POPPED NEARBY."
+      ]
+    },
+    {
+      "id": "CONFETTI_BANQUET.TXT",
+      "label": "CONFETTI_BANQUET.TXT",
+      "dimension": "backrooms",
+      "biome": "party",
+      "kind": "anomaly",
+      "unlock": {
+        "type": "note",
+        "docType": "paper_note",
+        "noteId": 16
+      },
+      "lockedTitle": "ANOMALY 06-C // ENCRYPTED",
+      "lockedHint": "READ 'PARTY INVITE SCRAP' IN SECTOR 06.",
+      "title": "ANOMALY // ENDLESS BANQUET TABLES",
+      "lines": [
+        "LONG WOODEN TABLES STOCKED WITH SLICED",
+        "FROSTED CAKES APPEAR THROUGHOUT SECTOR 06.",
+        "",
+        "EACH SLICE RESTORES A LITTLE STRENGTH,",
+        "THOUGH POPPING DECORATIVE BALLOONS ALERTS",
+        "EVERY PARTYGOER DOWN THE HALL AT ONCE."
+      ]
+    },
+    {
+      "id": "POWER_GRID.TXT",
+      "label": "POWER_GRID.TXT",
+      "dimension": "backrooms",
+      "biome": "power",
+      "kind": "biome",
+      "unlock": {
+        "type": "note",
+        "docType": "paper_note",
+        "noteId": 15
+      },
+      "lockedTitle": "SECTOR 03 // ENCRYPTED",
+      "lockedHint": "READ 'SUBSTATION WATCH' IN THE POWER STATION.",
+      "title": "SECTOR 03 // POWER STATION",
+      "lines": [
+        "SUBSTATION BREAKER DIAGNOSTICS:",
+        "- PACK HOUNDS PATROL STEAM PIPELINES.",
+        "- WORKSTATIONS CRAFT TOOLS & DOORS.",
+        "- JOURNALS BEARING ADMIN OVERRIDE KEYS",
+        "  OFTEN APPEAR BESIDE CONTROL CONSOLES."
+      ]
+    },
+    {
+      "id": "AIRLOCK_BYPASS.TXT",
+      "label": "AIRLOCK_BYPASS.TXT",
+      "dimension": "backrooms",
+      "biome": "power",
+      "kind": "feature",
+      "unlock": {
+        "type": "note",
+        "docType": "sticky_note",
+        "noteId": 18
+      },
+      "lockedTitle": "FEATURE 03-A // ENCRYPTED",
+      "lockedHint": "READ 'JUNCTION BOX' IN THE POWER STATION.",
+      "title": "SYSTEM // BREAKER AIRLOCK SECURITY",
+      "lines": [
+        "REINFORCED SECURITY BRICKWORK SEALS",
+        "SUBSTATION VAULTS BEHIND LOCKED AIRLOCKS.",
+        "",
+        "MATCH ALL 4 COLORED WIRES INSIDE NEARBY",
+        "POWER BOXES BEFORE THE 14-SECOND TIMER",
+        "TRIPS TO RELEASE SEALED STEEL DOORS."
+      ]
+    },
+    {
+      "id": "ARMORY_SECTOR.TXT",
+      "label": "ARMORY_SECTOR.TXT",
+      "dimension": "backrooms",
+      "biome": "armory",
+      "kind": "biome",
+      "unlock": {
+        "type": "note",
+        "docType": "paper_note",
+        "noteId": 22
+      },
+      "lockedTitle": "ARMORY VAULT // ENCRYPTED",
+      "lockedHint": "READ 'CAGE COUNT' INSIDE AN ARMORY VAULT.",
+      "title": "FACILITY // REINFORCED ARMORY VAULT",
+      "lines": [
+        "SEMI-RARE INDUSTRIAL STORAGE VAULTS BUILT",
+        "WITH HAZARD CURBS, PIPING & CRACKED MASONRY",
+        "ACROSS MAIN & SUBSTRUCTURE SECTORS.",
+        "",
+        "INVENTORY MANIFEST:",
+        "- PISTOLS MOUNTED ON WORKBENCHES & RACKS.",
+        "- COMPACT AMMO BOXES STOCKED WITH ROUNDS.",
+        "- FLASHLIGHTS & FIELD MRE RATIONS."
+      ]
+    },
+    {
+      "id": "PINE_FOREST.TXT",
+      "label": "PINE_FOREST.TXT",
+      "dimension": "backrooms",
+      "biome": "forest",
+      "kind": "biome",
+      "unlock": {
+        "type": "note",
+        "docType": "paper_note",
+        "noteId": 14
+      },
+      "lockedTitle": "SECTOR 07 // ENCRYPTED",
+      "lockedHint": "READ 'CAMPFIRE LOG' IN THE PINE FOREST.",
+      "title": "SECTOR 07 // PINE WOODLAND",
+      "lines": [
+        "EXPANSIVE CONIFER FORESTS WITH WINDING",
+        "EARTHEN TRAILS, FALLEN LOGS, AND BERRY",
+        "BUSHES THAT REGROW OVER TIME.",
+        "",
+        "HOSTILES ONLY PROWL UNDER NIGHTFALL AND",
+        "VANISH INTO SMOKE AT SUNRISE."
+      ]
+    },
+    {
+      "id": "OUTPOST_CAMPS.TXT",
+      "label": "OUTPOST_CAMPS.TXT",
+      "dimension": "backrooms",
+      "biome": "forest",
+      "kind": "feature",
+      "unlock": {
+        "type": "note",
+        "docType": "paper_note",
+        "noteId": 23
+      },
+      "lockedTitle": "FEATURE 07-C // ENCRYPTED",
+      "lockedHint": "READ 'TENT NOTICE' AT A FOREST OUTPOST.",
+      "title": "SETTLEMENT // SURVIVOR OUTPOSTS",
+      "lines": [
+        "CANVAS TENTS, SUPPLY CARTS, AND CAMPFIRES",
+        "SHELTER SMALL BANDS OF SURVIVORS.",
+        "",
+        "- CAMPFIRES WARD AWAY HOSTILES & HEAL HP.",
+        "- SURVIVORS FORAGE BERRIES & DEFEND CAMP.",
+        "- TREAT THEM KINDLY FOR RARE GIFTS."
+      ]
+    },
+    {
+      "id": "SKY_ANOMALY.TXT",
+      "label": "SKY_ANOMALY.TXT",
+      "dimension": "backrooms",
+      "biome": "forest",
+      "kind": "anomaly",
+      "unlock": {
+        "type": "note",
+        "docType": "paper_note",
+        "noteId": 24
+      },
+      "lockedTitle": "ANOMALY SKY // ENCRYPTED",
+      "lockedHint": "READ 'TIME CHECK' IN SECTOR 07 OR 08.",
+      "title": "ANOMALY // OPEN SOLAR SKY DOME",
+      "lines": [
+        "CEILING BOUNDARY ABSENT ABOVE WOODLAND",
+        "AND INFINITE SUBURBIA ZONES.",
+        "",
+        "OBSERVED SOLAR-LUNAR ROTATION: 10 MINUTES",
+        "PER FULL CYCLE. STARLIGHT PERSISTS ABOVE",
+        "THE HORIZON UNTIL FIRST DAWN."
+      ]
+    },
+    {
+      "id": "SUBURBIA.TXT",
+      "label": "SUBURBIA.TXT",
+      "dimension": "backrooms",
+      "biome": "suburb",
+      "kind": "biome",
+      "unlock": {
+        "type": "note",
+        "docType": "paper_note",
+        "noteId": 13
+      },
+      "lockedTitle": "SECTOR 08 // ENCRYPTED",
+      "lockedHint": "READ 'SUBURB PORCH NOTE' IN INFINITE SUBURBIA.",
+      "title": "SECTOR 08 // INFINITE SUBURBIA",
+      "lines": [
+        "PAVED ASPHALT STREETS, SIDEWALKS, AND",
+        "PAINTED CONCRETE HOMES BORDERING FORESTS.",
+        "",
+        "FURNISHED HOMES CONTAIN BEDS, CHESTS,",
+        "TERMINALS, AND LOCKED SAFES HOLDING",
+        "HANDFULS OF COINS FOR TRADE & SUPPLIES."
+      ]
+    },
+    {
+      "id": "GAS_STATION.TXT",
+      "label": "GAS_STATION.TXT",
+      "dimension": "backrooms",
+      "biome": "suburb",
+      "kind": "feature",
+      "unlock": {
+        "type": "note",
+        "docType": "paper_note",
+        "noteId": 25
+      },
+      "lockedTitle": "FEATURE 08-G // ENCRYPTED",
+      "lockedHint": "READ 'REGISTER SLIP' AT A SUBURB GAS STATION.",
+      "title": "FACILITY // ROADSIDE GAS & SAFES",
+      "lines": [
+        "SUBURB PARCELS OCCASIONALLY GENERATE",
+        "PAVED FUEL STATIONS STOCKED WITH COIN-",
+        "OPERATED VENDING MACHINES.",
+        "",
+        "DISPENSES ENERGY DRINKS, ALMOND WATER,",
+        "SNACK BARS, AND FRESH BERRIES."
+      ]
+    },
+    {
+      "id": "DREAM_REALM.TXT",
+      "label": "DREAM_REALM.TXT",
+      "dimension": "dream",
+      "biome": "dream",
+      "kind": "biome",
+      "unlock": {
+        "type": "note",
+        "docType": "paper_note",
+        "noteId": 26
+      },
+      "lockedTitle": "REM POCKET // ENCRYPTED",
+      "lockedHint": "READ 'SLEEP NOTE' IN THE DREAM SANCTUARY.",
+      "title": "REM POCKET // THE AMALGAM",
+      "lines": [
+        "A PURPLE-VIOLET ASTRAL CITADEL SUSPENDED",
+        "ABOVE AN ENDLESS BLACK STONE VOID.",
+        "",
+        "SILENT WATCHERS CALLED ANGELS DRIFT ALONG",
+        "THE BRIDGEWAYS, OBSERVING FROM AFAR.",
+        "STEPPING OFF THE LEDGES DROPS YOU HOME."
+      ]
+    },
+    {
+      "id": "BLACK_BLADE.TXT",
+      "label": "BLACK_BLADE.TXT",
+      "dimension": "dream",
+      "biome": "dream",
+      "kind": "anomaly",
+      "unlock": {
+        "type": "note",
+        "docType": "paper_note",
+        "noteId": 27
+      },
+      "lockedTitle": "RELIC BLADE // ENCRYPTED",
+      "lockedHint": "READ 'PEDESTAL SCRAP' IN THE AMALGAM KEEP.",
+      "title": "ARTIFACT // THE BLACK BLADE",
+      "lines": [
+        "SOUL-BOUND OBSIDIAN GREATSWORD ANCHORED",
+        "ATOP THE DREAM CITADEL PEDESTAL.",
+        "",
+        "PROPERTIES:",
+        "- EXCEPTIONALLY FAST, HEAVY CLEAVING BLOWS.",
+        "- SOUL-BOUND: ALWAYS RETURNS TO YOUR HAND",
+        "  AFTER DEATH, UNLIKE ORDINARY GEAR."
+      ]
+    },
+    {
+      "id": "LIGHTS_OUT.TXT",
+      "label": "LIGHTS_OUT.TXT",
+      "dimension": "backrooms",
+      "biome": "power_room",
+      "kind": "anomaly",
+      "unlock": {
+        "type": "note",
+        "docType": "sticky_note",
+        "noteId": 10
+      },
+      "lockedTitle": "GRID OUTAGE // ENCRYPTED",
+      "lockedHint": "READ 'BREAKER #3' IN THE POWER STATION.",
+      "title": "EMERGENCY // DIMENSION LIGHTS OUT",
+      "lines": [
+        "CASCADING BALLAST FAILURE CUTS ALL",
+        "OVERHEAD FLASHING LIGHTS ACROSS SECTORS.",
+        "",
+        "EMERGENCY RESPONSE:",
+        "- FOLLOW HUD SIGNAL TOWARD POWER ROOM.",
+        "- LOCATE THE GREEN POWER CALIBRATOR.",
+        "- ALIGN ALL 4 PHASE CHANNELS & ENGAGE",
+        "  MAIN BREAKER TO RESTORE ILLUMINATION."
+      ]
+    },
+    {
+      "id": "ELEVATOR_TRANSIT.TXT",
+      "label": "ELEVATOR_TRANSIT.TXT",
+      "dimension": "backrooms",
+      "kind": "feature",
+      "unlock": {
+        "type": "note",
+        "docType": "sticky_note",
+        "noteId": 19
+      },
+      "lockedTitle": "TRANSIT SHAFT // ENCRYPTED",
+      "lockedHint": "READ 'DOWN ONLY' NEAR A SECTOR ELEVATOR.",
+      "title": "TRANSIT // SUBSTRUCTURE ELEVATORS",
+      "lines": [
+        "SEALED BRUSHED-STEEL ELEVATOR SHAFTS",
+        "EMBEDDED INSIDE INDOOR BACKROOMS WALLS.",
+        "",
+        "OPERATIONAL NOTES:",
+        "- LOCKDOWN ACTIVE UNTIL 4 FLOPPY DISKS ARE",
+        "  LOADED INTO THE MAIN CONTROL PANEL.",
+        "- ONCE AUTHORIZED, PRESS THE CALL BUTTON",
+        "  TO DESCEND INTO THE SUBSTRUCTURE.",
+        "- ENTRY ELEVATORS ARE STRICTLY ONE-WAY."
+      ]
+    },
+    {
+      "id": "HOTEL_SECTOR.TXT",
+      "label": "HOTEL_SECTOR.TXT",
+      "dimension": "substructure",
+      "biome": "hotel",
+      "kind": "biome",
+      "unlock": {
+        "type": "note",
+        "docType": "paper_note",
+        "noteId": 19
+      },
+      "lockedTitle": "SUB-SECTOR H1 // ENCRYPTED",
+      "lockedHint": "READ 'BELLHOP'S LOG' IN THE SUBSTRUCTURE HOTEL.",
+      "title": "SUB-SECTOR H1 // GRAND HOTEL",
+      "lines": [
+        "ENDLESS BURGUNDY CARPETED HALLWAYS AND",
+        "WARM BRASS WALL SCONCES BENEATH THE MAIN",
+        "FACILITY LEVELS.",
+        "",
+        "- FURNISHED SUITES HOUSE BEDS, SAFES,",
+        "  TERMINALS, AND LOCKED CHESTS.",
+        "- SLEEPING HERE BINDS RESPAWN TO THE HOTEL."
+      ]
+    },
+    {
+      "id": "SUBSTRUCTURE_EXIT.TXT",
+      "label": "SUBSTRUCTURE_EXIT.TXT",
+      "dimension": "substructure",
+      "biome": "hotel",
+      "kind": "anomaly",
+      "unlock": {
+        "type": "note",
+        "docType": "sticky_note",
+        "noteId": 20
+      },
+      "lockedTitle": "SUB-SECTOR H1-E // ENCRYPTED",
+      "lockedHint": "READ 'EXIT LIFT' INSIDE THE HOTEL CORRIDORS.",
+      "title": "ANOMALY // ONE-WAY RETURN SHAFTS",
+      "lines": [
+        "THE RECEPTION ARRIVAL LIFT LOCKS AGAINST",
+        "ASCENT ONCE YOU STEP INTO THE HOTEL LOBBY.",
+        "",
+        "SURVIVOR GUIDANCE:",
+        "- EXPLORE LONG CORRIDORS TO FIND AN",
+        "  UPBOUND RETURN ELEVATOR SHAFT.",
+        "- DYING WITHOUT A HOTEL BED RESPAWNS YOU",
+        "  BACK UP IN THE COMPLEX."
+      ]
+    },
+    {
+      "id": "GARAGE_DECK.TXT",
+      "label": "GARAGE_DECK.TXT",
+      "dimension": "substructure",
+      "biome": "hotel",
+      "kind": "feature",
+      "unlock": {
+        "type": "note",
+        "docType": "sticky_note",
+        "noteId": 14
+      },
+      "lockedTitle": "DECK G1 // ENCRYPTED",
+      "lockedHint": "READ 'EMPTY CABS' DOWN ON THE G1 PARKING DECK.",
+      "title": "SUB-SECTOR H1 // DECK G1 PARKING",
+      "lines": [
+        "SUBTERRANEAN CONCRETE PARKING DECK BUILT",
+        "DIRECTLY BENEATH THE GRAND HOTEL CORRIDORS.",
+        "",
+        "HAZARD REPORT:",
+        "- DRIVERLESS VEHICLES PATROL MAIN LANES.",
+        "- FACELINGS, HOUNDS, RECLUSES, AND RARE",
+        "  HOLLOW MAWS ROAM BETWEEN BAY ROWS.",
+        "- CHECK CHAIN-LINK CAGES FOR GEAR."
+      ]
+    },
+    {
+      "id": "ARCADE_SECTOR.TXT",
+      "label": "ARCADE_SECTOR.TXT",
+      "dimension": "substructure",
+      "biome": "arcade",
+      "kind": "biome",
+      "unlock": {
+        "type": "note",
+        "docType": "sticky_note",
+        "noteId": 13
+      },
+      "lockedTitle": "SUB-SECTOR A1 // ENCRYPTED",
+      "lockedHint": "READ 'CABINET #07' INSIDE A NEON ARCADE.",
+      "title": "SUB-SECTOR A1 // NEON ARCADE",
+      "lines": [
+        "MULTI-ROOM RETRO ARCADES BREAK AWAY FROM",
+        "THE HOTEL CORRIDOR GRID IN DARK POCKETS",
+        "LIT BY PINK NEON STRIPS & OVERHEAD WIRES.",
+        "",
+        "HAZARD NOTICE:",
+        "- FACELINGS REGULARLY OCCUPY CABINETS.",
+        "- NEVER CLICK A CABINET THEY ARE PLAYING",
+        "  OR TOUCH AN ATTACHED FACELING, OR EVERY",
+        "  NEARBY ENTITY TURNS VIOLENT IMMEDIATELY."
+      ]
+    },
+    {
+      "id": "OFFICE_SECTOR.TXT",
+      "label": "OFFICE_SECTOR.TXT",
+      "dimension": "substructure",
+      "biome": "office",
+      "kind": "biome",
+      "unlock": {
+        "type": "note",
+        "docType": "sticky_note",
+        "noteId": 12
+      },
+      "lockedTitle": "SUB-SECTOR O1 // ENCRYPTED",
+      "lockedHint": "READ 'AFTER HOURS' IN THE OFFICE COMPLEX.",
+      "title": "SUB-SECTOR O1 // CORPORATE OFFICE",
+      "lines": [
+        "VAST ABANDONED OFFICE WINGS CARVED DEEP",
+        "INTO THE SUBSTRUCTURE UNDER DRONING",
+        "ACOUSTIC DROP CEILINGS & COLD FLUORESCENTS.",
+        "",
+        "SECTOR NOTES:",
+        "- ENDLESS CUBICLE ROWS, GLASS CONFERENCE",
+        "  SUITES, BREAK ROOMS & SERVER ARCHIVES.",
+        "- CHECK FILING DESKS & CHESTS FOR SUPPLIES;",
+        "  WATCH FOR SUITED FACELINGS AFTER HOURS."
+      ]
+    },
+    {
+      "id": "SECURITY_SECTOR.TXT",
+      "label": "SECURITY_SECTOR.TXT",
+      "dimension": "substructure",
+      "biome": "security",
+      "kind": "biome",
+      "unlock": {
+        "type": "note",
+        "docType": "sticky_note",
+        "noteId": 21
+      },
+      "lockedTitle": "SUB-SECTOR S1 // ENCRYPTED",
+      "lockedHint": "READ 'TAPE WALL' IN SUB-SECTOR S1 SECURITY.",
+      "title": "SUB-SECTOR S1 // SECURITY ROOM",
+      "lines": [
+        "HEAVILY SHIELDED SURVEILLANCE BUNKER",
+        "BURIED INSIDE THE SUBSTRUCTURE MONITORING",
+        "ALL SECTORS & ARCHIVED 1993 TAPES.",
+        "",
+        "RECOVERY PROCEDURE:",
+        "- SEARCH SUB-SECTOR H1 TELEVISIONS FOR",
+        "  8 ARCHIVED SPRING '93 VHS TAPES.",
+        "- WATCH EACH ON A TV TO LOCK SIGNAL,",
+        "  THEN LOAD ALL 8 INTO THE PANEL TO",
+        "  COMPILE THE MASTER HARD DRIVE."
+      ]
+    },
+    {
+      "id": "RUN_SECTOR.TXT",
+      "label": "RUN_SECTOR.TXT",
+      "dimension": "run",
+      "biome": "run",
+      "kind": "dimension",
+      "unlock": {
+        "type": "note",
+        "docType": "sticky_note",
+        "noteId": 22
+      },
+      "lockedTitle": "THE PURGE // ENCRYPTED",
+      "lockedHint": "READ 'IF YOU PULL IT' IN SUB-SECTOR S1.",
+      "title": "DIMENSION // THE PURGE",
+      "lines": [
+        "COLLAPSING CONDUIT TRIGGERED WHEN THE",
+        "DIRECT REALITY TEAR TO THE COMPLEX IS",
+        "SHUT DOWN FROM THE OVERRIDE TERMINAL.",
+        "",
+        "CRITICAL WARNING:",
+        "- FLOORING COLLAPSES INTO OPEN VOID.",
+        "- HOSTILES PURSUING FROM BEHIND.",
+        "- REACH THE EXIT DOORWAY TO SEVER THE",
+        "  TEAR AND RETURN TO OAKRIDGE (SECTOR 04)."
+      ]
+    },
+    {
+      "id": "DISK_SECTOR_00.LOG",
+      "label": "DISK_SECTOR_00.LOG",
+      "dimension": "backrooms",
+      "kind": "disk",
+      "unlock": {
+        "type": "event",
+        "event": "decrypt_disk_0",
+        "dimension": "backrooms"
+      },
+      "lockedTitle": "FLOPPY #1 BALLAST_NODE // ENCRYPTED",
+      "lockedHint": "DECRYPT FLOPPY DISK #1 IN DECRYPT.EXE TO RECOVER LOG.",
+      "title": "SECTOR 00 // ELENA ROSTOVA — LOG #1",
+      "lines": [
+        "DISK SECTOR : #1 BALLAST_NODE",
+        "AUTHOR      : E. ROSTOVA // LEAD CARTOGRAPHER",
+        "",
+        "PROJECT THRESHOLD FIELD NOTE:",
+        "- DRONES LOST SIGNAL 4 SEC POST-RIFT.",
+        "- AFTER UTAH '88, VELUM USED PRISONERS &",
+        "  DESPERATE LOCALS ON 2 AM SHUTTLES.",
+        "- SYS-OP: CHECK LOGS #2-#4 FOR OVERRIDE."
+      ]
+    },
+    {
+      "id": "DISK_RED_TRIAGE.LOG",
+      "label": "DISK_RED_TRIAGE.LOG",
+      "dimension": "backrooms",
+      "kind": "disk",
+      "unlock": {
+        "type": "event",
+        "event": "decrypt_disk_1",
+        "dimension": "backrooms"
+      },
+      "lockedTitle": "FLOPPY #2 TRIAGE_KEY // ENCRYPTED",
+      "lockedHint": "DECRYPT FLOPPY DISK #2 IN DECRYPT.EXE TO RECOVER LOG.",
+      "title": "SECTOR 01 // ELENA ROSTOVA — LOG #2",
+      "lines": [
+        "DISK SECTOR : #2 TRIAGE_KEY",
+        "AUTHOR      : E. ROSTOVA // LEAD CARTOGRAPHER",
+        "",
+        "SENSORY DEPRIVATION AUDIT:",
+        "- THEY LOCKED PEOPLE IN DARK BOXES FOR",
+        "  48 HOURS JUST TO WATCH IT REACT.",
+        "- THOSE THINGS DOWN HERE AREN'T WILD.",
+        "- THEY BIRTHED WHAT HUNTS THESE HALLS."
+      ]
+    },
+    {
+      "id": "DISK_POOL_PUMP.LOG",
+      "label": "DISK_POOL_PUMP.LOG",
+      "dimension": "backrooms",
+      "kind": "disk",
+      "unlock": {
+        "type": "event",
+        "event": "decrypt_disk_2",
+        "dimension": "backrooms"
+      },
+      "lockedTitle": "FLOPPY #3 PUMP_GRID // ENCRYPTED",
+      "lockedHint": "DECRYPT FLOPPY DISK #3 IN DECRYPT.EXE TO RECOVER LOG.",
+      "title": "SECTOR 05 // ELENA ROSTOVA — LOG #3",
+      "lines": [
+        "DISK SECTOR : #3 PUMP_GRID",
+        "AUTHOR      : E. ROSTOVA // LEAD CARTOGRAPHER",
+        "",
+        "INTERNAL DISPATCH — INTERCEPTED:",
+        "- VANCE FORGED 'VOLUNTARY QUIT' FORMS",
+        "  AND SENT FAMILIES EMPTY CHECKS.",
+        "- HE KILLED THE ELEVATORS HIMSELF.",
+        "- I AM GOING TO FRY DRIVE 03 TONIGHT."
+      ]
+    },
+    {
+      "id": "DISK_ARCHIVE_SIG.LOG",
+      "label": "DISK_ARCHIVE_SIG.LOG",
+      "dimension": "backrooms",
+      "kind": "disk",
+      "unlock": {
+        "type": "event",
+        "event": "decrypt_disk_3",
+        "dimension": "backrooms"
+      },
+      "lockedTitle": "FLOPPY #4 ELEVATOR_SIG // ENCRYPTED",
+      "lockedHint": "DECRYPT FLOPPY DISK #4 IN DECRYPT.EXE TO RECOVER LOG.",
+      "title": "SECTOR 02 // ELENA ROSTOVA — LOG #4",
+      "lines": [
+        "DISK SECTOR : #4 ELEVATOR_SIG",
+        "AUTHOR      : E. ROSTOVA // LEAD CARTOGRAPHER",
+        "",
+        "FINAL RELAY KEY:",
+        "- IF YOU ARE SYS-OP LEVEL 2, VANCE",
+        "  LIED ABOUT EVERYTHING.",
+        "- LOAD ALL 4 DISKS, PULL MY 8 SPRING",
+        "  '93 REELS FROM HOTEL TVS, WATCH EACH,",
+        "  AND BRING THEM TO SUB-SECTOR S1."
+      ]
+    },
+    {
+      "id": "BLACKOUT_ORDER.LOG",
+      "label": "BLACKOUT_ORDER.LOG",
+      "dimension": "prologue",
+      "kind": "system",
+      "unlock": {
+        "type": "note",
+        "docType": "newspaper",
+        "noteId": 3
+      },
+      "lockedTitle": "PROTOCOL BLACKOUT // SEALED",
+      "lockedHint": "READ THE NOV 12 EXTRA NEWSPAPER IN OAKRIDGE.",
+      "title": "DIRECTIVE // PROTOCOL BLACKOUT (1993)",
+      "lines": [
+        "CLASSIFICATION : EYES ONLY // VELUM CORP.",
+        "AUTHORITY      : DR. J. VANCE / DoD BLACK",
+        "",
+        "CONTAINMENT COVER-UP ORDER:",
+        "- ALL OAKRIDGE HIGHWAYS BARRICADED",
+        "  UNDER 'ROAD CLOSED' FEDERAL CORDON.",
+        "- CIVILIAN RECORDS SCRUBBED; TOWN",
+        "  ERASED FROM REGIONAL MAPS."
+      ]
+    },
+    {
+      "id": "SITE_B_TRACE.LOG",
+      "label": "SITE_B_TRACE.LOG",
+      "dimension": "prologue",
+      "kind": "system",
+      "unlock": {
+        "type": "note",
+        "docType": "paper_note",
+        "noteId": 5
+      },
+      "lockedTitle": "SITE B // SIGNAL MISSING",
+      "lockedHint": "READ 'NORTH RIDGE DISPATCH' AT THE FIELD-OPS CAMP.",
+      "title": "TRACE // ANNEX SITE B (NORTH RIDGE)",
+      "lines": [
+        "BEACON SOURCE  : CLOSED-BAND RELAY",
+        "LAST LOCATION  : NE PINE RIDGE (+81, -122)",
+        "",
+        "INTERCEPTED TRAFFIC:",
+        "- VANCE REFUSED PENTAGON EXTRACTION.",
+        "- FOLLOW THE OVERGROWN DIRT TRACK &",
+        "  SPARSE CONES BEHIND FIELD-OPS CAMP.",
+        "- WATCH FOR THE RED MAST IN THE PINES."
+      ]
+    },
+    {
+      "id": "VANCE_INCIDENT.LOG",
+      "label": "VANCE_INCIDENT.LOG",
+      "dimension": "prologue",
+      "kind": "system",
+      "unlock": {
+        "type": "event",
+        "event": "vance_defeated",
+        "dimension": "prologue"
+      },
+      "lockedTitle": "PROJECT THRESHOLD // FINAL FILE",
+      "lockedHint": "CONFRONT DR. JULIAN VANCE INSIDE ANNEX SITE B.",
+      "title": "ARCHIVE // DR. VANCE & GATE B TRUTH",
+      "lines": [
+        "STATUS         : ANCHOR COLLAPSED",
+        "SUBJECT        : DR. JULIAN VANCE [KIA]",
+        "",
+        "FINAL DISPOSITION:",
+        "- OAKRIDGE EVACUEES WERE SEALED IN",
+        "  SECTOR 04 STASIS — NOT EVACUATED.",
+        "- ELENA ROSTOVA FRIED DRIVE 03 RELAY",
+        "  SO THE BREACH COULD NOT CONSUME THEM.",
+        "- VANCE'S POCKET CORE IS TERMINATED.",
+        "  THE HUM OVER OAKRIDGE HAS FADED."
+      ]
+    }
+  ]
+}

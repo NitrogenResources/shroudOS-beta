@@ -1,0 +1,67 @@
+{
+  "id": "office",
+  "name": "Sub-Sector O1 // Corporate Office",
+  "dimension": "substructure",
+  "builtin": true,
+  "enabled": true,
+  "floorBlock": "office_carpet",
+  "wallBlock": "office_wall",
+  "ceilingBlock": "office_ceiling",
+  "lightBlock": "flashing_light",
+  "pillarBlock": "pillar",
+  "trimBlock": "cubicle_wall",
+  "ceilingHeight": 6,
+  "corridorScale": 24,
+  "corridorWidth": 4,
+  "wallDensity": 0.36,
+  "roomChance": 0.78,
+  "pillarDensity": 0.25,
+  "voidChance": 0,
+  "lightSpacing": 6,
+  "propDensity": 0.85,
+  "waterLevel": 0,
+  "regionScale": 0.006,
+  "spawnThreshold": 0.35,
+  "outdoor": false,
+  "ambientColor": [
+    0.17,
+    0.18,
+    0.19
+  ],
+  "fogColor": [
+    0.02,
+    0.024,
+    0.028
+  ],
+  "ambientMinGap": 5,
+  "ambientMaxGap": 14,
+  "ambientVolMin": 0.35,
+  "ambientVolMax": 0.55,
+  "ambientFallback": "hotel",
+  "wallText": {
+    "enabled": true,
+    "messages": [
+      "OVERTIME IS MANDATORY",
+      "CHECK YOUR INBOX",
+      "MEETING AT 3:00 AM",
+      "DO NOT LEAVE YOUR CUBICLE",
+      "THE PRINTER NEVER STOPS",
+      "HR IS WATCHING",
+      "FLOOR 4 HAS NO EXIT",
+      "> WEATHER.CLEAR",
+      "> CLOCK.DAWN",
+      "> VITAL.PATCH"
+    ]
+  },
+  "runPalette": {
+    "floor": "office_carpet",
+    "wall": "office_wall",
+    "ceiling": "office_ceiling",
+    "trim": "cubicle_wall",
+    "propHurdle": "desk",
+    "propTall": "cubicle_wall",
+    "propAccent": "filing_cabinet",
+    "outdoor": false
+  },
+  "notes": "56x50 multi-wing building with cubicle bullpen, reception, breakroom, and offices."
+}

@@ -1,0 +1,17 @@
+{
+  "type": "velum:crafting_shapeless",
+  "category": "upgrade",
+  "baseItem": "pistol_flashlight",
+  "ingredients": [
+    {
+      "item": "pistol_flashlight"
+    },
+    {
+      "item": "battery"
+    }
+  ],
+  "result": {
+    "item": "pistol_flashlight",
+    "count": 1
+  }
+}

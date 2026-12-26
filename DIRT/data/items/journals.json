@@ -1,0 +1,17 @@
+[
+  {
+    "id": "journal",
+    "name": "JOURNAL",
+    "category": "journal",
+    "maxStack": 1,
+    "color": [
+      0.62,
+      0.44,
+      0.24
+    ],
+    "texture": "journal.png",
+    "excludeFromNpcTrades": true,
+    "useAction": "open_journal",
+    "hudUseAction": "read"
+  }
+]

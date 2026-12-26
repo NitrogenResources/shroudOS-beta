@@ -1,0 +1,21 @@
+{
+  "id": "diner_register",
+  "numericId": 128,
+  "name": "CASH REGISTER",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "model": "diner_register.geo.json",
+  "components": { "light_passthrough": true },
+  "maxStack": 16,
+  "indestructible": true,
+  "directional": true,
+  "collisionBox": [[0.12, 0, 0.14, 0.88, 0.72, 0.86]],
+  "selectionBox": [[0.12, 0, 0.14, 0.88, 0.74, 0.86]],
+  "faces": {
+    "all": { "color": [0.80, 0.80, 0.82], "texture": "diner_register.png" }
+  },
+  "sounds": { "break": "metal_break", "place": "metal_place", "step": "metal_step" },
+  "acousticReflectance": 0.84,
+  "interact": { "type": "diner_register", "hudAction": "use" }
+}

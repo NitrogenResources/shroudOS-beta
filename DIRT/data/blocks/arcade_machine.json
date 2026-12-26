@@ -1,0 +1,113 @@
+{
+  "id": "arcade_machine",
+  "numericId": 86,
+  "name": "ARCADE MACHINE",
+  "solid": true,
+  "opaque": false,
+  "shape": "arcade_machine",
+  "components": {
+    "light_passthrough": true,
+    "procedural_shape": true,
+    "tall_appliance": true,
+    "arcade_aggro": true
+  },
+  "directional": true,
+  "lightLevel": 0.24,
+  "lightColor": [
+    1,
+    0.025,
+    0.84
+  ],
+  "collisionBox": [
+    [
+      0.06,
+      0,
+      0.06,
+      0.94,
+      1,
+      0.94
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.06,
+      0,
+      0.06,
+      0.94,
+      1,
+      0.94
+    ]
+  ],
+  "tool": "pickaxe",
+  "breakTime": 2,
+  "defaultBreakTime": 4.2,
+  "maxStack": 16,
+  "faces": {
+    "all": {
+      "color": [
+        0.1,
+        0.16,
+        0.12
+      ],
+      "texture": "arcade_side.png"
+    },
+    "top": {
+      "color": [
+        0.12,
+        0.2,
+        0.14
+      ],
+      "texture": "arcade_top.png"
+    },
+    "front": {
+      "color": [
+        0.22,
+        0.88,
+        0.38
+      ],
+      "texture": "arcade_front.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "entityRender": true,
+  "entityTexture": "arcade_machine.png",
+  "offEntityTexture": "arcade_machine_off.png",
+  "entityTextures": [
+    "arcade_machine_astro_blitz.png",
+    "arcade_machine_brick_smash.png",
+    "arcade_machine_neon_viper.png",
+    "arcade_machine_bit_chomp.png"
+  ],
+  "offEntityTextures": [
+    "arcade_machine_astro_blitz_off.png",
+    "arcade_machine_brick_smash_off.png",
+    "arcade_machine_neon_viper_off.png",
+    "arcade_machine_bit_chomp_off.png"
+  ],
+  "model": "arcade_machine.geo.json",
+  "emissive": true,
+  "lightsOutOff": true,
+  "acousticReflectance": 0.66,
+  "emitOffset": [
+    0,
+    -0.48,
+    0
+  ],
+  "lightOnlyTopHalf": true,
+  "interact": {
+    "type": "open_arcade",
+    "hudAction": "use"
+  },
+  "placement": {
+    "tallTwoBlock": true,
+    "faceTowardPlayer": true,
+    "randomVariantShift": 4,
+    "randomVariantMask": 3,
+    "randomVariantCount": 4
+  },
+  "minToolTier": 2
+}

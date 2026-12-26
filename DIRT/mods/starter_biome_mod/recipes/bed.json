@@ -1,0 +1,18 @@
+{
+  "type": "velum:crafting_shaped",
+  "pattern": [
+    "WWW",
+    "PPP"
+  ],
+  "key": {
+    "W": "wool_white",
+    "P": [
+      "oak_planks",
+      "pine_planks"
+    ]
+  },
+  "result": {
+    "item": "bed",
+    "count": 1
+  }
+}

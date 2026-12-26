@@ -1,0 +1,34 @@
+{
+  "id": "red_wall",
+  "numericId": 8,
+  "name": "Red Wall",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.58,
+        0.16,
+        0.16
+      ],
+      "texture": "red_wall.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.88,
+  "proceduralWall": true,
+  "minToolTier": 2,
+  "breakTime": 2.8,
+  "components": {
+    "grunge": {
+      "dirt": 0.72,
+      "rust": 0.55,
+      "blood": 0.36
+    }
+  }
+}

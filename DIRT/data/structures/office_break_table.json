@@ -1,0 +1,14 @@
+{
+  "id": "office_break_table",
+  "size": [3, 1, 1],
+  "palette": {
+    "CE": { "id": "chair", "meta": 1 },
+    "D": { "id": "desk", "meta": 1 },
+    "CW": { "id": "chair", "meta": 3 }
+  },
+  "blocks": [
+    { "pos": [0, 0, 0], "key": "CE" },
+    { "pos": [1, 0, 0], "key": "D" },
+    { "pos": [2, 0, 0], "key": "CW" }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "security",
+  "name": "Sub-Sector S1 // Security Room",
+  "dimension": "substructure",
+  "builtin": true,
+  "enabled": true,
+  "floorBlock": "security_floor",
+  "wallBlock": "security_wall",
+  "ceilingBlock": "security_ceiling",
+  "lightBlock": "flashing_light",
+  "pillarBlock": "security_trim",
+  "trimBlock": "security_trim",
+  "ceilingHeight": 7,
+  "corridorScale": 21,
+  "corridorWidth": 5,
+  "wallDensity": 0.35,
+  "roomChance": 1,
+  "pillarDensity": 0.25,
+  "voidChance": 0,
+  "lightSpacing": 6,
+  "propDensity": 0.85,
+  "waterLevel": 0,
+  "regionScale": 0.008,
+  "spawnThreshold": 0.5,
+  "outdoor": false,
+  "ambientColor": [
+    0.14,
+    0.16,
+    0.18
+  ],
+  "fogColor": [
+    0.015,
+    0.02,
+    0.025
+  ],
+  "ambientMinGap": 4,
+  "ambientMaxGap": 11,
+  "ambientVolMin": 0.35,
+  "ambientVolMax": 0.55,
+  "ambientFallback": "server_room",
+  "wallText": {
+    "enabled": false,
+    "messages": []
+  },
+  "notes": "21x21 fortified security hub housing security monitors, breach panels, and elevator lockdown override."
+}

@@ -1,0 +1,14 @@
+{
+  "type": "velum:crafting_shaped",
+  "pattern": [
+    "SS",
+    "SS"
+  ],
+  "key": {
+    "S": "string"
+  },
+  "result": {
+    "item": "wool_white",
+    "count": 1
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "trash_can",
+  "numericId": 157,
+  "name": "TRASH CAN",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "model": "trash_can.geo.json",
+  "directional": false,
+  "components": {
+    "light_passthrough": true
+  },
+  "collisionBox": [
+    [
+      0.1875,
+      0,
+      0.1875,
+      0.8125,
+      0.94,
+      0.8125
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.15,
+      0,
+      0.15,
+      0.85,
+      1,
+      0.85
+    ]
+  ],
+  "breakTime": 1,
+  "defaultBreakTime": 1.4,
+  "maxStack": 32,
+  "faces": {
+    "all": {
+      "color": [
+        0.24,
+        0.31,
+        0.25
+      ],
+      "texture": "trash_can.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "acousticReflectance": 0.7
+}

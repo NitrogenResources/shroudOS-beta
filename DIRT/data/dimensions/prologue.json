@@ -1,0 +1,59 @@
+{
+  "id": "prologue",
+  "name": "1993 // OAKRIDGE",
+  "builtin": true,
+  "baseDimension": "prologue",
+  "defaultBiome": "prologue_town",
+  "outdoor": true,
+  "clouds": {
+    "enabled": true,
+    "height": 108,
+    "thickness": 4,
+    "speed": 1.2
+  },
+  "dynamicDayNight": true,
+  "lightsOutEnabled": false,
+  "rainEnabled": true,
+  "rainPoison": false,
+  "ephemeral": false,
+  "persistChunks": true,
+  "persistentWaypoints": true,
+  "allowProceduralWallText": false,
+  "biomeGlitchEnabled": false,
+  "franticLights": false,
+  "topCapY": 64,
+  "voidThreshold": -4,
+  "voidBehavior": "none",
+  "mobSpawnTimer": 9999,
+  "mobDespawnDist": 120,
+  "disableLightReaction": true,
+  "ambientBiomeOverride": "forest",
+  "multiplayerSynced": false,
+  "defaultSpawn": {
+    "x": -10.5,
+    "y": 21,
+    "z": 28.5,
+    "yaw": -90
+  },
+  "skyTop": [
+    0.16,
+    0.21,
+    0.42
+  ],
+  "skyBottom": [
+    0.88,
+    0.42,
+    0.18
+  ],
+  "fogColor": [
+    0.72,
+    0.44,
+    0.3
+  ],
+  "ambientColor": [
+    0.42,
+    0.31,
+    0.26
+  ],
+  "notes": "Real-world 1990s Oakridge town dimension: sunrise-locked intro prologue that opens permanently into a quarantined, endless forested dimension after completing Run and viewing the credits."
+}

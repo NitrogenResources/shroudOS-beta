@@ -1,0 +1,55 @@
+{
+  "id": "dream_diner",
+  "name": "REM POCKET // MONOCHROME DINER",
+  "builtin": true,
+  "baseDimension": "dream",
+  "parentDimension": "dream",
+  "isDefaultVariant": false,
+  "variantPriority": 10,
+  "doorRanges": [
+    {
+      "min": 201,
+      "max": 300
+    }
+  ],
+  "halfExtent": 36,
+  "defaultBiome": "diner",
+  "outdoor": false,
+  "lightsOutEnabled": false,
+  "rainEnabled": false,
+  "ephemeral": true,
+  "persistChunks": false,
+  "persistentWaypoints": false,
+  "allowProceduralWallText": false,
+  "biomeGlitchEnabled": false,
+  "franticLights": false,
+  "topCapY": 24,
+  "hasWakeBed": false,
+  "voidThreshold": 1,
+  "voidBehavior": "wake",
+  "mobSpawnTimer": 9999,
+  "mobDespawnDist": 64,
+  "disableLightReaction": true,
+  "maxBlockEntityDist": null,
+  "ambientBiomeOverride": "diner",
+  "allowedLightBlocks": null,
+  "multiplayerSynced": false,
+  "defaultSpawn": {
+    "x": -8.5,
+    "y": 4,
+    "z": 14.5,
+    "yaw": -90
+  },
+  "fogColor": [
+    0.02,
+    0.02,
+    0.02
+  ],
+  "ambientColor": [
+    0.78,
+    0.78,
+    0.8
+  ],
+  "dinerCrt": true,
+  "notes": "Monochrome 1950s diner floating in pure matte black void, accessed through Limbo doors 201-300."
+}

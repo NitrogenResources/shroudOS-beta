@@ -1,0 +1,46 @@
+{
+  "id": "run",
+  "name": "The Purge // Collapse Corridor",
+  "dimension": "run",
+  "builtin": true,
+  "enabled": true,
+  "floorBlock": "security_floor",
+  "wallBlock": "security_wall",
+  "ceilingBlock": "security_ceiling",
+  "lightBlock": "red_flashing_light",
+  "pillarBlock": "security_trim",
+  "trimBlock": "security_trim",
+  "ceilingHeight": 7,
+  "corridorScale": 14,
+  "corridorWidth": 9,
+  "wallDensity": 0.25,
+  "roomChance": 0,
+  "pillarDensity": 0.2,
+  "voidChance": 0.15,
+  "lightSpacing": 4,
+  "propDensity": 0.7,
+  "waterLevel": 0,
+  "regionScale": 0.01,
+  "spawnThreshold": 0,
+  "outdoor": false,
+  "ambientColor": [
+    0.24,
+    0.09,
+    0.1
+  ],
+  "fogColor": [
+    0.045,
+    0.008,
+    0.012
+  ],
+  "ambientMinGap": 1.5,
+  "ambientMaxGap": 4.5,
+  "ambientVolMin": 0.46,
+  "ambientVolMax": 0.66,
+  "ambientFallback": "red",
+  "wallText": {
+    "enabled": false,
+    "messages": []
+  },
+  "notes": "Emergency multi-biome chase corridor leading toward the glowing green exit doorway."
+}

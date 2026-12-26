@@ -1,0 +1,16 @@
+{
+  "id": "hotel_concierge_lounge",
+  "size": [1, 2, 5],
+  "palette": {
+    "CS": { "id": "chair", "meta": 2 },
+    "CN": { "id": "chair", "meta": 0 },
+    "D": { "id": "desk", "meta": 0 },
+    "L": { "id": "candelabra", "meta": 0 }
+  },
+  "blocks": [
+    { "pos": [0, 0, 0], "key": "CS" },
+    { "pos": [0, 0, 2], "key": "D" },
+    { "pos": [0, 1, 2], "key": "L" },
+    { "pos": [0, 0, 4], "key": "CN" }
+  ]
+}

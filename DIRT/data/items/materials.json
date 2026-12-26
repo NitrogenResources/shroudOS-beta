@@ -1,0 +1,185 @@
+[
+  {
+    "id": "battery",
+    "name": "BATT",
+    "category": "material",
+    "maxStack": 16,
+    "color": [
+      0.22,
+      0.85,
+      0.35
+    ],
+    "texture": "battery.png",
+    "rechargesChargeable": true
+  },
+  {
+    "id": "glass_shard",
+    "name": "GLASS",
+    "category": "material",
+    "maxStack": 64,
+    "color": [
+      0.72,
+      0.92,
+      0.98
+    ],
+    "texture": "glass_shard.png"
+  },
+  {
+    "id": "metal_scraps",
+    "name": "SCRAP",
+    "category": "material",
+    "maxStack": 64,
+    "color": [
+      0.58,
+      0.62,
+      0.66
+    ],
+    "texture": "metal_scraps.png"
+  },
+  {
+    "id": "wires",
+    "name": "WIRES",
+    "category": "material",
+    "maxStack": 64,
+    "color": [
+      0.85,
+      0.32,
+      0.24
+    ],
+    "texture": "wires.png"
+  },
+  {
+    "id": "flashlight",
+    "name": "FLSH",
+    "category": "tool",
+    "toolType": "flashlight",
+    "breakingTool": false,
+    "maxStack": 1,
+    "maxCharge": 120,
+    "model": "flashlight.geo.json",
+    "modelTexture": "flashlight_model.png",
+    "texture": "flashlight.png",
+    "color": [
+      0.95,
+      0.88,
+      0.45
+    ],
+    "attackCooldown": 0.5,
+    "damage": 2,
+    "useAction": "toggle_flashlight"
+  },
+  {
+    "id": "coin",
+    "name": "COIN",
+    "category": "material",
+    "maxStack": 999,
+    "utilitySlot": "coin",
+    "color": [
+      0.96,
+      0.8,
+      0.22
+    ],
+    "texture": "coin.png"
+  },
+  {
+    "id": "marker",
+    "name": "MARKER",
+    "category": "tool",
+    "maxStack": 1,
+    "color": [
+      0.16,
+      0.16,
+      0.2
+    ],
+    "texture": "marker.png",
+    "useAction": "wall_write",
+    "hudUseAction": "write",
+    "requiresTarget": true
+  },
+  {
+    "id": "pistol_ammo",
+    "name": "AMMO",
+    "category": "material",
+    "maxStack": 64,
+    "color": [
+      0.86,
+      0.68,
+      0.26
+    ],
+    "texture": "pistol_ammo.png"
+  },
+  {
+    "id": "lockpick",
+    "name": "LOCKPICK",
+    "category": "material",
+    "maxStack": 999,
+    "utilitySlot": "lockpick",
+    "color": [
+      0.74,
+      0.78,
+      0.84
+    ],
+    "texture": "lockpick.png"
+  },
+  {
+    "id": "stone_shard",
+    "name": "SHARD",
+    "category": "material",
+    "maxStack": 32,
+    "throwable": true,
+    "throwCooldown": 0.35,
+    "throwSpeed": 18.0,
+    "throwUpwardBoost": 2.1,
+    "fuseTime": 4.0,
+    "explosionRadius": 14,
+    "explosionDamage": 2,
+    "explosionKnockback": 2.5,
+    "explosionEffect": "stone_chip",
+    "explosionKind": "stone_shard",
+    "hudUseAction": "throw",
+    "projectileModel": "stone_shard.geo.json",
+    "color": [
+      0.66,
+      0.69,
+      0.74
+    ],
+    "texture": "stone_shard.png"
+  },
+  {
+    "id": "empty_can",
+    "name": "EMPTY CAN",
+    "category": "material",
+    "maxStack": 16,
+    "color": [
+      0.72,
+      0.76,
+      0.8
+    ],
+    "texture": "empty_can.png"
+  },
+  {
+    "id": "clatter_can",
+    "name": "CLATTER CAN",
+    "category": "tool",
+    "breakingTool": false,
+    "maxStack": 8,
+    "throwable": true,
+    "throwCooldown": 0.45,
+    "throwSpeed": 16.5,
+    "throwUpwardBoost": 2.4,
+    "fuseTime": 4.5,
+    "explosionRadius": 28,
+    "explosionDamage": 1,
+    "explosionKnockback": 1.5,
+    "explosionEffect": "stone_chip",
+    "explosionKind": "clatter_can",
+    "hudUseAction": "throw",
+    "projectileModel": "clatter_can.geo.json",
+    "color": [
+      0.82,
+      0.72,
+      0.46
+    ],
+    "texture": "clatter_can.png"
+  }
+]

@@ -1,0 +1,117 @@
+{
+  "id": "locked_door",
+  "numericId": 38,
+  "name": "AIRLOCK",
+  "solid": true,
+  "opaque": false,
+  "shape": "door",
+  "components": {
+    "light_passthrough": true,
+    "procedural_shape": true
+  },
+  "dynamicSolid": true,
+  "unbreakableWhenLocked": true,
+  "directional": true,
+  "collisionBoxStates": {
+    "closed": [
+      0,
+      0,
+      0.36,
+      1,
+      1,
+      0.64
+    ],
+    "open": []
+  },
+  "selectionBoxStates": {
+    "closed": [
+      0,
+      0,
+      0.36,
+      1,
+      1,
+      0.64
+    ],
+    "open": [
+      [
+        0,
+        0,
+        0.36,
+        0.24,
+        1,
+        0.98
+      ],
+      [
+        0.88,
+        0,
+        0.36,
+        1,
+        1,
+        0.64
+      ]
+    ]
+  },
+  "tool": "pickaxe",
+  "breakTime": 1.8,
+  "defaultBreakTime": 3.2,
+  "maxStack": 64,
+  "faces": {
+    "frame": {
+      "color": [
+        0.3,
+        0.32,
+        0.36
+      ]
+    },
+    "top": {
+      "color": [
+        0.36,
+        0.38,
+        0.42
+      ]
+    },
+    "bottom": {
+      "color": [
+        0.34,
+        0.36,
+        0.4
+      ]
+    },
+    "all": {
+      "color": [
+        0.34,
+        0.36,
+        0.4
+      ]
+    },
+    "open": {
+      "color": [
+        0.34,
+        0.36,
+        0.4
+      ]
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step",
+    "open": "door_unlock",
+    "close": "door_unlock"
+  },
+  "entityRender": true,
+  "entityTexture": "locked_door.png",
+  "animation": "locked_door.animation.json",
+  "model": "locked_door.geo.json",
+  "acousticSemiTransparent": true,
+  "acousticReflectance": 0.66,
+  "interact": {
+    "type": "toggle_door",
+    "hudAction": "use"
+  },
+  "placement": {
+    "tallTwoBlock": true,
+    "onPlaceMetaMask": 16
+  },
+  "minToolTier": 2
+}

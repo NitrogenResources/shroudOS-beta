@@ -1,0 +1,120 @@
+{
+  "id": "pine_valley",
+  "name": "Taiga",
+  "dimension": "overworld",
+  "enabled": true,
+  "outdoor": true,
+  "regionScale": 0.0028,
+  "weatherMode": "rain",
+  "ambientSound": "rain_loop",
+  "floorBlock": "grass",
+  "fluidBlock": "water",
+  "ambientColor": [
+    0.045,
+    0.048,
+    0.056
+  ],
+  "fogColor": [
+    0.36,
+    0.56,
+    0.76
+  ],
+  "climate": {
+    "continentMin": 0.40,
+    "continentMax": 1.0,
+    "tempMin": 0,
+    "tempMax": 0.46,
+    "humidMin": 0.28,
+    "humidMax": 1
+  },
+  "weight": 1.05,
+  "terrain": {
+    "surfaceBlock": "grass",
+    "subsurfaceBlock": "dirt",
+    "underwaterSurfaceBlock": "gravel",
+    "shoreBlock": "sand",
+    "shoreAboveWater": 1,
+    "shoreBelowWater": 2,
+    "deepBlock": "stone",
+    "bedrockBlock": "bedrock",
+    "bedrockRough": true,
+    "fluidBlock": "water",
+    "undergroundLavaBlock": "lava",
+    "lavaLevel": 8,
+    "baseHeight": 69.5,
+    "amplitude": 6.8,
+    "frequency": 0.020,
+    "detailAmplitude": 1.4,
+    "detailFrequency": 0.06,
+    "subsurfaceDepth": 3,
+    "waterLevel": 63,
+    "waterPonds": true,
+    "pondFrequency": 0.036,
+    "pondThreshold": 0.24,
+    "pondDepth": 4.2,
+    "caves": {
+      "enabled": true,
+      "minY": 4,
+      "surfaceMargin": 4,
+      "threshold": 0.165,
+      "frequency": 0.055
+    },
+    "ores": [
+      {
+        "block": "coal_ore",
+        "minY": 5,
+        "maxY": 60,
+        "veinsPerChunk": 14,
+        "size": 9
+      },
+      {
+        "block": "iron_ore",
+        "minY": 5,
+        "maxY": 52,
+        "veinsPerChunk": 10,
+        "size": 7
+      },
+      {
+        "block": "gold_ore",
+        "minY": 3,
+        "maxY": 28,
+        "veinsPerChunk": 3,
+        "size": 5
+      },
+      {
+        "block": "diamond_ore",
+        "minY": 2,
+        "maxY": 16,
+        "veinsPerChunk": 2,
+        "size": 4
+      }
+    ],
+    "trees": {
+      "enabled": true,
+      "style": "pine",
+      "logBlock": "pine_log",
+      "leafBlock": "pine_leaves",
+      "spacing": 5,
+      "chance": 0.48,
+      "minHeight": 6,
+      "maxHeight": 10,
+      "canopyRadius": 2,
+      "avoidWater": true,
+      "spawnExclusionRadius": 3.5
+    },
+    "scatter": [
+      {
+        "block": "tall_grass",
+        "chance": 0.1,
+        "surfaceBlock": "grass",
+        "avoidWater": true
+      },
+      {
+        "block": "rose",
+        "chance": 0.01,
+        "surfaceBlock": "grass",
+        "avoidWater": true
+      }
+    ]
+  }
+}

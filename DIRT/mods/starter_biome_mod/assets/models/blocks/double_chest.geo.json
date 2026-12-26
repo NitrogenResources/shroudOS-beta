@@ -1,0 +1,94 @@
+{
+	"format_version": "1.12.0",
+	"velum:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.double_chest",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 2.25,
+				"visible_bounds_offset": [0.5, 0.875, 0]
+			},
+			"bones": [
+				{
+					"name": "base",
+					"pivot": [0, 0, 0],
+					"rotation": [0, 180, 0],
+					"cubes": [
+						{
+							"origin": [-8, 0, -7],
+							"size": [15, 10, 14],
+							"uv": {
+								"north": {"uv": [16, 5], "uv_size": [15, 11]},
+								"east": {"uv": [16, 5], "uv_size": [16, 11]},
+								"south": {"uv": [1, 5], "uv_size": [15, 11]},
+								"up": {"uv": [15, 48], "uv_size": [-15, -16]},
+								"down": {"uv": [47, 16], "uv_size": [-15, -16]}
+							}
+						},
+						{
+							"origin": [-23, 0, -7],
+							"size": [15, 10, 14],
+							"uv": {
+								"north": {"uv": [17, 5], "uv_size": [15, 11]},
+								"south": {"uv": [0, 5], "uv_size": [15, 11]},
+								"west": {"uv": [16, 5], "uv_size": [16, 11]},
+								"up": {"uv": [16, 48], "uv_size": [-15, -16]},
+								"down": {"uv": [48, 16], "uv_size": [-15, -16]}
+							}
+						}
+					]
+				},
+				{
+					"name": "lid",
+					"pivot": [0, 10, 7],
+					"rotation": [0, 180, 0],
+					"cubes": [
+						{
+							"origin": [-8, 10, 7],
+							"size": [15, 4, 14],
+							"uv": {
+								"north": {"uv": [16, 0], "uv_size": [15, 5]},
+								"east": {"uv": [16, 0], "uv_size": [16, 5]},
+								"south": {"uv": [1, 0], "uv_size": [15, 5]},
+								"up": {"uv": [33, 0], "uv_size": [15, 16]},
+								"down": {"uv": [1, 16], "uv_size": [15, 16]}
+							}
+						},
+						{
+							"origin": [-23, 10, 7],
+							"size": [15, 4, 14],
+							"uv": {
+								"north": {"uv": [17, 0], "uv_size": [15, 5]},
+								"south": {"uv": [0, 0], "uv_size": [15, 5]},
+								"west": {"uv": [16, 0], "uv_size": [16, 5]},
+								"up": {"uv": [32, 0], "uv_size": [15, 16]},
+								"down": {"uv": [0, 16], "uv_size": [15, 16]}
+							}
+						}
+					]
+				},
+				{
+					"name": "latch",
+					"parent": "lid",
+					"pivot": [-8, 10, 21],
+					"cubes": [
+						{
+							"origin": [-9, 7.36, 21],
+							"size": [2, 3.52, 0.84],
+							"uv": {
+								"north": {"uv": [32, 19], "uv_size": [4, 5]},
+								"east": {"uv": [36, 19], "uv_size": [1, 5]},
+								"south": {"uv": [32, 19], "uv_size": [4, 5]},
+								"west": {"uv": [36, 19], "uv_size": [1, 5]},
+								"up": {"uv": [32, 19], "uv_size": [4, -1]},
+								"down": {"uv": [36, 25], "uv_size": [-4, -1]}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

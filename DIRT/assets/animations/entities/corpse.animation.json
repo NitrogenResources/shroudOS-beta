@@ -1,0 +1,65 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.corpse.idle": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "root": {
+          "rotation": [-90, 0, 0],
+          "position": [0, 2.7, -16]
+        },
+        "head": {
+          "rotation": [8, 8, -10],
+          "position": [0, 0, -2.5]
+        },
+        "leftArm": {
+          "rotation": [-8, 0, 18]
+        },
+        "rightArm": {
+          "rotation": [-12, 0, -22]
+        },
+        "leftLeg": {
+          "rotation": [0, 0, 11]
+        },
+        "rightLeg": {
+          "rotation": [0, 0, -13]
+        }
+      }
+    },
+    "animation.corpse.death": {
+      "loop": false,
+      "override_previous_animation": true,
+      "animation_length": 0.24,
+      "bones": {
+        "root": {
+          "rotation": [-90, 0, 0],
+          "position": {
+            "0.0": [0, 2.7, -16],
+            "0.24": [0, 0.5, -16]
+          },
+          "scale": {
+            "0.0": [1, 1, 1],
+            "0.24": [1.06, 1.06, 0.25]
+          }
+        },
+        "head": {
+          "rotation": [8, 8, -10],
+          "position": [0, 0, -2.5]
+        },
+        "leftArm": {
+          "rotation": [-8, 0, 18]
+        },
+        "rightArm": {
+          "rotation": [-12, 0, -22]
+        },
+        "leftLeg": {
+          "rotation": [0, 0, 11]
+        },
+        "rightLeg": {
+          "rotation": [0, 0, -13]
+        }
+      }
+    }
+  }
+}

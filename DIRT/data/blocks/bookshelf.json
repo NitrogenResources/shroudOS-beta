@@ -1,0 +1,28 @@
+{
+  "id": "bookshelf",
+  "numericId": 17,
+  "name": "SHELF",
+  "solid": true,
+  "shape": "cube",
+  "model": "bookshelf.geo.json",
+  "maxStack": 64,
+  "texture": "bookshelf.png",
+  "textures": [
+    "bookshelf.png",
+    "bookshelf_1.png",
+    "bookshelf_2.png",
+    "bookshelf_3.png"
+  ],
+  "color": [
+    0.64,
+    0.46,
+    0.26
+  ],
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "wood_step"
+  },
+  "acousticSemiTransparent": true,
+  "acousticReflectance": 0.66
+}

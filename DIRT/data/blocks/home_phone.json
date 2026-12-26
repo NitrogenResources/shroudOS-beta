@@ -1,0 +1,39 @@
+{
+  "id": "home_phone",
+  "numericId": 150,
+  "name": "HOME PHONE",
+  "solid": false,
+  "opaque": false,
+  "shape": "model",
+  "model": "home_phone.geo.json",
+  "components": {
+    "light_passthrough": true
+  },
+  "directional": true,
+  "indestructible": true,
+  "dropSelf": false,
+  "breakTime": 999999,
+  "collisionBox": [
+    [0.1875, 0, 0.25, 0.8125, 0.375, 0.78125]
+  ],
+  "selectionBox": [
+    [0.125, 0, 0.1875, 0.875, 0.4375, 0.84375]
+  ],
+  "maxStack": 16,
+  "faces": {
+    "all": {
+      "color": [0.78, 0.75, 0.66],
+      "texture": "home_phone.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.7,
+  "interact": {
+    "type": "home_phone",
+    "hudAction": "use"
+  }
+}

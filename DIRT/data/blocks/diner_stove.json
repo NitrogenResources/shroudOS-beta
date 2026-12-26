@@ -1,0 +1,57 @@
+{
+  "id": "diner_stove",
+  "numericId": 137,
+  "name": "KITCHEN STOVE",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "model": "diner_stove.geo.json",
+  "components": {
+    "light_passthrough": true,
+    "stove_appliance": true
+  },
+  "directional": true,
+  "maxStack": 16,
+  "minToolTier": 2,
+  "breakTime": 2.0,
+  "collisionBox": [
+    [
+      0.02,
+      0,
+      0.05,
+      0.98,
+      0.92,
+      0.96
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.02,
+      0,
+      0.04,
+      0.98,
+      1.05,
+      0.96
+    ]
+  ],
+  "faces": {
+    "all": {
+      "color": [
+        0.64,
+        0.64,
+        0.66
+      ],
+      "texture": "diner_stove.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "acousticReflectance": 0.9,
+  "interact": {
+    "type": "open_ui",
+    "ui": "stove"
+  }
+}

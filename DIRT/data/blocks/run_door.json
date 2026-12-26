@@ -1,0 +1,86 @@
+{
+  "id": "run_door",
+  "numericId": 101,
+  "name": "EXIT DOORWAY",
+  "solid": false,
+  "opaque": false,
+  "shape": "run_door",
+  "components": {
+    "light_passthrough": true,
+    "procedural_shape": true
+  },
+  "directional": true,
+  "indestructible": true,
+  "breakTime": 999999,
+  "defaultBreakTime": 999999,
+  "dropSelf": false,
+  "emissive": true,
+  "lightLevel": 0.95,
+  "lightColor": [
+    0.55,
+    1,
+    0.82
+  ],
+  "collisionBox": [],
+  "selectionBox": [
+    [
+      0,
+      0,
+      0.34,
+      1,
+      1,
+      0.66
+    ]
+  ],
+  "maxStack": 16,
+  "faces": {
+    "frame": {
+      "color": [
+        0.24,
+        0.34,
+        0.38
+      ],
+      "texture": "run_door_frame.png"
+    },
+    "bottom": {
+      "color": [
+        0.62,
+        0.96,
+        0.84
+      ],
+      "texture": "run_door_bottom.png"
+    },
+    "top": {
+      "color": [
+        0.65,
+        0.98,
+        0.86
+      ],
+      "texture": "run_door_top.png"
+    },
+    "all": {
+      "color": [
+        0.62,
+        0.96,
+        0.84
+      ],
+      "texture": "run_door_bottom.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "model": "run_door.geo.json",
+  "acousticReflectance": 0.66,
+  "emitOffset": [
+    0,
+    -0.48,
+    0
+  ],
+  "interact": {
+    "type": "trigger_credits",
+    "hudAction": "use"
+  }
+}

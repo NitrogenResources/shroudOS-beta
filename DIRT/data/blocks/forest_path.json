@@ -1,0 +1,43 @@
+{
+  "id": "forest_path",
+  "numericId": 23,
+  "name": "PATH",
+  "solid": true,
+  "shape": "cube",
+  "model": "path.geo.json",
+  "convertWhenCoveredBySolid": "dirt",
+  "maxStack": 64,
+  "faces": {
+    "top": {
+      "color": [
+        0.46,
+        0.34,
+        0.2
+      ],
+      "texture": "forest_path_top.png"
+    },
+    "bottom": {
+      "color": [
+        0.42,
+        0.28,
+        0.16
+      ],
+      "texture": "dirt.png"
+    },
+    "side": {
+      "color": [
+        0.46,
+        0.34,
+        0.2
+      ],
+      "texture": "forest_path_side.png"
+    }
+  },
+  "sounds": {
+    "break": "grass_break",
+    "place": "grass_place",
+    "step": "grass_step"
+  },
+  "acousticReflectance": 0.36,
+  "minToolTier": 1
+}

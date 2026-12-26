@@ -1,0 +1,10 @@
+{
+  "type": "velum:smelting",
+  "ingredient": "iron_ore",
+  "cookingTime": 8,
+  "experience": 0.35,
+  "result": {
+    "item": "iron_ingot",
+    "count": 1
+  }
+}

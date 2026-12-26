@@ -1,0 +1,58 @@
+{
+  "id": "chain_link_fence",
+  "numericId": 151,
+  "name": "CHAIN-LINK FENCE",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "model": "chain_link_fence.geo.json",
+  "fenceConnect": true,
+  "fenceStyle": "chain_link",
+  "directional": true,
+  "components": {
+    "light_passthrough": true
+  },
+  "collisionBox": [
+    [
+      0,
+      0,
+      0.375,
+      1,
+      1,
+      0.625
+    ]
+  ],
+  "selectionBox": [
+    [
+      0,
+      0,
+      0.3125,
+      1,
+      1,
+      0.6875
+    ]
+  ],
+  "breakTime": 1.6,
+  "defaultBreakTime": 2,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.55,
+        0.58,
+        0.61
+      ],
+      "texture": "chain_link_fence.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "acousticSemiTransparent": true,
+  "acousticReflectance": 0.72,
+  "placement": {
+    "faceTowardPlayer": true
+  }
+}

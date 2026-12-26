@@ -1,0 +1,31 @@
+{
+  "id": "power_transformer",
+  "size": [2, 5, 3],
+  "palette": {
+    "H": { "id": "hazard_stripe", "meta": 0 },
+    "R": { "id": "rusted_metal", "meta": 0 },
+    "P": { "id": "pipe", "meta": 0 }
+  },
+  "blocks": [
+    { "pos": [0, 0, 0], "key": "R" },
+    { "pos": [1, 0, 0], "key": "H" },
+    { "pos": [0, 0, 1], "key": "R" },
+    { "pos": [1, 0, 1], "key": "H" },
+    { "pos": [0, 0, 2], "key": "H" },
+    { "pos": [1, 0, 2], "key": "H" },
+    { "pos": [0, 1, 0], "key": "R" },
+    { "pos": [1, 1, 0], "key": "R" },
+    { "pos": [0, 1, 1], "key": "R" },
+    { "pos": [1, 1, 1], "key": "R" },
+    { "pos": [0, 1, 2], "key": "R" },
+    { "pos": [1, 1, 2], "key": "R" },
+    { "pos": [0, 2, 0], "key": "R" },
+    { "pos": [1, 2, 0], "key": "R" },
+    { "pos": [0, 2, 1], "key": "R" },
+    { "pos": [1, 2, 1], "key": "R" },
+    { "pos": [0, 2, 2], "key": "R" },
+    { "pos": [1, 2, 2], "key": "R" },
+    { "pos": [0, 3, 1], "key": "P" },
+    { "pos": [0, 4, 1], "key": "P" }
+  ]
+}

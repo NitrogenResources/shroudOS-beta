@@ -1,0 +1,69 @@
+{
+  "id": "power",
+  "name": "Sector 03 // Power Station",
+  "dimension": "main",
+  "builtin": true,
+  "enabled": true,
+  "floorBlock": "concrete",
+  "wallBlock": "bricks",
+  "ceilingBlock": "power_ceiling",
+  "lightBlock": "flashing_light",
+  "pillarBlock": "pipe",
+  "trimBlock": "pipe",
+  "ceilingHeight": 7,
+  "corridorScale": 24,
+  "corridorWidth": 6,
+  "wallDensity": 0.4,
+  "roomChance": 0.5,
+  "pillarDensity": 0.3,
+  "voidChance": 0,
+  "lightSpacing": 8,
+  "propDensity": 0.7,
+  "waterLevel": 0,
+  "regionScale": 0.0044,
+  "spawnThreshold": 0.2,
+  "outdoor": false,
+  "ambientColor": [
+    0.15,
+    0.16,
+    0.16
+  ],
+  "fogColor": [
+    0.018,
+    0.02,
+    0.022
+  ],
+  "ambientMinGap": 4,
+  "ambientMaxGap": 14,
+  "ambientVolMin": 0.35,
+  "ambientVolMax": 0.55,
+  "includeInDreamAmalgam": true,
+  "wallText": {
+    "enabled": true,
+    "messages": [
+      "POWER FAILING",
+      "GRID UNSTABLE",
+      "LOCKED IN THE DARK",
+      "WATCH THE WIRES",
+      "THE BREAKER CALLS",
+      "> POWER.RESTORE"
+    ]
+  },
+  "surroundingPalette": {
+    "wall": "bricks",
+    "floor": "concrete"
+  },
+  "runPalette": {
+    "floor": "concrete",
+    "edgeFloor": "hazard_stripe",
+    "edgeAbsX": 4,
+    "wall": "bricks",
+    "ceiling": "power_ceiling",
+    "trim": "rusted_metal",
+    "propHurdle": "pipe",
+    "propTall": "rusted_metal",
+    "propAccent": "workstation",
+    "outdoor": false
+  },
+  "notes": "Industrial pipes, wire-puzzle airlocks, workstations, and Hounds."
+}

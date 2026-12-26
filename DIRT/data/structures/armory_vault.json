@@ -1,0 +1,31 @@
+{
+  "id": "armory_vault",
+  "kind": "procedural",
+  "size": [22, 11, 22],
+  "palette": {
+    "F": { "id": "concrete", "meta": 0 },
+    "W": { "id": "bricks", "meta": 0 },
+    "C": { "id": "power_ceiling", "meta": 0 },
+    "T": { "id": "hazard_stripe", "meta": 0 },
+    "M": { "id": "rusted_metal", "meta": 0 },
+    "L": { "id": "red_flashing_light", "meta": 0 },
+    "A": { "id": "ammo_box", "meta": 0 },
+    "H": { "id": "chest", "meta": 0 }
+  },
+  "blocks": [],
+  "placement": { "enabled": false, "biomes": ["armory"], "dimension": "both" },
+  "proceduralConfig": {
+    "mainCellSize": 360,
+    "substructureCellSize": 240,
+    "ceilY": 10,
+    "indoorBuffer": 28,
+    "ammoLootTableId": "armory_ammo_box",
+    "chestLootTableId": "armory_chest",
+    "stamps": [
+      { "structure": "armory_weapon_rack", "dx": -8, "dy": 0, "dz": -9, "rot": 0, "saltBase": 21 },
+      { "structure": "armory_ammo_depot", "dx": 5, "dy": 0, "dz": -9, "rot": 0, "salt": 0 },
+      { "structure": "armory_supply_bench", "dx": -8, "dy": 0, "dz": 8, "rot": 2, "salt": 1 },
+      { "structure": "armory_security_post", "dx": 4, "dy": 0, "dz": 8, "rot": 2, "salt": 2 }
+    ]
+  }
+}

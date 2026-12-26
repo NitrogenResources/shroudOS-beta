@@ -1,0 +1,105 @@
+{
+  "id": "diner_jukebox",
+  "numericId": 127,
+  "name": "DEAD JUKEBOX",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "model": "diner_jukebox.geo.json",
+  "entityRender": true,
+  "entityTexture": "diner_jukebox.png",
+  "offEntityTexture": "diner_jukebox_broken.png",
+  "offBit": 4,
+  "components": {
+    "light_passthrough": true,
+    "tall_appliance": true,
+    "protected_in_dimensions": [
+      "dream_diner"
+    ],
+    "weapon_shatter": {
+      "itemId": "black_blade",
+      "dimensions": [
+        "dream_diner"
+      ],
+      "action": "shatter_diner_jukebox"
+    }
+  },
+  "maxStack": 16,
+  "minToolTier": 2,
+  "breakTime": 2.2,
+  "directional": true,
+  "emissive": true,
+  "lightsOutOff": true,
+  "lightLevel": 0.62,
+  "lightColor": [
+    1,
+    0.76,
+    0.42
+  ],
+  "emitOffset": [
+    0,
+    -0.48,
+    0
+  ],
+  "lightOnlyTopHalf": true,
+  "collisionBox": [
+    [
+      0.06,
+      0,
+      0.08,
+      0.94,
+      1,
+      0.92
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.06,
+      0,
+      0.08,
+      0.94,
+      1,
+      0.92
+    ]
+  ],
+  "faces": {
+    "all": {
+      "color": [
+        0.52,
+        0.24,
+        0.14
+      ],
+      "texture": "diner_chrome.png"
+    },
+    "front": {
+      "color": [
+        0.92,
+        0.72,
+        0.36
+      ],
+      "texture": "diner_jukebox.png"
+    },
+    "on": {
+      "color": [
+        0.22,
+        0.18,
+        0.16
+      ],
+      "texture": "diner_jukebox_broken.png"
+    }
+  },
+  "sounds": {
+    "break": "glass_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "acousticReflectance": 0.74,
+  "interact": {
+    "type": "diner_jukebox",
+    "hudAction": "use"
+  },
+  "placement": {
+    "tallTwoBlock": true,
+    "faceTowardPlayer": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "velum:crafting_shaped",
+  "pattern": [
+    "M M",
+    "M M"
+  ],
+  "key": {
+    "M": "iron_ingot"
+  },
+  "result": {
+    "item": "iron_boots",
+    "count": 1
+  }
+}

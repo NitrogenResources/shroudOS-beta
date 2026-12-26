@@ -1,0 +1,50 @@
+{
+  "format_version": "1.10.0",
+  "particle_effect": {
+    "description": {
+      "identifier": "velum:campfire_smoke",
+      "basic_render_parameters": {
+        "material": "particles_blend",
+        "texture": "textures/particles/campfire_smoke"
+      }
+    },
+    "components": {
+      "velum:emitter_rate_instant": {
+        "num_particles": [1, 2]
+      },
+      "velum:emitter_shape_box": {
+        "offset": [0.0, 0.28, 0.0],
+        "half_dimensions": [0.12, 0.05, 0.12],
+        "direction": [0.0, 1.0, 0.0]
+      },
+      "velum:particle_lifetime_expression": {
+        "max_lifetime": [2.4, 3.8]
+      },
+      "velum:particle_initial_speed": [0.55, 0.90],
+      "velum:particle_motion_dynamic": {
+        "linear_acceleration": [0.05, 0.24, 0.03],
+        "linear_drag_coefficient": 0.40
+      },
+      "velum:particle_appearance_billboard": {
+        "size": [0.30, 0.30],
+        "facing_camera_mode": "lookat_xyz",
+        "uv": {
+          "texture_width": 16,
+          "texture_height": 16,
+          "uv": [0, 0],
+          "uv_size": [16, 16]
+        }
+      },
+      "velum:particle_appearance_tinting": {
+        "color": {
+          "gradient": {
+            "0.0": "#b4686664",
+            "0.35": "#96848688",
+            "0.75": "#52a0a4a8",
+            "1.0": "#00b8bcc0"
+          }
+        }
+      }
+    }
+  }
+}

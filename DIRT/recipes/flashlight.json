@@ -1,0 +1,26 @@
+{
+  "type": "velum:crafting_shaped",
+  "pattern": [
+    " G ",
+    "MBM",
+    " W "
+  ],
+  "key": {
+    "G": {
+      "item": "glass_shard"
+    },
+    "M": {
+      "item": "metal_scraps"
+    },
+    "B": {
+      "item": "battery"
+    },
+    "W": {
+      "item": "wires"
+    }
+  },
+  "result": {
+    "item": "flashlight",
+    "count": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "id": "lightning",
+  "name": "LIGHTNING BOLT",
+  "lightningEntity": true,
+  "hostile": false,
+  "persistent": false,
+  "spawnRules": null
+}

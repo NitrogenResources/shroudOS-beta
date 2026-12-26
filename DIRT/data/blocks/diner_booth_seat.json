@@ -1,0 +1,68 @@
+{
+  "id": "diner_booth_seat",
+  "numericId": 163,
+  "name": "DINER BOOTH SEAT",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "model": "diner_booth_seat.geo.json",
+  "directional": true,
+  "components": {
+    "light_passthrough": true
+  },
+  "collisionBox": [
+    [
+      0,
+      0,
+      0.06,
+      1,
+      0.56,
+      0.94
+    ]
+  ],
+  "selectionBox": [
+    [
+      0,
+      0,
+      0.06,
+      1,
+      1,
+      0.94
+    ]
+  ],
+  "tool": "axe",
+  "breakTime": 1,
+  "defaultBreakTime": 1.3,
+  "maxStack": 32,
+  "benchConnect": true,
+  "benchStyle": "booth",
+  "faces": {
+    "all": {
+      "color": [
+        0.42,
+        0.13,
+        0.17
+      ],
+      "texture": "diner_booth_seat.png"
+    }
+  },
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "wood_step"
+  },
+  "acousticReflectance": 0.44,
+  "emitOffset": [
+    0,
+    -0.02,
+    0
+  ],
+  "interact": {
+    "type": "sit",
+    "hudAction": "use"
+  },
+  "placement": {
+    "faceTowardPlayer": true
+  },
+  "iconFacing": 0
+}

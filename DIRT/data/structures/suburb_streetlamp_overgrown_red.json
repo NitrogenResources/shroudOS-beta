@@ -1,0 +1,47 @@
+{
+  "id": "suburb_streetlamp_overgrown_red",
+  "size": [
+    1,
+    3,
+    1
+  ],
+  "palette": {
+    "A": {
+      "id": "red_suburb_lamp_post",
+      "meta": 0
+    }
+  },
+  "blocks": [
+    {
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "key": "A"
+    },
+    {
+      "pos": [
+        0,
+        1,
+        0
+      ],
+      "key": "A"
+    },
+    {
+      "pos": [
+        0,
+        2,
+        0
+      ],
+      "key": "A"
+    }
+  ],
+  "placement": {
+    "enabled": false,
+    "biomes": [
+      "suburb"
+    ],
+    "dimension": "main"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "hollow_maw",
+  "name": "HOLLOW MAW",
+  "hostile": true,
+  "maxHealth": 95,
+  "knockbackResistance": 0.72,
+  "damage_particle": "blood",
+  "speed": 2.2,
+  "chaseSpeed": 7.9,
+  "hitbox": {
+    "width": 2.7,
+    "height": 3.2
+  },
+  "senseMode": "gaze_rush",
+  "bumpDetectRange": 2.8,
+  "loseSightTime": 14.0,
+  "aggroRange": 140,
+  "leashRange": 150,
+  "blackoutRadius": 11.5,
+  "attack": {
+    "damage": 34,
+    "range": 2.65,
+    "cooldown": 1.05,
+    "knockback": 9.5
+  },
+  "lookReaction": {
+    "behavior": "awaken",
+    "fovDot": 0.86,
+    "maxDistance": 0
+  },
+  "lightReaction": {
+    "behavior": "none"
+  },
+  "spawnRules": {
+    "hotelIntersectionOnly": false,
+    "dimensions": ["substructure"],
+    "biomes": ["hotel"],
+    "areaCells": 4,
+    "maxCount": 3,
+    "minDistFromPlayer": 22,
+    "maxDistFromPlayer": 68,
+    "minDistFromSpawn": 28,
+    "minSeparation": 72,
+    "biomeOverrides": {
+      "hotel_garage": {
+        "maxCount": 1,
+        "spawnChance": 0.14,
+        "minDistFromPlayer": 26,
+        "maxDistFromPlayer": 64,
+        "maxLightLevel": 0.85,
+        "attempts": 8,
+        "substructureMinY": 8,
+        "substructureMaxY": 13
+      }
+    }
+  },
+  "lootTable": [
+    { "itemId": "metal_scraps", "min": 2, "max": 4, "chance": 0.75 },
+    { "itemId": "battery", "min": 1, "max": 2, "chance": 0.65 },
+    { "itemId": "coin", "min": 4, "max": 9, "chance": 0.80 }
+  ],
+  "sounds": {
+    "idle": ["hollow_maw_idle", "hollow_maw_idle_2", "hollow_maw_idle_3"],
+    "aggro": ["hollow_maw_aggro", "hollow_maw_aggro_2"],
+    "attack": ["hollow_maw_attack", "hollow_maw_attack_2"],
+    "hurt": "hollow_maw_hurt",
+    "death": "hollow_maw_death"
+  },
+  "soundMaxDist": 88,
+  "soundAggroDist": 112,
+  "soundRolloff": 1.02,
+  "model": "hollow_maw.geo.json",
+  "animation": "hollow_maw.animation.json",
+  "texture": "hollow_maw.png",
+  "emissiveAlpha": true,
+  "emissiveIntensity": 1.18,
+  "animations": {
+    "idle": "animation.hollow_maw.idle",
+    "walk": "animation.hollow_maw.walk",
+    "run": "animation.hollow_maw.run",
+    "jump": "animation.hollow_maw.jump",
+    "airborne": "animation.hollow_maw.airborne",
+    "land": "animation.hollow_maw.land",
+    "attack": "animation.hollow_maw.attack",
+    "death": "animation.hollow_maw.death"
+  }
+}

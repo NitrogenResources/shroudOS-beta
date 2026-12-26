@@ -1,0 +1,30 @@
+{
+  "id": "water",
+  "name": "WATER",
+  "solid": false,
+  "opaque": false,
+  "fluid": true,
+  "shape": "fluid",
+  "components": {
+    "light_passthrough": true
+  },
+  "maxFlow": 7,
+  "alpha": 0.62,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.16,
+        0.56,
+        0.85
+      ],
+      "texture": "water.png"
+    }
+  },
+  "sounds": {
+    "break": "splash",
+    "place": "splash",
+    "step": "splash"
+  },
+  "acousticReflectance": 0.66
+}

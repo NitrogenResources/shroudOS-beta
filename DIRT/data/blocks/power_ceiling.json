@@ -1,0 +1,28 @@
+{
+  "id": "power_ceiling",
+  "numericId": 36,
+  "name": "PWR CEIL",
+  "solid": true,
+  "shape": "cube",
+  "tool": "pickaxe",
+  "breakTime": 1.5,
+  "defaultBreakTime": 2.8,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.22,
+        0.24,
+        0.28
+      ],
+      "texture": "power_ceiling.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.66,
+  "minToolTier": 2
+}

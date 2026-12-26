@@ -1,0 +1,10 @@
+{
+  "type": "smelting",
+  "ingredient": "raw_venison",
+  "result": {
+    "item": "cooked_venison",
+    "count": 1
+  },
+  "cookingTime": 6.0,
+  "experience": 0.2
+}

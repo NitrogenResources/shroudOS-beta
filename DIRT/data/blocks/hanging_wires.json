@@ -1,0 +1,50 @@
+{
+  "id": "hanging_wires",
+  "numericId": 40,
+  "name": "WIRES",
+  "solid": false,
+  "opaque": false,
+  "shape": "cross",
+  "components": {
+    "light_passthrough": true
+  },
+  "hangsFromCeiling": true,
+  "collisionBox": [],
+  "selectionBox": [
+    0.15,
+    0.125,
+    0.15,
+    0.85,
+    1,
+    0.85
+  ],
+  "breakTime": 0.15,
+  "dropSelf": false,
+  "dropsItem": "wires",
+  "ambient_sound": "electric_spark",
+  "ambient_particle": "electrical_spark",
+  "ambient_interval": 3.4,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.16,
+        0.16,
+        0.18
+      ],
+      "texture": "hanging_wires.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "cloth_step"
+  },
+  "model": "hanging_wires.geo.json",
+  "acousticReflectance": 0.66,
+  "emitOffset": [
+    0,
+    -0.16,
+    0
+  ]
+}

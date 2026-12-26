@@ -1,0 +1,75 @@
+{
+  "id": "lifebuoy",
+  "numericId": 111,
+  "name": "LIFEBUOY RING",
+  "solid": false,
+  "opaque": false,
+  "shape": "model",
+  "components": {
+    "light_passthrough": true
+  },
+  "model": "lifebuoy.geo.json",
+  "iconFacing": 0,
+  "directional": true,
+  "collisionBox": [],
+  "selectionBox": [
+    0.1875,
+    0.1875,
+    0,
+    0.8125,
+    0.8125,
+    0.16
+  ],
+  "collisionBoxStates": {
+    "flat": [],
+    "ceiling": []
+  },
+  "selectionBoxStates": {
+    "flat": [
+      [
+        0.1875,
+        0,
+        0.14375,
+        0.8125,
+        0.12,
+        0.85625
+      ]
+    ],
+    "ceiling": [
+      [
+        0.1875,
+        0.88,
+        0.14375,
+        0.8125,
+        1.0,
+        0.85625
+      ]
+    ]
+  },
+  "breakTime": 0.45,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.88,
+        0.28,
+        0.28
+      ],
+      "texture": "lifebuoy.png"
+    }
+  },
+  "sounds": {
+    "break": "cloth_break",
+    "place": "cloth_place",
+    "step": "cloth_step"
+  },
+  "acousticSemiTransparent": true,
+  "acousticReflectance": 0.66,
+  "placement": {
+    "attachWallFace": true,
+    "wallAttachFlip": true,
+    "faceTowardPlayer": true,
+    "allowFlat": true,
+    "flatAxis": "z"
+  }
+}

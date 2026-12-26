@@ -1,0 +1,46 @@
+{
+  "id": "override_room",
+  "name": "Lockdown // Override Room",
+  "dimension": "lockdown",
+  "builtin": true,
+  "enabled": true,
+  "floorBlock": "concrete",
+  "wallBlock": "bricks",
+  "ceilingBlock": "power_ceiling",
+  "lightBlock": "red_flashing_light",
+  "pillarBlock": "rusted_metal",
+  "trimBlock": "hazard_stripe",
+  "ceilingHeight": 9,
+  "corridorScale": 21,
+  "corridorWidth": 5,
+  "wallDensity": 0.35,
+  "roomChance": 1,
+  "pillarDensity": 0.25,
+  "voidChance": 0,
+  "lightSpacing": 5,
+  "propDensity": 0.9,
+  "waterLevel": 0,
+  "regionScale": 0.008,
+  "spawnThreshold": 0.5,
+  "outdoor": false,
+  "ambientColor": [
+    0.16,
+    0.1,
+    0.1
+  ],
+  "fogColor": [
+    0.025,
+    0.01,
+    0.012
+  ],
+  "ambientMinGap": 4,
+  "ambientMaxGap": 10,
+  "ambientVolMin": 0.35,
+  "ambientVolMax": 0.55,
+  "ambientFallback": "server_room",
+  "wallText": {
+    "enabled": false,
+    "messages": []
+  },
+  "notes": "21x21 fortified Lockdown Override Room blending Armory and Control Room architecture (server racks, hazard stripes, transformers, overhead pipes/wires, monitors, and the central Hard Drive override console)."
+}

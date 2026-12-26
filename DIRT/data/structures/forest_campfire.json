@@ -1,0 +1,19 @@
+{
+  "id": "forest_campfire",
+  "size": [8, 1, 6],
+  "palette": {
+    "F": { "id": "campfire", "meta": 0 },
+    "S": { "id": "oak_slab", "meta": 0 },
+    "W": { "id": "workstation", "meta": 0 },
+    "P": { "id": "oak_planks", "meta": 0 }
+  },
+  "blocks": [
+    { "pos": [2, 0, 0], "key": "F" },
+    { "pos": [0, 0, 0], "key": "S" },
+    { "pos": [4, 0, 0], "key": "S" },
+    { "pos": [2, 0, 2], "key": "S" },
+    { "pos": [6, 0, 4], "key": "W" },
+    { "pos": [6, 0, 5], "key": "P" },
+    { "pos": [7, 0, 5], "key": "P" }
+  ]
+}

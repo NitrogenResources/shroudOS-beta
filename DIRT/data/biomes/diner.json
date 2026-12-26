@@ -1,0 +1,36 @@
+{
+  "id": "diner",
+  "name": "REM Pocket // Monochrome Diner",
+  "dimension": "dream_diner",
+  "builtin": true,
+  "enabled": true,
+  "floorBlock": "diner_tile_white",
+  "wallBlock": "white_tile",
+  "ceilingBlock": "concrete",
+  "lightBlock": "diner_neon_bar",
+  "ceilingHeight": 10,
+  "waterLevel": 0,
+  "regionScale": 0.01,
+  "spawnThreshold": 0,
+  "outdoor": false,
+  "ambientColor": [
+    0.78,
+    0.78,
+    0.8
+  ],
+  "fogColor": [
+    0.02,
+    0.02,
+    0.02
+  ],
+  "ambientMinGap": 0,
+  "ambientMaxGap": 0,
+  "ambientVolMin": 0.34,
+  "ambientVolMax": 0.34,
+  "ambientFallback": "dream",
+  "wallText": {
+    "enabled": false,
+    "messages": []
+  },
+  "notes": "Sterile grayscale diner floating in matte black void."
+}

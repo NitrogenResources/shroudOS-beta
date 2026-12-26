@@ -1,0 +1,20 @@
+{
+  "type": "velum:crafting_shaped",
+  "pattern": [
+    "MMM",
+    " WM",
+    "  M"
+  ],
+  "key": {
+    "M": {
+      "item": "metal_scraps"
+    },
+    "W": {
+      "item": "wires"
+    }
+  },
+  "result": {
+    "item": "pistol",
+    "count": 1
+  }
+}

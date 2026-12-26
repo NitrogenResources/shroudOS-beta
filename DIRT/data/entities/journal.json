@@ -1,0 +1,38 @@
+{
+  "id": "journal",
+  "name": "FIELD JOURNAL",
+  "hostile": false,
+  "passive": true,
+  "persistent": true,
+  "stationary": true,
+  "collidable": false,
+  "noKnockback": true,
+  "damageImmune": true,
+  "maxHealth": 1,
+  "hitbox": {
+    "width": 0.65,
+    "height": 0.25
+  },
+  "modelScale": 1,
+  "lookReaction": {
+    "behavior": "none"
+  },
+  "lightReaction": {
+    "behavior": "none"
+  },
+  "spawnRules": null,
+  "lootTable": [],
+  "model": "journal.geo.json",
+  "animation": "journal.animation.json",
+  "texture": "journal.png",
+  "animations": {
+    "idle": "animation.journal.idle"
+  },
+  "components": {
+    "interactable": {
+      "type": "journal_read"
+    },
+    "persistent": true,
+    "damage_immune": true
+  }
+}

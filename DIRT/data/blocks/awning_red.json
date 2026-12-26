@@ -1,0 +1,55 @@
+{
+  "id": "awning_red",
+  "numericId": 161,
+  "name": "RED AWNING",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "model": "awning_red.geo.json",
+  "directional": true,
+  "components": {
+    "light_passthrough": true
+  },
+  "collisionBox": [
+    [
+      0,
+      0.25,
+      0,
+      1,
+      1,
+      1
+    ]
+  ],
+  "selectionBox": [
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ]
+  ],
+  "breakTime": 0.6,
+  "defaultBreakTime": 0.9,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.69,
+        0.2,
+        0.18
+      ],
+      "texture": "awning_red.png"
+    }
+  },
+  "sounds": {
+    "break": "cloth_break",
+    "place": "cloth_place",
+    "step": "cloth_step"
+  },
+  "acousticReflectance": 0.55,
+  "placement": {
+    "faceTowardPlayer": true
+  }
+}

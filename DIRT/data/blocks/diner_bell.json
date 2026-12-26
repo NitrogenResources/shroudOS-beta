@@ -1,0 +1,20 @@
+{
+  "id": "diner_bell",
+  "numericId": 129,
+  "name": "KITCHEN BELL",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "model": "diner_bell.geo.json",
+  "components": { "light_passthrough": true },
+  "maxStack": 16,
+  "indestructible": true,
+  "collisionBox": [[0.25, 0, 0.25, 0.75, 0.36, 0.75]],
+  "selectionBox": [[0.22, 0, 0.22, 0.78, 0.42, 0.78]],
+  "faces": {
+    "all": { "color": [0.84, 0.84, 0.86], "texture": "diner_bell.png" }
+  },
+  "sounds": { "break": "metal_break", "place": "metal_place", "step": "metal_step" },
+  "acousticReflectance": 0.92,
+  "interact": { "type": "diner_bell", "hudAction": "use" }
+}

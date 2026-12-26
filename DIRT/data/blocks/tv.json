@@ -1,0 +1,95 @@
+{
+  "id": "tv",
+  "numericId": 94,
+  "name": "TELEVISION",
+  "solid": true,
+  "opaque": false,
+  "shape": "tv",
+  "components": {
+    "light_passthrough": true,
+    "procedural_shape": true,
+    "console_screen": true,
+    "box_icon": true
+  },
+  "directional": true,
+  "emissive": true,
+  "lightLevel": 0.42,
+  "lightColor": [
+    0.24,
+    0.77,
+    0.87
+  ],
+  "collisionBox": [
+    [
+      0.12,
+      0,
+      0.14,
+      0.88,
+      0.78,
+      0.86
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.12,
+      0,
+      0.14,
+      0.88,
+      0.78,
+      0.86
+    ]
+  ],
+  "tool": "pickaxe",
+  "breakTime": 1,
+  "defaultBreakTime": 1.6,
+  "maxStack": 16,
+  "offTexture": "tv_front_off.png",
+  "faces": {
+    "all": {
+      "color": [
+        0.26,
+        0.21,
+        0.18
+      ],
+      "texture": "tv_casing.png"
+    },
+    "front": {
+      "color": [
+        0.78,
+        0.88,
+        0.95
+      ],
+      "texture": "tv_front_on.png"
+    },
+    "off": {
+      "color": [
+        0.14,
+        0.16,
+        0.18
+      ],
+      "texture": "tv_front_off.png"
+    }
+  },
+  "sounds": {
+    "break": "glass_break",
+    "place": "glass_place",
+    "step": "glass_step"
+  },
+  "model": "tv.geo.json",
+  "acousticReflectance": 0.66,
+  "emitOffset": [
+    0,
+    -0.48,
+    0
+  ],
+  "offBit": 4,
+  "interact": {
+    "type": "tv_tape",
+    "hudAction": "use",
+    "offBit": 4,
+    "tapeBit": 8,
+    "tapeItemId": "vhs_tape",
+    "ejectSound": "tape_eject"
+  },
+  "minToolTier": 1
+}

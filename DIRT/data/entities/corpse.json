@@ -1,0 +1,44 @@
+{
+  "id": "corpse",
+  "name": "CORPSE",
+  "hostile": false,
+  "passive": true,
+  "persistent": true,
+  "stationary": true,
+  "collidable": false,
+  "noKnockback": true,
+  "maxHealth": 0.5,
+  "damage_particle": "blood",
+  "meleeHurtCooldown": 0,
+  "hitbox": {
+    "width": 1.45,
+    "height": 0.6
+  },
+  "modelScale": 0.9375,
+  "lookReaction": {
+    "behavior": "none"
+  },
+  "lightReaction": {
+    "behavior": "none"
+  },
+  "spawnRules": null,
+  "lootTable": [],
+  "model": "player.geo.json",
+  "animation": "corpse.animation.json",
+  "texture": "player.png",
+  "animations": {
+    "idle": "animation.corpse.idle",
+    "death": "animation.corpse.death"
+  },
+  "sounds": {
+    "hurt": "cloth_step",
+    "death": "cloth_step"
+  },
+  "components": {
+    "interactable": {
+      "type": "corpse_loot"
+    },
+    "persistent": true,
+    "lootable_corpse": true
+  }
+}

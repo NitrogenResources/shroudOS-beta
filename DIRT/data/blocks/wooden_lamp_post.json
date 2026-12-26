@@ -1,0 +1,62 @@
+{
+  "id": "wooden_lamp_post",
+  "numericId": 118,
+  "name": "WOODEN LAMP POST",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "components": {
+    "light_passthrough": true
+  },
+  "directional": true,
+  "collisionBox": [
+    0.375,
+    0,
+    0.375,
+    0.625,
+    1,
+    0.625
+  ],
+  "selectionBox": [
+    0.375,
+    0,
+    0.375,
+    0.625,
+    1,
+    0.625
+  ],
+  "lightLevel": 0.88,
+  "lightColor": [
+    1,
+    0.35,
+    0
+  ],
+  "lightTopOnly": true,
+  "tool": "axe",
+  "breakTime": 0.65,
+  "defaultBreakTime": 1,
+  "maxStack": 64,
+  "color": [
+    0.68,
+    0.42,
+    0.26
+  ],
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "wood_step"
+  },
+  "entityRender": true,
+  "topEntityOnly": true,
+  "entityTexture": "wooden_lamp_post.png",
+  "model": "wooden_lamp_post.geo.json",
+  "shaftModel": "wooden_lamp_post_post.geo.json",
+  "shaftTexture": "wooden_lamp_post_post.png",
+  "animation": "wooden_lamp_post.animation.json",
+  "acousticSemiTransparent": true,
+  "acousticReflectance": 0.66,
+  "placement": {
+    "faceTowardPlayer": true
+  },
+  "minToolTier": 1
+}

@@ -1,0 +1,79 @@
+{
+  "id": "chest",
+  "name": "CHEST",
+  "solid": true,
+  "opaque": false,
+  "shape": "chest",
+  "components": {
+    "light_passthrough": true
+  },
+  "directional": true,
+  "isContainer": true,
+  "slots": 27,
+  "doubleChest": true,
+  "dropContentsOnBreak": true,
+  "doubleModel": "double_chest.geo.json",
+  "collisionBox": [
+    0.0625,
+    0,
+    0.0625,
+    0.9375,
+    0.875,
+    0.9375
+  ],
+  "selectionBox": [
+    0.0625,
+    0,
+    0.0625,
+    0.9375,
+    0.875,
+    0.9375
+  ],
+  "tool": "axe",
+  "breakTime": 1.6,
+  "defaultBreakTime": 3,
+  "scaleBreakTimeWithTool": true,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.6,
+        0.42,
+        0.22
+      ],
+      "texture": "chest_side.png"
+    },
+    "front": {
+      "color": [
+        0.6,
+        0.42,
+        0.22
+      ],
+      "texture": "chest_front.png"
+    },
+    "top": {
+      "color": [
+        0.64,
+        0.45,
+        0.25
+      ],
+      "texture": "oak_planks.png"
+    }
+  },
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "wood_step",
+    "open": "chest_open",
+    "close": "chest_close"
+  },
+  "entityRender": true,
+  "entityTexture": "chest.png",
+  "animation": "chest.animation.json",
+  "model": "chest.geo.json",
+  "acousticReflectance": 0.66,
+  "interact": {
+    "type": "open_container",
+    "hudAction": "open"
+  }
+}

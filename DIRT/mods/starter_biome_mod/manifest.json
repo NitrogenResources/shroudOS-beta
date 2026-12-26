@@ -1,0 +1,10 @@
+{
+  "id": "starter_biome_mod",
+  "name": "Classic Survival",
+  "version": "1.1.0",
+  "author": "Starter Template",
+  "description": "Classic survival sandbox mode with multi-biome generation, 3D caves, ores, smelting, 3x3 crafting, durability tools & armor, chests, beds, and passive & hostile mobs.",
+  "entry": "scripts/main.js",
+  "loadOrder": 0,
+  "dependencies": []
+}

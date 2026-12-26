@@ -1,0 +1,57 @@
+{
+  "id": "stop_sign",
+  "numericId": 154,
+  "name": "STOP SIGN",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "model": "stop_sign.geo.json",
+  "itemTexture": "stop_sign.png",
+  "iconFacing": 0,
+  "directional": true,
+  "components": {
+    "light_passthrough": true
+  },
+  "collisionBox": [
+    [
+      0.4,
+      0,
+      0.4,
+      0.6,
+      1,
+      0.6
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.25,
+      0,
+      0.25,
+      0.75,
+      1.75,
+      0.75
+    ]
+  ],
+  "breakTime": 1.2,
+  "defaultBreakTime": 1.6,
+  "maxStack": 16,
+  "faces": {
+    "all": {
+      "color": [
+        0.74,
+        0.18,
+        0.16
+      ],
+      "texture": "stop_sign.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "acousticReflectance": 0.72,
+  "placement": {
+    "faceTowardPlayer": true
+  }
+}

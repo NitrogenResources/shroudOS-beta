@@ -1,0 +1,84 @@
+[
+  {
+    "id": "scrap_helmet",
+    "name": "HELM",
+    "category": "armor",
+    "armorSlot": 0,
+    "defense": 2,
+    "maxStack": 1,
+    "texture": "scrap_helmet.png",
+    "armorModel": "scrap_helmet.geo.json",
+    "armorTexture": "scrap_armor.png",
+    "color": [
+      0.58,
+      0.56,
+      0.54
+    ]
+  },
+  {
+    "id": "scrap_chest",
+    "name": "CHST",
+    "category": "armor",
+    "armorSlot": 1,
+    "defense": 6,
+    "maxStack": 1,
+    "texture": "scrap_chest.png",
+    "armorModel": "scrap_chest.geo.json",
+    "armorFemaleModel": "scrap_chest_female.geo.json",
+    "armorTexture": "scrap_armor.png",
+    "color": [
+      0.56,
+      0.52,
+      0.48
+    ]
+  },
+  {
+    "id": "scrap_legs",
+    "name": "LEGS",
+    "category": "armor",
+    "armorSlot": 2,
+    "defense": 5,
+    "maxStack": 1,
+    "texture": "scrap_legs.png",
+    "armorModel": "scrap_legs.geo.json",
+    "armorFemaleModel": "scrap_legs_female.geo.json",
+    "armorTexture": "scrap_armor.png",
+    "color": [
+      0.52,
+      0.5,
+      0.48
+    ]
+  },
+  {
+    "id": "scrap_boots",
+    "name": "BOOT",
+    "category": "armor",
+    "armorSlot": 3,
+    "defense": 2,
+    "maxStack": 1,
+    "texture": "scrap_boots.png",
+    "armorModel": "scrap_boots.geo.json",
+    "armorTexture": "scrap_armor.png",
+    "color": [
+      0.48,
+      0.45,
+      0.42
+    ]
+  },
+  {
+    "id": "party_hat",
+    "name": "HAT",
+    "category": "armor",
+    "armorSlot": 0,
+    "defense": 1,
+    "maxStack": 1,
+    "texture": "party_hat.png",
+    "armorModel": "party_hat.geo.json",
+    "armorTexture": "party_hat_attachable.png",
+    "color": [
+      0.96,
+      0.86,
+      0.2
+    ]
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "id": "chicken",
+  "name": "CHICKEN",
+  "hostile": false,
+  "passive": true,
+  "fleeOnHit": true,
+  "panicDuration": 4,
+  "fleeSpeed": 4.8,
+  "maxHealth": 4,
+  "speed": 1.95,
+  "chaseSpeed": 4.6,
+  "hitbox": {
+    "width": 0.5,
+    "height": 0.72
+  },
+  "spawnRules": {
+    "biomes": [
+      "plains",
+      "forest",
+      "ocean"
+    ],
+    "dayOnly": true,
+    "requireSurfaceBlock": [
+      "grass"
+    ],
+    "maxCount": 6,
+    "weight": 10,
+    "minDistFromPlayer": 12,
+    "maxDistFromPlayer": 46,
+    "minDistFromSpawn": 8,
+    "minLightLevel": 0.45,
+    "maxLightLevel": 1
+  },
+  "lootTable": [
+    {
+      "itemId": "raw_chicken",
+      "min": 1,
+      "max": 1,
+      "chance": 1
+    },
+    {
+      "itemId": "feather",
+      "min": 0,
+      "max": 2,
+      "chance": 0.85
+    }
+  ],
+  "model": "chicken.geo.json",
+  "animation": "chicken.animation.json",
+  "texture": "chicken.png",
+  "animations": {
+    "idle": "animation.chicken.idle",
+    "walk": "animation.chicken.walk",
+    "run": "animation.chicken.run",
+    "airborne": "animation.chicken.airborne",
+    "death": "animation.chicken.death"
+  },
+  "sounds": {
+    "idle": "chicken_idle",
+    "hurt": "mob_hurt",
+    "death": "mob_hurt"
+  }
+}

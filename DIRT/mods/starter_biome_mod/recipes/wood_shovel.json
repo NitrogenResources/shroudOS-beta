@@ -1,0 +1,19 @@
+{
+  "type": "velum:crafting_shaped",
+  "pattern": [
+    "M",
+    "S",
+    "S"
+  ],
+  "key": {
+    "M": [
+      "oak_planks",
+      "pine_planks"
+    ],
+    "S": "stick"
+  },
+  "result": {
+    "item": "wood_shovel",
+    "count": 1
+  }
+}

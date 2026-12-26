@@ -1,0 +1,47 @@
+{
+  "id": "oak_log",
+  "name": "OAK LOG",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "breakTime": 1.5,
+  "faces": {
+    "top": {
+      "color": [
+        0.68,
+        0.54,
+        0.34
+      ],
+      "texture": "oak_log_top.png"
+    },
+    "bottom": {
+      "color": [
+        0.68,
+        0.54,
+        0.34
+      ],
+      "texture": "oak_log_top.png"
+    },
+    "side": {
+      "color": [
+        0.42,
+        0.31,
+        0.18
+      ],
+      "texture": "oak_log_side.png"
+    }
+  },
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "wood_step"
+  },
+  "acousticReflectance": 0.66,
+  "axisRotatable": true,
+  "placement": {
+    "axisRotatable": true
+  },
+  "tool": "axe",
+  "defaultBreakTime": 2.6,
+  "scaleBreakTimeWithTool": true
+}

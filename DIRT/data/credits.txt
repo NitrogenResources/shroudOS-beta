@@ -1,0 +1,53 @@
+# End-of-Run Credits File
+# Lines starting with #, //, ; (or trailing inline comments preceded by spaces)
+# and /* ... */ multi-line blocks are ignored cleanly by the game.
+
+========================================
+           VELUM SYSTEMS CORP.
+========================================
+
+A NITROGEN STUDIOS PRODUCTION
+
+CREATED & DIRECTED BY
+Theonlygrizzy
+
+GAME DESIGN & NARRATIVE
+Theonlygrizzy
+
+PROGRAMMING & ENGINE ARCHITECTURE
+Theonlygrizzy
+
+3D MODELING & VOXEL ART
+Theonlygrizzy
+
+SOUND DESIGN & AUDIO ENGINEERING
+Theonlygrizzy
+
+----------------------------------------
+BUILT WITH
+----------------------------------------
+Custom Engine & Tooling: Node.js & Reality Forge
+Audio Production: FL Studio
+
+----------------------------------------
+OPEN-SOURCE LIBRARIES
+----------------------------------------
+@kmamal/sdl & @kmamal/gl
+gl-matrix
+pngjs
+
+----------------------------------------
+AUDIO & MUSIC ATTRIBUTION
+----------------------------------------
+Additional Music by CAPTNPHANTOM (via itch.io)
+Additional Sound Effects sourced via Pixabay
+
+# ----------------------------------------
+# SPECIAL THANKS
+# ----------------------------------------
+# [Add any playtesters, friends, or community members here]
+
+----------------------------------------
+© 2026 Nitrogen Studios. All Rights Reserved.
+"Thank you for your contribution to Velum Systems."
+========================================

@@ -1,0 +1,28 @@
+{
+  "id": "red_rubble",
+  "name": "COLLAPSED RUBBLE",
+  "solid": true,
+  "opaque": false,
+  "shape": "rubble_pile",
+  "tool": "pickaxe",
+  "breakTime": 2.8,
+  "defaultBreakTime": 3.4,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.46,
+        0.16,
+        0.18
+      ],
+      "texture": "red_rubble.png"
+    }
+  },
+  "sounds": {
+    "break": "gravel_break",
+    "place": "gravel_place",
+    "step": "gravel_step"
+  },
+  "acousticReflectance": 0.72,
+  "minToolTier": 2
+}

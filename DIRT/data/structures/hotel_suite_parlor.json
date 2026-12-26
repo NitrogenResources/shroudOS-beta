@@ -1,0 +1,22 @@
+{
+  "id": "hotel_suite_parlor",
+  "kind": "procedural",
+  "size": [7, 6, 7],
+  "palette": {
+    "C": { "id": "hotel_carpet", "meta": 0 },
+    "D": { "id": "hotel_door", "meta": 2 },
+    "T": { "id": "desk", "meta": 0 },
+    "Y": { "id": "chair", "meta": 0 },
+    "K": { "id": "bookshelf", "meta": 3 },
+    "S": { "id": "safe", "meta": 0 },
+    "H": { "id": "chest", "meta": 0 }
+  },
+  "blocks": [],
+  "placement": { "enabled": false, "biomes": ["hotel"], "dimension": "substructure" },
+  "proceduralConfig": {
+    "roomWidth": 7,
+    "roomDepth": 7,
+    "safeChance": 0.65,
+    "lootTableId": "hotel_chest"
+  }
+}

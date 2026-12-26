@@ -1,0 +1,68 @@
+{
+  "id": "deer",
+  "name": "DEER",
+  "hostile": false,
+  "passive": true,
+  "fleeOnHit": true,
+  "spookRadius": 6.5,
+  "panicDuration": 5.5,
+  "maxHealth": 10,
+  "damage_particle": "blood",
+  "speed": 2.3,
+  "fleeSpeed": 6.8,
+  "hitbox": { "width": 0.72, "height": 1.65 },
+  "senseMode": "none",
+  "aggroRange": 0,
+  "leashRange": 0,
+  "lookReaction": {
+    "behavior": "none",
+    "fovDot": 0.90,
+    "maxDistance": 0,
+    "chaseSpeedMult": 1.0,
+    "hurtOnLook": 0
+  },
+  "lightReaction": {
+    "behavior": "none",
+    "threshold": 1.0,
+    "burnDamagePerSec": 0,
+    "fleeSpeedMult": 1.0
+  },
+  "spawnRules": {
+    "dimensions": ["prologue"],
+    "biomes": ["prologue_town"],
+    "quarantinedOnly": true,
+    "outsideTownOnly": true,
+    "dayOnly": true,
+    "maxCount": 8,
+    "minDistFromPlayer": 16,
+    "maxDistFromPlayer": 80,
+    "minDistFromSpawn": 48,
+    "minLightLevel": 0.45,
+    "maxLightLevel": 1.6,
+    "spawnChance": 0.85
+  },
+  "lootTable": [
+    {
+      "itemId": "raw_venison",
+      "min": 1,
+      "max": 2,
+      "chance": 1.0
+    }
+  ],
+  "model": "deer.geo.json",
+  "animation": "deer.animation.json",
+  "texture": "deer.png",
+  "variants": [
+    { "name": "buck", "texture": "deer.png", "hideBones": [] },
+    { "name": "doe", "texture": "deer_doe.png", "hideBones": ["antler_left", "antler_right"] }
+  ],
+  "animations": {
+    "idle": "animation.deer.idle",
+    "walk": "animation.deer.walk",
+    "run": "animation.deer.run",
+    "jump": "animation.deer.jump",
+    "airborne": "animation.deer.airborne",
+    "land": "animation.deer.land"
+  },
+  "sounds": {}
+}

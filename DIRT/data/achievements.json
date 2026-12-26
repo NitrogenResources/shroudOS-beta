@@ -1,0 +1,178 @@
+[
+  {
+    "id": "admin_mods_master",
+    "title": "KERNEL OVERRIDE",
+    "desc": "FIND ALL 6 JOURNAL PASSWORDS & INSTALL ALL ADMIN MODS",
+    "category": "SYSTEM",
+    "progressKey": "adminPerks",
+    "target": 6
+  },
+  {
+    "id": "elevator_unlocked",
+    "title": "LOCKDOWN OVERRIDE",
+    "desc": "INSERT ALL 4 FLOPPY DISKS INTO THE CONTROL PANEL TO LIFT ELEVATOR LOCKDOWN",
+    "category": "DIMENSION",
+    "progressKey": "floppyDisks",
+    "target": 4
+  },
+  {
+    "id": "controller_unlocked",
+    "title": "DIMENSIONAL LINK",
+    "desc": "COMPLETE THE PURGE TO UNLOCK THE WAYPOINT CONTROLLER",
+    "category": "DIMENSION"
+  },
+  {
+    "id": "first_journal",
+    "title": "FIELD ARCHIVIST",
+    "desc": "FIND AND READ A LIMINAL FIELD JOURNAL",
+    "category": "EXPLORATION"
+  },
+  {
+    "id": "first_admin_mod",
+    "title": "ROOT ACCESS",
+    "desc": "UNLOCK YOUR FIRST ADMIN MOD IN ADMIN_PANEL.EXE",
+    "category": "SYSTEM"
+  },
+  {
+    "id": "wire_technician",
+    "title": "BREAKER BYPASS",
+    "desc": "SOLVE A POWER BOX WIRE PUZZLE TO RELEASE AN AIRLOCK",
+    "category": "SURVIVAL"
+  },
+  {
+    "id": "safe_cracker",
+    "title": "COMBINATION CRACKER",
+    "desc": "PICK OPEN A LOCKED SUBURB SAFE",
+    "category": "EXPLORATION"
+  },
+  {
+    "id": "vending_customer",
+    "title": "LATE NIGHT SNACK",
+    "desc": "PURCHASE AN ITEM FROM A VENDING MACHINE",
+    "category": "SURVIVAL"
+  },
+  {
+    "id": "courier_delivery",
+    "title": "EXPRESS COURIER",
+    "desc": "RECEIVE A SUPPLY SHOP ORDER FROM A MAILMAN",
+    "category": "SYSTEM"
+  },
+  {
+    "id": "mob_slayer",
+    "title": "CONTAINMENT BREACH",
+    "desc": "DEFEAT A HOSTILE ENTITY IN COMBAT",
+    "category": "COMBAT"
+  },
+  {
+    "id": "party_disguise",
+    "title": "GUEST OF HONOR",
+    "desc": "ENTER SECTOR 06 WEARING A PARTY HAT DISGUISE",
+    "category": "EASTER EGG"
+  },
+  {
+    "id": "camp_guest",
+    "title": "WARMTH IN THE PINES",
+    "desc": "DISCOVER A FOREST OUTPOST SURVIVOR CAMPFIRE",
+    "category": "EXPLORATION"
+  },
+  {
+    "id": "world_explorer",
+    "title": "SECTOR CARTOGRAPHER",
+    "desc": "EXPLORE ALL 8 SECTORS IN THE COMPLEX",
+    "category": "EXPLORATION",
+    "progressKey": "biomesVisited",
+    "target": 8
+  },
+  {
+    "id": "sys_logs_master",
+    "title": "DECRYPTED ARCHIVE",
+    "desc": "UNLOCK EVERY FILE IN COMPUTER SYS_LOGS/",
+    "category": "SYSTEM",
+    "progressKey": "sysLogsUnlocked",
+    "targetKey": "totalUnlockableLogs"
+  },
+  {
+    "id": "bed_respawn",
+    "title": "HOME COMFORT",
+    "desc": "SLEEP IN A BED TO SET YOUR RESPAWN POINT",
+    "category": "SURVIVAL"
+  },
+  {
+    "id": "dream_entered",
+    "title": "DEEP REM",
+    "desc": "DRIFT INTO THE CORRUPTED DREAM DIMENSION FROM A BED",
+    "category": "DIMENSION"
+  },
+  {
+    "id": "dream_awakened",
+    "title": "RUDE AWAKENING",
+    "desc": "FIND THE CASTLE BED AND WAKE UP BACK IN REALITY",
+    "category": "DIMENSION"
+  },
+  {
+    "id": "power_restored",
+    "title": "GRID ENGINEER",
+    "desc": "CALIBRATE A POWER ROOM TERMINAL TO END A LIGHTS OUT EVENT",
+    "category": "SURVIVAL"
+  },
+  {
+    "id": "arcade_champion",
+    "title": "HIGH SCORE KING",
+    "desc": "SET THE #1 TOP SCORE IN ANY ARCADE MACHINE GAME",
+    "category": "ARCADE"
+  },
+  {
+    "id": "security_breach",
+    "title": "SIGNAL OVERLOAD",
+    "desc": "INSERT ALL 8 VHS TAPES INTO THE SECURITY PANEL",
+    "category": "DIMENSION",
+    "progressKey": "vhsTapes",
+    "target": 8
+  },
+  {
+    "id": "run_escaped",
+    "title": "END OF THE HALL",
+    "desc": "SURVIVE THE PURGE TO SEVER THE DIRECT REALITY TEAR TO THE COMPLEX",
+    "category": "DIMENSION"
+  },
+  {
+    "id": "prologue_completed",
+    "title": "NO TURNING BACK",
+    "desc": "COMPLETE THE 1993 OAKRIDGE PROLOGUE AND FALL THROUGH THE BREACH PORTAL INTO THE COMPLEX",
+    "category": "DIMENSION"
+  },
+  {
+    "id": "prologue_supplies",
+    "title": "TRAVEL LIGHT",
+    "desc": "COLLECT ALL 5 TOWN STARTER SUPPLIES BEFORE LEAVING THE PROLOGUE",
+    "category": "SURVIVAL",
+    "progressKey": "prologueSupplies",
+    "target": 5
+  },
+  {
+    "id": "floppies_decrypted",
+    "title": "DECRYPTED",
+    "desc": "DECRYPT ALL 4 FLOPPY DISKS ON A COMPUTER TERMINAL",
+    "category": "SYSTEM",
+    "progressKey": "decryptedDisks",
+    "target": 4
+  },
+  {
+    "id": "decoy_lured",
+    "title": "LOOK OVER THERE",
+    "desc": "THROW A CLATTER CAN DECOY TO LURE A HOSTILE ENTITY AWAY",
+    "category": "COMBAT"
+  },
+  {
+    "id": "site_b_discovered",
+    "title": "OFF THE GRID",
+    "desc": "LOCATE DR. VANCE'S HIDDEN ANNEX SITE B IN THE OAKRIDGE WILDERNESS",
+    "category": "EXPLORATION"
+  },
+  {
+    "id": "vance_defeated",
+    "title": "PROJECT TERMINATED",
+    "desc": "DEFEAT THE FUSED DR. JULIAN VANCE INSIDE HIS POCKET DIMENSION",
+    "category": "COMBAT"
+  }
+]

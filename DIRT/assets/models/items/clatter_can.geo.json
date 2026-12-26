@@ -1,0 +1,35 @@
+{
+  "format_version": "1.12.0",
+  "velum:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.clatter_can",
+        "texture_width": 16,
+        "texture_height": 16,
+        "visible_bounds_width": 0.5,
+        "visible_bounds_height": 0.75,
+        "visible_bounds_offset": [0, 0.35, 0]
+      },
+      "bones": [
+        {
+          "name": "can",
+          "pivot": [0, 2.5, 0],
+          "cubes": [
+            {
+              "origin": [-2.0, 0.0, -2.0],
+              "size": [4.0, 5.5, 4.0],
+              "uv": {
+                "up": { "uv": [0, 0], "uv_size": [16, 16] },
+                "down": { "uv": [0, 0], "uv_size": [16, 16] },
+                "north": { "uv": [0, 0], "uv_size": [16, 16] },
+                "south": { "uv": [0, 0], "uv_size": [16, 16] },
+                "east": { "uv": [0, 0], "uv_size": [16, 16] },
+                "west": { "uv": [0, 0], "uv_size": [16, 16] }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

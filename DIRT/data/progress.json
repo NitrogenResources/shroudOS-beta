@@ -1,0 +1,250 @@
+{
+  "unlockedAchievements": {
+    "party_disguise": {
+      "unlockedAt": "2026-11-21T04:26:04.210Z"
+    },
+    "camp_guest": {
+      "unlockedAt": "2026-11-21T04:32:41.874Z"
+    },
+    "bed_respawn": {
+      "unlockedAt": "2026-11-21T04:34:49.301Z"
+    },
+    "dream_entered": {
+      "unlockedAt": "2026-11-21T04:34:54.233Z"
+    },
+    "dream_awakened": {
+      "unlockedAt": "2026-11-21T05:16:13.141Z"
+    },
+    "courier_delivery": {
+      "unlockedAt": "2026-11-21T05:32:55.072Z"
+    },
+    "world_explorer": {
+      "unlockedAt": "2026-11-21T19:38:00.762Z"
+    },
+    "wire_technician": {
+      "unlockedAt": "2026-11-21T19:41:08.064Z"
+    },
+    "safe_cracker": {
+      "unlockedAt": "2026-11-21T21:25:58.773Z"
+    },
+    "mob_slayer": {
+      "unlockedAt": "2026-11-26T22:42:55.171Z"
+    },
+    "power_restored": {
+      "unlockedAt": "2026-11-27T00:08:00.770Z"
+    },
+    "security_breach": {
+      "unlockedAt": "2026-11-27T21:00:40.427Z"
+    },
+    "run_escaped": {
+      "unlockedAt": "2026-11-27T21:01:50.751Z"
+    },
+    "sys_logs_master": {
+      "unlockedAt": "2026-11-27T21:06:50.482Z"
+    },
+    "elevator_unlocked": {
+      "unlockedAt": "2026-11-30T03:38:41.080Z"
+    },
+    "prologue_completed": {
+      "unlockedAt": "2026-12-21T06:30:17.336Z"
+    }
+  },
+  "prologueCompleted": true,
+  "stats": {
+    "adminPerksUnlocked": [],
+    "floppyDisksInserted": [
+      "disk_0",
+      "disk_1",
+      "disk_2",
+      "disk_3"
+    ],
+    "decryptedDisks": [],
+    "prologueSuppliesCollected": [
+      "snack_bar",
+      "almond_water",
+      "battery",
+      "rusty_knife",
+      "flashlight"
+    ],
+    "vhsTapesInserted": [
+      "tape_0",
+      "tape_1",
+      "tape_2",
+      "tape_3",
+      "tape_4",
+      "tape_5",
+      "tape_6",
+      "tape_7"
+    ],
+    "elevatorLockdownLifted": true,
+    "controllerUnlocked": false,
+    "biomesVisited": [
+      "default",
+      "party",
+      "power",
+      "pool",
+      "forest",
+      "dream",
+      "library",
+      "red",
+      "suburb",
+      "server_room",
+      "control_panel",
+      "hotel",
+      "arcade",
+      "office",
+      "power_room",
+      "security",
+      "run",
+      "armory",
+      "prologue_town"
+    ],
+    "dimensionsVisited": [
+      "main",
+      "substructure",
+      "run",
+      "dream",
+      "prologue"
+    ],
+    "featuresDiscovered": [
+      "default:void_chasm",
+      "party:banquet_cake",
+      "power:power_airlock",
+      "pool:deep_basin",
+      "forest:outdoor_sky",
+      "forest:forest_outpost",
+      "red:red_grand_hall",
+      "suburb:outdoor_sky",
+      "suburb:gas_station",
+      "library:mezzanine",
+      "library:elevator",
+      "hotel:exit_elevator",
+      "default:elevator",
+      "pool:elevator",
+      "run:run_escaped",
+      "power:elevator",
+      "party:elevator"
+    ],
+    "sysLogsUnlocked": [
+      "PINE_FOREST.TXT",
+      "SKY_ANOMALY.TXT",
+      "SUBURBIA.TXT",
+      "GAS_STATION.TXT",
+      "LEVEL_0.TXT",
+      "POWER_GRID.TXT",
+      "AIRLOCK_BYPASS.TXT",
+      "DREAM_REALM.TXT",
+      "BLACK_BLADE.TXT",
+      "POOLROOMS.TXT",
+      "LEVEL_FUN.TXT",
+      "CONFETTI_BANQUET.TXT",
+      "VOID_CHASM.TXT",
+      "ARCHIVE_LIB.TXT",
+      "MEZZANINE_INDEX.TXT",
+      "OUTPOST_CAMPS.TXT",
+      "ELEVATOR_TRANSIT.TXT",
+      "HOTEL_SECTOR.TXT",
+      "ARCADE_SECTOR.TXT",
+      "OFFICE_SECTOR.TXT",
+      "SUBSTRUCTURE_EXIT.TXT",
+      "RED_SECTOR.TXT",
+      "CRIMSON_HALLS.TXT",
+      "LIGHTS_OUT.TXT",
+      "SECURITY_SECTOR.TXT",
+      "RUN_SECTOR.TXT",
+      "HYDRO_SLIDES.TXT",
+      "ARMORY_SECTOR.TXT"
+    ],
+    "counters": {},
+    "arcadeHighScores": {
+      "astro_blitz": [
+        {
+          "initials": "REX",
+          "score": 2850
+        },
+        {
+          "initials": "KAI",
+          "score": 2200
+        },
+        {
+          "initials": "NEO",
+          "score": 1650
+        },
+        {
+          "initials": "VOX",
+          "score": 1150
+        },
+        {
+          "initials": "ACE",
+          "score": 750
+        }
+      ],
+      "brick_smash": [
+        {
+          "initials": "NEO",
+          "score": 3600
+        },
+        {
+          "initials": "KAI",
+          "score": 2800
+        },
+        {
+          "initials": "ZED",
+          "score": 2100
+        },
+        {
+          "initials": "BIT",
+          "score": 1450
+        },
+        {
+          "initials": "ACE",
+          "score": 900
+        }
+      ],
+      "neon_viper": [
+        {
+          "initials": "GWD",
+          "score": 1825
+        },
+        {
+          "initials": "KAI",
+          "score": 1250
+        },
+        {
+          "initials": "VOX",
+          "score": 950
+        },
+        {
+          "initials": "REX",
+          "score": 700
+        },
+        {
+          "initials": "SYS",
+          "score": 500
+        }
+      ],
+      "bit_chomp": [
+        {
+          "initials": "VOX",
+          "score": 2800
+        },
+        {
+          "initials": "GWD",
+          "score": 2420
+        },
+        {
+          "initials": "REX",
+          "score": 2150
+        },
+        {
+          "initials": "NEO",
+          "score": 1600
+        },
+        {
+          "initials": "ZED",
+          "score": 1100
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "mailman",
+  "name": "COURIER",
+  "hostile": false,
+  "neutral": true,
+  "persistent": true,
+  "spawnRules": null,
+  "maxHealth": 40,
+  "damage_particle": "blood",
+  "damageResistance": 0.3,
+  "speed": 4.2,
+  "chaseSpeed": 5.2,
+  "hitbox": {
+    "width": 0.65,
+    "height": 1.85
+  },
+  "aggroRange": 0,
+  "leashRange": 64,
+  "sightRange": 20,
+  "wanderRadius": 6,
+  "attack": {
+    "damage": 0,
+    "range": 0,
+    "cooldown": 1,
+    "knockback": 0
+  },
+  "model": "mailman.geo.json",
+  "animation": "humanoid.animation.json",
+  "texture": "mailman.png",
+  "animations": {
+    "idle": "animation.humanoid.idle",
+    "walk": "animation.humanoid.walk",
+    "run": "animation.humanoid.run",
+    "jump": "animation.humanoid.jump",
+    "airborne": "animation.humanoid.airborne",
+    "land": "animation.humanoid.land",
+    "death": "animation.humanoid.death"
+  },
+  "sounds": {
+    "idle": "npc_idle",
+    "hurt": "npc_hurt",
+    "death": "npc_death",
+    "deliver": "npc_gift"
+  },
+  "loot": [],
+  "components": {
+    "interactable": {
+      "type": "courier"
+    },
+    "persistent": true
+  }
+}

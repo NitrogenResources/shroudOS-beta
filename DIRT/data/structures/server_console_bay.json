@@ -1,0 +1,14 @@
+{
+  "id": "server_console_bay",
+  "size": [1, 3, 2],
+  "palette": {
+    "F": { "id": "floppy_console", "meta": 2 },
+    "S": { "id": "server_rack", "meta": 2 }
+  },
+  "blocks": [
+    { "pos": [0, 0, 0], "key": "F" },
+    { "pos": [0, 0, 1], "key": "S" },
+    { "pos": [0, 1, 1], "key": "S" },
+    { "pos": [0, 2, 1], "key": "S" }
+  ]
+}

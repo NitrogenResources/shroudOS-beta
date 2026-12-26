@@ -1,0 +1,2085 @@
+{
+  "id": "vhs_02_arcade",
+  "tapeId": 1,
+  "code": "VHS_02",
+  "shortKey": "form.ui.vhs.tape.1.short",
+  "shortFallback": "ARCADE_REPLAY",
+  "titleKey": "form.ui.vhs.tape.1.title",
+  "titleFallback": "CABINET #07 OVERRUN // 22:41",
+  "channel": "CAM-11 // NEON ARCADE WING",
+  "dateStamp": "1993-03-19 22:41",
+  "duration": 19,
+  "lockTime": 10.6,
+  "anomalyTime": 10.6,
+  "stage": {
+    "boxes": [
+      {
+        "min": [
+          -11,
+          4,
+          -11
+        ],
+        "max": [
+          12,
+          4,
+          12
+        ],
+        "block": "arcade_floor"
+      },
+      {
+        "min": [
+          -11,
+          5,
+          -11
+        ],
+        "max": [
+          -11,
+          9,
+          -11
+        ],
+        "block": "arcade_wall"
+      },
+      {
+        "min": [
+          -10,
+          5,
+          -11
+        ],
+        "max": [
+          11,
+          5,
+          -11
+        ],
+        "block": "arcade_trim"
+      },
+      {
+        "min": [
+          12,
+          5,
+          -11
+        ],
+        "max": [
+          12,
+          9,
+          -11
+        ],
+        "block": "arcade_wall"
+      },
+      {
+        "min": [
+          -11,
+          5,
+          -10
+        ],
+        "max": [
+          -11,
+          5,
+          11
+        ],
+        "block": "arcade_trim"
+      },
+      {
+        "min": [
+          4,
+          5,
+          -10
+        ],
+        "max": [
+          4,
+          5,
+          -1
+        ],
+        "block": "arcade_trim"
+      },
+      {
+        "min": [
+          12,
+          5,
+          -10
+        ],
+        "max": [
+          12,
+          5,
+          1
+        ],
+        "block": "arcade_trim"
+      },
+      {
+        "min": [
+          10,
+          5,
+          -9
+        ],
+        "max": [
+          10,
+          5,
+          -7
+        ],
+        "block": "arcade_trim"
+      },
+      {
+        "min": [
+          5,
+          5,
+          -7
+        ],
+        "max": [
+          9,
+          5,
+          -7
+        ],
+        "block": "arcade_trim"
+      },
+      {
+        "min": [
+          12,
+          5,
+          3
+        ],
+        "max": [
+          12,
+          5,
+          11
+        ],
+        "block": "arcade_trim"
+      },
+      {
+        "min": [
+          4,
+          5,
+          6
+        ],
+        "max": [
+          4,
+          5,
+          12
+        ],
+        "block": "arcade_trim"
+      },
+      {
+        "min": [
+          -11,
+          5,
+          12
+        ],
+        "max": [
+          -11,
+          9,
+          12
+        ],
+        "block": "arcade_wall"
+      },
+      {
+        "min": [
+          -10,
+          5,
+          12
+        ],
+        "max": [
+          3,
+          5,
+          12
+        ],
+        "block": "arcade_trim"
+      },
+      {
+        "min": [
+          5,
+          5,
+          12
+        ],
+        "max": [
+          11,
+          5,
+          12
+        ],
+        "block": "arcade_trim"
+      },
+      {
+        "min": [
+          12,
+          5,
+          12
+        ],
+        "max": [
+          12,
+          9,
+          12
+        ],
+        "block": "arcade_wall"
+      },
+      {
+        "min": [
+          -10,
+          6,
+          -11
+        ],
+        "max": [
+          11,
+          9,
+          -11
+        ],
+        "block": "arcade_wall"
+      },
+      {
+        "min": [
+          -11,
+          6,
+          -10
+        ],
+        "max": [
+          -11,
+          9,
+          11
+        ],
+        "block": "arcade_wall"
+      },
+      {
+        "min": [
+          4,
+          6,
+          -10
+        ],
+        "max": [
+          4,
+          7,
+          -1
+        ],
+        "block": "glass"
+      },
+      {
+        "min": [
+          12,
+          6,
+          -10
+        ],
+        "max": [
+          12,
+          9,
+          1
+        ],
+        "block": "arcade_wall"
+      },
+      {
+        "min": [
+          12,
+          6,
+          3
+        ],
+        "max": [
+          12,
+          9,
+          11
+        ],
+        "block": "arcade_wall"
+      },
+      {
+        "min": [
+          4,
+          6,
+          6
+        ],
+        "max": [
+          4,
+          7,
+          11
+        ],
+        "block": "glass"
+      },
+      {
+        "min": [
+          -10,
+          6,
+          12
+        ],
+        "max": [
+          11,
+          9,
+          12
+        ],
+        "block": "arcade_wall"
+      },
+      {
+        "min": [
+          12,
+          7,
+          2
+        ],
+        "max": [
+          12,
+          9,
+          2
+        ],
+        "block": "arcade_wall"
+      },
+      {
+        "min": [
+          4,
+          8,
+          -10
+        ],
+        "max": [
+          4,
+          9,
+          -1
+        ],
+        "block": "arcade_wall"
+      },
+      {
+        "min": [
+          4,
+          8,
+          0
+        ],
+        "max": [
+          4,
+          9,
+          5
+        ],
+        "block": "arcade_trim"
+      },
+      {
+        "min": [
+          4,
+          8,
+          6
+        ],
+        "max": [
+          4,
+          9,
+          11
+        ],
+        "block": "arcade_wall"
+      },
+      {
+        "min": [
+          -4,
+          9,
+          -9
+        ],
+        "max": [
+          -4,
+          9,
+          10
+        ],
+        "block": "pipe",
+        "meta": 2
+      },
+      {
+        "min": [
+          -11,
+          10,
+          -11
+        ],
+        "max": [
+          12,
+          10,
+          -7
+        ],
+        "block": "arcade_ceiling"
+      },
+      {
+        "min": [
+          -11,
+          10,
+          -6
+        ],
+        "max": [
+          -7,
+          10,
+          12
+        ],
+        "block": "arcade_ceiling"
+      },
+      {
+        "min": [
+          -5,
+          10,
+          -6
+        ],
+        "max": [
+          0,
+          10,
+          12
+        ],
+        "block": "arcade_ceiling"
+      },
+      {
+        "min": [
+          2,
+          10,
+          -6
+        ],
+        "max": [
+          12,
+          10,
+          -6
+        ],
+        "block": "arcade_ceiling"
+      },
+      {
+        "min": [
+          -6,
+          10,
+          -5
+        ],
+        "max": [
+          -6,
+          10,
+          0
+        ],
+        "block": "arcade_ceiling"
+      },
+      {
+        "min": [
+          1,
+          10,
+          -5
+        ],
+        "max": [
+          7,
+          10,
+          0
+        ],
+        "block": "arcade_ceiling"
+      },
+      {
+        "min": [
+          9,
+          10,
+          -5
+        ],
+        "max": [
+          12,
+          10,
+          12
+        ],
+        "block": "arcade_ceiling"
+      },
+      {
+        "min": [
+          8,
+          10,
+          -4
+        ],
+        "max": [
+          8,
+          10,
+          3
+        ],
+        "block": "arcade_ceiling"
+      },
+      {
+        "min": [
+          2,
+          10,
+          1
+        ],
+        "max": [
+          7,
+          10,
+          12
+        ],
+        "block": "arcade_ceiling"
+      },
+      {
+        "min": [
+          -6,
+          10,
+          2
+        ],
+        "max": [
+          -6,
+          10,
+          7
+        ],
+        "block": "arcade_ceiling"
+      },
+      {
+        "min": [
+          1,
+          10,
+          2
+        ],
+        "max": [
+          1,
+          10,
+          7
+        ],
+        "block": "arcade_ceiling"
+      },
+      {
+        "min": [
+          8,
+          10,
+          5
+        ],
+        "max": [
+          8,
+          10,
+          12
+        ],
+        "block": "arcade_ceiling"
+      },
+      {
+        "min": [
+          -6,
+          10,
+          9
+        ],
+        "max": [
+          -6,
+          10,
+          12
+        ],
+        "block": "arcade_ceiling"
+      },
+      {
+        "min": [
+          1,
+          10,
+          9
+        ],
+        "max": [
+          1,
+          10,
+          12
+        ],
+        "block": "arcade_ceiling"
+      }
+    ],
+    "blocks": [
+      {
+        "pos": [
+          -9,
+          5,
+          -10
+        ],
+        "block": "arcade_machine"
+      },
+      {
+        "pos": [
+          -7,
+          5,
+          -10
+        ],
+        "block": "arcade_machine",
+        "meta": 16
+      },
+      {
+        "pos": [
+          -5,
+          5,
+          -10
+        ],
+        "block": "arcade_machine",
+        "meta": 32
+      },
+      {
+        "pos": [
+          -3,
+          5,
+          -10
+        ],
+        "block": "arcade_machine",
+        "meta": 48
+      },
+      {
+        "pos": [
+          7,
+          5,
+          -8
+        ],
+        "block": "chair",
+        "meta": 2
+      },
+      {
+        "pos": [
+          11,
+          5,
+          -4
+        ],
+        "block": "vending_machine",
+        "meta": 3
+      },
+      {
+        "pos": [
+          -7,
+          5,
+          -3
+        ],
+        "block": "arcade_machine",
+        "meta": 2
+      },
+      {
+        "pos": [
+          -1,
+          5,
+          -3
+        ],
+        "block": "arcade_machine",
+        "meta": 2
+      },
+      {
+        "pos": [
+          -7,
+          5,
+          -2
+        ],
+        "block": "arcade_machine",
+        "meta": 16
+      },
+      {
+        "pos": [
+          -1,
+          5,
+          -2
+        ],
+        "block": "arcade_machine",
+        "meta": 16
+      },
+      {
+        "pos": [
+          12,
+          5,
+          2
+        ],
+        "block": "wooden_door",
+        "meta": 17
+      },
+      {
+        "pos": [
+          -7,
+          5,
+          4
+        ],
+        "block": "arcade_machine",
+        "meta": 2
+      },
+      {
+        "pos": [
+          -7,
+          5,
+          5
+        ],
+        "block": "arcade_machine",
+        "meta": 16
+      },
+      {
+        "pos": [
+          -1,
+          5,
+          5
+        ],
+        "block": "arcade_machine",
+        "meta": 34
+      },
+      {
+        "pos": [
+          -9,
+          6,
+          -10
+        ],
+        "block": "arcade_machine",
+        "meta": 8
+      },
+      {
+        "pos": [
+          -7,
+          6,
+          -10
+        ],
+        "block": "arcade_machine",
+        "meta": 24
+      },
+      {
+        "pos": [
+          -5,
+          6,
+          -10
+        ],
+        "block": "arcade_machine",
+        "meta": 40
+      },
+      {
+        "pos": [
+          -3,
+          6,
+          -10
+        ],
+        "block": "arcade_machine",
+        "meta": 56
+      },
+      {
+        "pos": [
+          9,
+          6,
+          -10
+        ],
+        "block": "tv"
+      },
+      {
+        "pos": [
+          7,
+          6,
+          -7
+        ],
+        "block": "computer"
+      },
+      {
+        "pos": [
+          10,
+          6,
+          -7
+        ],
+        "block": "control_monitor",
+        "meta": 3
+      },
+      {
+        "pos": [
+          -7,
+          6,
+          -3
+        ],
+        "block": "arcade_machine",
+        "meta": 10
+      },
+      {
+        "pos": [
+          -1,
+          6,
+          -3
+        ],
+        "block": "arcade_machine",
+        "meta": 10
+      },
+      {
+        "pos": [
+          -7,
+          6,
+          -2
+        ],
+        "block": "arcade_machine",
+        "meta": 24
+      },
+      {
+        "pos": [
+          -1,
+          6,
+          -2
+        ],
+        "block": "arcade_machine",
+        "meta": 24
+      },
+      {
+        "pos": [
+          12,
+          6,
+          2
+        ],
+        "block": "wooden_door",
+        "meta": 25
+      },
+      {
+        "pos": [
+          -7,
+          6,
+          4
+        ],
+        "block": "arcade_machine",
+        "meta": 10
+      },
+      {
+        "pos": [
+          -7,
+          6,
+          5
+        ],
+        "block": "arcade_machine",
+        "meta": 24
+      },
+      {
+        "pos": [
+          -1,
+          6,
+          5
+        ],
+        "block": "arcade_machine",
+        "meta": 42
+      },
+      {
+        "pos": [
+          2,
+          9,
+          -8
+        ],
+        "block": "hanging_wires"
+      },
+      {
+        "pos": [
+          2,
+          9,
+          -6
+        ],
+        "block": "hanging_wires"
+      },
+      {
+        "pos": [
+          2,
+          9,
+          -4
+        ],
+        "block": "hanging_wires"
+      },
+      {
+        "pos": [
+          2,
+          9,
+          -2
+        ],
+        "block": "hanging_wires"
+      },
+      {
+        "pos": [
+          2,
+          9,
+          0
+        ],
+        "block": "hanging_wires"
+      },
+      {
+        "pos": [
+          2,
+          9,
+          2
+        ],
+        "block": "hanging_wires"
+      },
+      {
+        "pos": [
+          2,
+          9,
+          4
+        ],
+        "block": "hanging_wires"
+      },
+      {
+        "pos": [
+          2,
+          9,
+          6
+        ],
+        "block": "hanging_wires"
+      },
+      {
+        "pos": [
+          2,
+          9,
+          8
+        ],
+        "block": "hanging_wires"
+      },
+      {
+        "pos": [
+          2,
+          9,
+          10
+        ],
+        "block": "hanging_wires"
+      },
+      {
+        "pos": [
+          -6,
+          10,
+          -6
+        ],
+        "block": "pink_flashing_light"
+      },
+      {
+        "pos": [
+          1,
+          10,
+          -6
+        ],
+        "block": "green_flashing_light"
+      },
+      {
+        "pos": [
+          8,
+          10,
+          -5
+        ],
+        "block": "pink_flashing_light"
+      },
+      {
+        "pos": [
+          -6,
+          10,
+          1
+        ],
+        "block": "green_flashing_light"
+      },
+      {
+        "pos": [
+          1,
+          10,
+          1
+        ],
+        "block": "pink_flashing_light"
+      },
+      {
+        "pos": [
+          8,
+          10,
+          4
+        ],
+        "block": "green_flashing_light"
+      },
+      {
+        "pos": [
+          -6,
+          10,
+          8
+        ],
+        "block": "pink_flashing_light"
+      },
+      {
+        "pos": [
+          1,
+          10,
+          8
+        ],
+        "block": "green_flashing_light"
+      }
+    ],
+    "structures": [],
+    "doors": [],
+    "lightGroups": {}
+  },
+  "actors": [
+    {
+      "id": "f1",
+      "entityId": "faceling",
+      "pos": [
+        -1,
+        5,
+        6.2
+      ],
+      "yaw": 3.142,
+      "headYaw": 3.142,
+      "onGround": true,
+      "keyframes": [
+        {
+          "t": 0,
+          "pos": [
+            -1,
+            5,
+            6.2
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "arcade",
+          "speed": 0
+        },
+        {
+          "t": 5.6,
+          "pos": [
+            -1,
+            5,
+            6.2
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "arcade",
+          "speed": 0
+        },
+        {
+          "t": 5.8,
+          "pos": [
+            -1,
+            5,
+            6.2
+          ],
+          "yaw": 3.142,
+          "headYaw": 1.571,
+          "animState": "frozen",
+          "speed": 0,
+          "frozen": true
+        },
+        {
+          "t": 10.4,
+          "pos": [
+            -1,
+            5,
+            6.2
+          ],
+          "yaw": 3.142,
+          "headYaw": 1.571,
+          "animState": "frozen",
+          "speed": 0,
+          "frozen": true
+        },
+        {
+          "t": 10.6,
+          "pos": [
+            -1,
+            5,
+            6.2
+          ],
+          "yaw": 1.571,
+          "headYaw": 1.571,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true
+        },
+        {
+          "t": 11.6,
+          "pos": [
+            -0.47,
+            5,
+            6.02
+          ],
+          "yaw": 1.591,
+          "headYaw": 1.591,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true
+        },
+        {
+          "t": 12.6,
+          "pos": [
+            0.92,
+            5,
+            5.53
+          ],
+          "yaw": 1.633,
+          "headYaw": 1.633,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true
+        },
+        {
+          "t": 13.6,
+          "pos": [
+            2.86,
+            5,
+            4.86
+          ],
+          "yaw": 1.674,
+          "headYaw": 1.674,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true
+        },
+        {
+          "t": 13.8,
+          "pos": [
+            3.28,
+            5,
+            4.71
+          ],
+          "yaw": 1.681,
+          "headYaw": 1.681,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true,
+          "attack": 0.4
+        },
+        {
+          "t": 14.8,
+          "pos": [
+            5.48,
+            5,
+            3.94
+          ],
+          "yaw": 1.71,
+          "headYaw": 1.71,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true
+        },
+        {
+          "t": 15.8,
+          "pos": [
+            7.55,
+            5,
+            3.22
+          ],
+          "yaw": 1.723,
+          "headYaw": 1.723,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true
+        },
+        {
+          "t": 16.4,
+          "pos": [
+            8.61,
+            5,
+            2.85
+          ],
+          "yaw": 1.723,
+          "headYaw": 1.723,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true,
+          "attack": 0.4
+        },
+        {
+          "t": 17.4,
+          "pos": [
+            9.85,
+            5,
+            2.42
+          ],
+          "yaw": 1.698,
+          "headYaw": 1.698,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true
+        },
+        {
+          "t": 18,
+          "pos": [
+            10.18,
+            5,
+            2.31
+          ],
+          "yaw": 1.659,
+          "headYaw": 1.659,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true
+        },
+        {
+          "t": 18.2,
+          "pos": [
+            10.2,
+            5,
+            2.3
+          ],
+          "yaw": 1.654,
+          "headYaw": 1.654,
+          "animState": "idle",
+          "speed": 0,
+          "aggro": true
+        },
+        {
+          "t": 19,
+          "pos": [
+            10.2,
+            5,
+            2.3
+          ],
+          "yaw": 1.654,
+          "headYaw": 1.654,
+          "animState": "idle",
+          "speed": 0,
+          "aggro": true
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "entityId": "faceling",
+      "pos": [
+        -7,
+        5,
+        -4.1
+      ],
+      "yaw": 0,
+      "headYaw": 0,
+      "onGround": true,
+      "keyframes": [
+        {
+          "t": 0,
+          "pos": [
+            -7,
+            5,
+            -4.1
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "arcade",
+          "speed": 0
+        },
+        {
+          "t": 7.4,
+          "pos": [
+            -7,
+            5,
+            -4.1
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "arcade",
+          "speed": 0
+        },
+        {
+          "t": 7.6,
+          "pos": [
+            -7,
+            5,
+            -4.1
+          ],
+          "yaw": 0,
+          "headYaw": 0.975,
+          "animState": "frozen",
+          "speed": 0,
+          "frozen": true
+        },
+        {
+          "t": 11.2,
+          "pos": [
+            -7,
+            5,
+            -4.1
+          ],
+          "yaw": 0,
+          "headYaw": 0.975,
+          "animState": "frozen",
+          "speed": 0,
+          "frozen": true
+        },
+        {
+          "t": 11.4,
+          "pos": [
+            -6.99,
+            5,
+            -4.1
+          ],
+          "yaw": 1.206,
+          "headYaw": 1.206,
+          "animState": "run",
+          "speed": 5,
+          "aggro": true
+        },
+        {
+          "t": 12.4,
+          "pos": [
+            -6.01,
+            5,
+            -3.69
+          ],
+          "yaw": 1.208,
+          "headYaw": 1.208,
+          "animState": "run",
+          "speed": 5,
+          "aggro": true
+        },
+        {
+          "t": 13.4,
+          "pos": [
+            -3.75,
+            5,
+            -2.76
+          ],
+          "yaw": 1.212,
+          "headYaw": 1.212,
+          "animState": "run",
+          "speed": 5,
+          "aggro": true
+        },
+        {
+          "t": 14.4,
+          "pos": [
+            -0.74,
+            5,
+            -1.52
+          ],
+          "yaw": 1.222,
+          "headYaw": 1.222,
+          "animState": "run",
+          "speed": 5,
+          "aggro": true
+        },
+        {
+          "t": 15.4,
+          "pos": [
+            2.54,
+            5,
+            -0.18
+          ],
+          "yaw": 1.242,
+          "headYaw": 1.242,
+          "animState": "run",
+          "speed": 5,
+          "aggro": true
+        },
+        {
+          "t": 16.4,
+          "pos": [
+            5.55,
+            5,
+            1.06
+          ],
+          "yaw": 1.291,
+          "headYaw": 1.291,
+          "animState": "run",
+          "speed": 5,
+          "aggro": true,
+          "attack": 0.4
+        },
+        {
+          "t": 17.4,
+          "pos": [
+            7.81,
+            5,
+            1.99
+          ],
+          "yaw": 1.448,
+          "headYaw": 1.448,
+          "animState": "run",
+          "speed": 5,
+          "aggro": true
+        },
+        {
+          "t": 18.4,
+          "pos": [
+            8.79,
+            5,
+            2.4
+          ],
+          "yaw": 1.841,
+          "headYaw": 1.841,
+          "animState": "run",
+          "speed": 5,
+          "aggro": true
+        },
+        {
+          "t": 19,
+          "pos": [
+            8.8,
+            5,
+            2.4
+          ],
+          "yaw": 1.849,
+          "headYaw": 1.849,
+          "animState": "run",
+          "speed": 5,
+          "aggro": true
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "entityId": "faceling",
+      "pos": [
+        -1,
+        5,
+        -4.1
+      ],
+      "yaw": 0,
+      "headYaw": 0,
+      "onGround": true,
+      "keyframes": [
+        {
+          "t": 0,
+          "pos": [
+            -1,
+            5,
+            -4.1
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "arcade",
+          "speed": 0
+        },
+        {
+          "t": 7.4,
+          "pos": [
+            -1,
+            5,
+            -4.1
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "arcade",
+          "speed": 0
+        },
+        {
+          "t": 7.6,
+          "pos": [
+            -1,
+            5,
+            -4.1
+          ],
+          "yaw": 0,
+          "headYaw": 0.457,
+          "animState": "frozen",
+          "speed": 0,
+          "frozen": true
+        },
+        {
+          "t": 10.8,
+          "pos": [
+            -1,
+            5,
+            -4.1
+          ],
+          "yaw": 0,
+          "headYaw": 0.457,
+          "animState": "frozen",
+          "speed": 0,
+          "frozen": true
+        },
+        {
+          "t": 11,
+          "pos": [
+            -1,
+            5,
+            -4.1
+          ],
+          "yaw": 1.03,
+          "headYaw": 1.03,
+          "animState": "run",
+          "speed": 5,
+          "aggro": true
+        },
+        {
+          "t": 12,
+          "pos": [
+            -0.52,
+            5,
+            -3.78
+          ],
+          "yaw": 1.033,
+          "headYaw": 1.033,
+          "animState": "run",
+          "speed": 5,
+          "aggro": true
+        },
+        {
+          "t": 13,
+          "pos": [
+            0.72,
+            5,
+            -2.96
+          ],
+          "yaw": 1.04,
+          "headYaw": 1.04,
+          "animState": "run",
+          "speed": 5,
+          "aggro": true
+        },
+        {
+          "t": 13.8,
+          "pos": [
+            2.08,
+            5,
+            -2.06
+          ],
+          "yaw": 1.05,
+          "headYaw": 1.05,
+          "animState": "run",
+          "speed": 5,
+          "aggro": true,
+          "attack": 0.4
+        },
+        {
+          "t": 14.8,
+          "pos": [
+            4,
+            5,
+            -0.79
+          ],
+          "yaw": 1.074,
+          "headYaw": 1.074,
+          "animState": "run",
+          "speed": 5,
+          "aggro": true
+        },
+        {
+          "t": 15.8,
+          "pos": [
+            5.9,
+            5,
+            0.48
+          ],
+          "yaw": 1.124,
+          "headYaw": 1.124,
+          "animState": "run",
+          "speed": 5,
+          "aggro": true
+        },
+        {
+          "t": 16.8,
+          "pos": [
+            7.52,
+            5,
+            1.55
+          ],
+          "yaw": 1.254,
+          "headYaw": 1.254,
+          "animState": "run",
+          "speed": 5,
+          "aggro": true
+        },
+        {
+          "t": 17.8,
+          "pos": [
+            8.56,
+            5,
+            2.24
+          ],
+          "yaw": 1.614,
+          "headYaw": 1.614,
+          "animState": "run",
+          "speed": 5,
+          "aggro": true
+        },
+        {
+          "t": 18.8,
+          "pos": [
+            8.8,
+            5,
+            2.4
+          ],
+          "yaw": 1.849,
+          "headYaw": 1.849,
+          "animState": "run",
+          "speed": 5,
+          "aggro": true
+        },
+        {
+          "t": 19,
+          "pos": [
+            8.8,
+            5,
+            2.4
+          ],
+          "yaw": 1.849,
+          "headYaw": 1.849,
+          "animState": "run",
+          "speed": 5,
+          "aggro": true
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "entityId": "npc",
+      "pos": [
+        7.5,
+        5,
+        2.5
+      ],
+      "yaw": -1.16,
+      "headYaw": -1.16,
+      "onGround": true,
+      "keyframes": [
+        {
+          "t": 0,
+          "pos": [
+            7.5,
+            5,
+            2.5
+          ],
+          "yaw": -1.16,
+          "headYaw": -1.16,
+          "animState": "walk",
+          "speed": 2
+        },
+        {
+          "t": 1,
+          "pos": [
+            7.22,
+            5,
+            2.64
+          ],
+          "yaw": -1.162,
+          "headYaw": -1.162,
+          "animState": "walk",
+          "speed": 2
+        },
+        {
+          "t": 2,
+          "pos": [
+            5.8,
+            5,
+            3.36
+          ],
+          "yaw": -1.175,
+          "headYaw": -1.175,
+          "animState": "walk",
+          "speed": 2
+        },
+        {
+          "t": 3,
+          "pos": [
+            3.74,
+            5,
+            4.4
+          ],
+          "yaw": -1.209,
+          "headYaw": -1.209,
+          "animState": "walk",
+          "speed": 2
+        },
+        {
+          "t": 4,
+          "pos": [
+            1.72,
+            5,
+            5.43
+          ],
+          "yaw": -1.295,
+          "headYaw": -1.295,
+          "animState": "walk",
+          "speed": 2
+        },
+        {
+          "t": 5,
+          "pos": [
+            0.4,
+            5,
+            6.1
+          ],
+          "yaw": -1.5,
+          "headYaw": -1.5,
+          "animState": "walk",
+          "speed": 2
+        },
+        {
+          "t": 5.4,
+          "pos": [
+            0.21,
+            5,
+            6.2
+          ],
+          "yaw": -1.567,
+          "headYaw": -1.567,
+          "animState": "walk",
+          "speed": 2
+        },
+        {
+          "t": 5.6,
+          "pos": [
+            0.2,
+            5,
+            6.2
+          ],
+          "yaw": -1.571,
+          "headYaw": -1.571,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 10.4,
+          "pos": [
+            0.2,
+            5,
+            6.2
+          ],
+          "yaw": -1.571,
+          "headYaw": -1.571,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 10.6,
+          "pos": [
+            0.2,
+            5,
+            6.2
+          ],
+          "yaw": 1.908,
+          "headYaw": -1.571,
+          "animState": "run",
+          "speed": 5.2
+        },
+        {
+          "t": 11.6,
+          "pos": [
+            0.79,
+            5,
+            5.99
+          ],
+          "yaw": 1.908,
+          "headYaw": -1.509,
+          "animState": "run",
+          "speed": 5.2
+        },
+        {
+          "t": 12.6,
+          "pos": [
+            2.31,
+            5,
+            5.45
+          ],
+          "yaw": 1.907,
+          "headYaw": -1.454,
+          "animState": "run",
+          "speed": 5.2
+        },
+        {
+          "t": 13.6,
+          "pos": [
+            4.41,
+            5,
+            4.7
+          ],
+          "yaw": 1.905,
+          "headYaw": -1.417,
+          "animState": "run",
+          "speed": 5.2
+        },
+        {
+          "t": 14.6,
+          "pos": [
+            6.73,
+            5,
+            3.87
+          ],
+          "yaw": 1.901,
+          "headYaw": 1.901,
+          "animState": "run",
+          "speed": 5.2
+        },
+        {
+          "t": 15.6,
+          "pos": [
+            8.9,
+            5,
+            3.09
+          ],
+          "yaw": 1.89,
+          "headYaw": 1.89,
+          "animState": "run",
+          "speed": 5.2
+        },
+        {
+          "t": 16.6,
+          "pos": [
+            10.57,
+            5,
+            2.5
+          ],
+          "yaw": 1.851,
+          "headYaw": 1.851,
+          "animState": "run",
+          "speed": 5.2
+        },
+        {
+          "t": 17.6,
+          "pos": [
+            11.37,
+            5,
+            2.21
+          ],
+          "yaw": 1.611,
+          "headYaw": 1.611,
+          "animState": "run",
+          "speed": 5.2
+        },
+        {
+          "t": 17.8,
+          "pos": [
+            11.4,
+            5,
+            2.2
+          ],
+          "yaw": 1.571,
+          "headYaw": 1.571,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 19,
+          "pos": [
+            11.4,
+            5,
+            2.2
+          ],
+          "yaw": 1.571,
+          "headYaw": 1.571,
+          "animState": "idle",
+          "speed": 0
+        }
+      ],
+      "weapon": "flashlight"
+    }
+  ],
+  "cameras": [
+    {
+      "t": 0,
+      "end": 5.8,
+      "label": "CAM-11A // CABINET ROW",
+      "pos": [
+        -9.5,
+        8.5,
+        -8.5
+      ],
+      "posEnd": [
+        -9.5,
+        8.5,
+        -8.5
+      ],
+      "target": [
+        -4.72,
+        6.66,
+        -2.36
+      ],
+      "targetMid": [
+        -4.72,
+        6.66,
+        -2.36
+      ],
+      "targetEnd": [
+        -4.72,
+        6.66,
+        -2.36
+      ],
+      "shake": 0.008,
+      "glitch": 0.14
+    },
+    {
+      "t": 5.8,
+      "end": 13,
+      "label": "CAM-11B // CABINET #07",
+      "pos": [
+        -3.8,
+        7.2,
+        9.8
+      ],
+      "posEnd": [
+        -3.8,
+        7.2,
+        9.8
+      ],
+      "target": [
+        0.98,
+        5.5,
+        3.62
+      ],
+      "targetMid": [
+        1.01,
+        5.5,
+        3.64
+      ],
+      "targetEnd": [
+        2.23,
+        6,
+        4.68
+      ],
+      "shake": 0.03,
+      "glitch": 0.14
+    },
+    {
+      "t": 13,
+      "end": 19,
+      "label": "CAM-11C // PRIZE BOOTH",
+      "pos": [
+        10.6,
+        8.6,
+        9.8
+      ],
+      "posEnd": [
+        10.6,
+        8.6,
+        9.8
+      ],
+      "target": [
+        4.04,
+        6.4,
+        5.79
+      ],
+      "targetMid": [
+        9.62,
+        5.92,
+        2.33
+      ],
+      "targetEnd": [
+        11.37,
+        6.15,
+        2.22
+      ],
+      "shake": 0.03,
+      "glitch": 0.42
+    }
+  ],
+  "events": [
+    {
+      "t": 5.8,
+      "kind": "sound",
+      "sound": "arcade_gameover",
+      "volume": 0.62
+    },
+    {
+      "t": 10.6,
+      "kind": "sound",
+      "sound": "power_down",
+      "volume": 0.52
+    },
+    {
+      "t": 10.6,
+      "kind": "sound",
+      "sound": "arcade_bleep",
+      "volume": 0.58
+    },
+    {
+      "t": 10.6,
+      "kind": "sound",
+      "sound": "faceling_aggro",
+      "volume": 0.72
+    },
+    {
+      "t": 10.6,
+      "kind": "particle",
+      "effect": "electrical_spark",
+      "pos": [
+        -1,
+        6.2,
+        5.2
+      ]
+    },
+    {
+      "t": 10.6,
+      "kind": "particle",
+      "effect": "smoke_puff",
+      "pos": [
+        1,
+        9.5,
+        1
+      ]
+    },
+    {
+      "t": 10.6,
+      "kind": "blocks",
+      "changes": [
+        {
+          "pos": [
+            -6,
+            10,
+            -6
+          ],
+          "block": "red_flashing_light"
+        },
+        {
+          "pos": [
+            -6,
+            10,
+            1
+          ],
+          "block": "air"
+        },
+        {
+          "pos": [
+            -6,
+            10,
+            8
+          ],
+          "block": "red_flashing_light"
+        },
+        {
+          "pos": [
+            1,
+            10,
+            -6
+          ],
+          "block": "air"
+        },
+        {
+          "pos": [
+            1,
+            10,
+            1
+          ],
+          "block": "red_flashing_light"
+        },
+        {
+          "pos": [
+            1,
+            10,
+            8
+          ],
+          "block": "air"
+        },
+        {
+          "pos": [
+            8,
+            10,
+            -5
+          ],
+          "block": "red_flashing_light"
+        },
+        {
+          "pos": [
+            8,
+            10,
+            4
+          ],
+          "block": "air"
+        }
+      ]
+    },
+    {
+      "t": 13.8,
+      "kind": "sound",
+      "sound": "faceling_attack",
+      "volume": 0.75
+    },
+    {
+      "t": 13.8,
+      "kind": "sound",
+      "sound": "door_open",
+      "volume": 0.65
+    },
+    {
+      "t": 13.8,
+      "kind": "blocks",
+      "changes": [
+        {
+          "pos": [
+            12,
+            5,
+            2
+          ],
+          "block": "wooden_door",
+          "meta": 21
+        },
+        {
+          "pos": [
+            12,
+            6,
+            2
+          ],
+          "block": "wooden_door",
+          "meta": 29
+        }
+      ]
+    },
+    {
+      "t": 16.4,
+      "kind": "sound",
+      "sound": "faceling_attack",
+      "volume": 0.8
+    }
+  ],
+  "cues": [
+    {
+      "t": 0.4,
+      "end": 5,
+      "key": "form.ui.vhs.tape.1.cue0",
+      "text": "[22:41:02] PATRONS LOCKED ONTO CABINETS."
+    },
+    {
+      "t": 5.3,
+      "end": 10.3,
+      "key": "form.ui.vhs.tape.1.cue1",
+      "text": "WARNING: TECHNICIAN INTERRUPTED OCCUPIED CABINET #07."
+    },
+    {
+      "t": 10.6,
+      "end": 14.6,
+      "key": "form.ui.vhs.tape.1.cue2",
+      "text": "[SIGNAL ANOMALY] NEON BALLASTS SHIFTED TO RED!"
+    },
+    {
+      "t": 14.8,
+      "end": 18.6,
+      "key": "form.ui.vhs.tape.1.cue3",
+      "text": "SIGNAL LOCKED // FACELING SWARM IN PRIZE AISLE."
+    }
+  ]
+}

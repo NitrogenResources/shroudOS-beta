@@ -1,0 +1,58 @@
+{
+  "id": "security_trim",
+  "numericId": 98,
+  "name": "SECURITY TRIM",
+  "solid": true,
+  "opaque": true,
+  "shape": "cube",
+  "tool": "pickaxe",
+  "breakTime": 5,
+  "defaultBreakTime": 3,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.28,
+        0.34,
+        0.4
+      ],
+      "texture": "security_trim.png",
+      "connectedTexture": "security_trim_side_connected.png",
+      "ctmHorizontalOnly": true
+    },
+    "top": {
+      "color": [
+        0.28,
+        0.34,
+        0.4
+      ],
+      "texture": "security_trim_top.png",
+      "connectedTexture": "security_trim_top_connected.png",
+      "skipIsolatedCTM": true
+    },
+    "bottom": {
+      "color": [
+        0.24,
+        0.3,
+        0.36
+      ],
+      "texture": "security_trim_top.png",
+      "connectedTexture": "security_trim_top_connected.png",
+      "skipIsolatedCTM": true
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.66,
+  "minToolTier": 3,
+  "components": {
+    "grunge": {
+      "dirt": 0.52,
+      "rust": 0.48,
+      "blood": 0.2
+    }
+  }
+}

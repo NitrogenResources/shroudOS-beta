@@ -1,0 +1,56 @@
+{
+  "id": "crafting_table",
+  "name": "CRAFTING TABLE",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "breakTime": 1.6,
+  "faces": {
+    "top": {
+      "color": [
+        0.68,
+        0.48,
+        0.26
+      ],
+      "texture": "crafting_table_top.png"
+    },
+    "bottom": {
+      "color": [
+        0.68,
+        0.52,
+        0.32
+      ],
+      "texture": "oak_planks.png"
+    },
+    "front": {
+      "color": [
+        0.68,
+        0.5,
+        0.28
+      ],
+      "texture": "crafting_table_front.png"
+    },
+    "side": {
+      "color": [
+        0.68,
+        0.5,
+        0.28
+      ],
+      "texture": "crafting_table_side.png"
+    }
+  },
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "wood_step"
+  },
+  "acousticReflectance": 0.72,
+  "directional": true,
+  "tool": "axe",
+  "defaultBreakTime": 3,
+  "scaleBreakTimeWithTool": true,
+  "interact": {
+    "type": "crafting_table",
+    "hudAction": "use"
+  }
+}

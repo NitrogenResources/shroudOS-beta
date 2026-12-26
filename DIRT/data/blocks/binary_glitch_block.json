@@ -1,0 +1,30 @@
+{
+  "id": "binary_glitch_block",
+  "numericId": 143,
+  "name": "CORRUPTED BINARY BLOCK",
+  "solid": true,
+  "opaque": true,
+  "shape": "cube",
+  "indestructible": true,
+  "breakTime": 999999,
+  "defaultBreakTime": 999999,
+  "dropSelf": false,
+  "emissive": true,
+  "lightLevel": 0,
+  "emissiveLevel": 1.15,
+  "screenType": "binary_red",
+  "writableWall": false,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [0.08, 0.02, 0.02],
+      "texture": "binary_glitch_block.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.78
+}

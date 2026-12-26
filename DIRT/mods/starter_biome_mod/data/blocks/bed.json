@@ -1,0 +1,58 @@
+{
+  "id": "bed",
+  "name": "BED",
+  "solid": true,
+  "opaque": false,
+  "shape": "bed",
+  "components": {
+    "light_passthrough": true
+  },
+  "directional": true,
+  "collisionBox": [
+    [
+      0,
+      0,
+      0,
+      1,
+      0.5625,
+      1
+    ]
+  ],
+  "selectionBox": [
+    [
+      0,
+      0,
+      0,
+      1,
+      0.5625,
+      1
+    ]
+  ],
+  "breakTime": 0.4,
+  "maxStack": 1,
+  "faces": {
+    "all": {
+      "color": [
+        0.78,
+        0.24,
+        0.24
+      ],
+      "texture": "bed.png"
+    }
+  },
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "cloth_step"
+  },
+  "entityRender": true,
+  "entityTexture": "bed.png",
+  "model": "bed.geo.json",
+  "interact": {
+    "type": "sleep",
+    "hudAction": "use"
+  },
+  "placement": {
+    "horizontalPair": true
+  }
+}

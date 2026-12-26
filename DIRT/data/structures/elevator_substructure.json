@@ -1,0 +1,26 @@
+{
+  "id": "elevator_substructure",
+  "kind": "procedural",
+  "size": [11, 10, 11],
+  "palette": {
+    "F": { "id": "rusted_metal", "meta": 0 },
+    "W": { "id": "hotel_wall", "meta": 0 },
+    "T": { "id": "hotel_trim", "meta": 0 },
+    "D": { "id": "elevator_door", "meta": 0 },
+    "B": { "id": "elevator_button", "meta": 0 },
+    "L": { "id": "flashing_light", "meta": 0 }
+  },
+  "blocks": [],
+  "placement": { "enabled": false, "biomes": ["hotel"], "dimension": "substructure" },
+  "proceduralConfig": {
+    "cellSize": 96,
+    "hotelGridCell": 24,
+    "hubClearRadius": 36,
+    "cabRadius": 2,
+    "frontApronExtent": 5,
+    "interiorHalfSize": 1,
+    "buttonRel": [-1, 21, -1],
+    "lightRel": [0, 24, 0],
+    "roofHeight": 25
+  }
+}

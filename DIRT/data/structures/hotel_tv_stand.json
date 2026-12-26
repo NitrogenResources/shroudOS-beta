@@ -1,0 +1,12 @@
+{
+  "id": "hotel_tv_stand",
+  "size": [1, 2, 1],
+  "palette": {
+    "D": { "id": "desk", "meta": 0 },
+    "T": { "id": "tv", "meta": 8 }
+  },
+  "blocks": [
+    { "pos": [0, 0, 0], "key": "D" },
+    { "pos": [0, 1, 0], "key": "T" }
+  ]
+}

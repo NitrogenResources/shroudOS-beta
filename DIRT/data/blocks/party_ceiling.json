@@ -1,0 +1,25 @@
+{
+  "id": "party_ceiling",
+  "numericId": 32,
+  "name": "P CEIL",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.92,
+        0.9,
+        0.8
+      ],
+      "texture": "party_ceiling.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.66,
+  "minToolTier": 1
+}

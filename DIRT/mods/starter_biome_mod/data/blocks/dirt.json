@@ -1,0 +1,27 @@
+{
+  "id": "dirt",
+  "name": "DIRT",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "breakTime": 0.5,
+  "faces": {
+    "all": {
+      "color": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "texture": "dirt.png"
+    }
+  },
+  "sounds": {
+    "break": "dirt_break",
+    "place": "dirt_place",
+    "step": "dirt_step"
+  },
+  "acousticReflectance": 0.42,
+  "tool": "shovel",
+  "defaultBreakTime": 0.75,
+  "scaleBreakTimeWithTool": true
+}

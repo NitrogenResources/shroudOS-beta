@@ -1,0 +1,27 @@
+{
+  "id": "office_carpet",
+  "numericId": 88,
+  "name": "OFFICE CARPET",
+  "solid": true,
+  "opaque": true,
+  "tool": "axe",
+  "breakTime": 0.65,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.58,
+        0.54,
+        0.45
+      ],
+      "texture": "office_carpet.png"
+    }
+  },
+  "sounds": {
+    "break": "cloth_break",
+    "place": "cloth_place",
+    "step": "cloth_step"
+  },
+  "acousticReflectance": 0.66,
+  "minToolTier": 1
+}

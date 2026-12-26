@@ -1,0 +1,20 @@
+{
+  "id": "control_command_hub",
+  "size": [3, 2, 2],
+  "palette": {
+    "P": { "id": "control_panel", "meta": 2 },
+    "M": { "id": "control_monitor", "meta": 2 },
+    "S": { "id": "server_rack", "meta": 2 }
+  },
+  "blocks": [
+    { "pos": [0, 0, 0], "key": "M" },
+    { "pos": [1, 0, 0], "key": "P" },
+    { "pos": [2, 0, 0], "key": "M" },
+    { "pos": [0, 0, 1], "key": "S" },
+    { "pos": [1, 0, 1], "key": "S" },
+    { "pos": [2, 0, 1], "key": "S" },
+    { "pos": [0, 1, 1], "key": "M" },
+    { "pos": [1, 1, 1], "key": "M" },
+    { "pos": [2, 1, 1], "key": "M" }
+  ]
+}

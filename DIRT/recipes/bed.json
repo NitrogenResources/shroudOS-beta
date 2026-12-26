@@ -1,0 +1,19 @@
+{
+  "type": "velum:crafting_shaped",
+  "pattern": [
+    "TTT",
+    "PPP"
+  ],
+  "key": {
+    "T": {
+      "item": "tent_canvas"
+    },
+    "P": {
+      "item": "oak_planks"
+    }
+  },
+  "result": {
+    "item": "bed",
+    "count": 1
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "vance_pocket",
+  "name": "SITE B // ANNEX POCKET",
+  "builtin": true,
+  "halfExtent": 26,
+  "defaultBiome": "vance_pocket",
+  "outdoor": false,
+  "lightsOutEnabled": false,
+  "rainEnabled": false,
+  "ephemeral": true,
+  "persistChunks": false,
+  "persistentWaypoints": false,
+  "allowProceduralWallText": false,
+  "biomeGlitchEnabled": false,
+  "franticLights": true,
+  "topCapY": 24,
+  "hasWakeBed": false,
+  "voidThreshold": 0.5,
+  "voidBehavior": "wake",
+  "mobSpawnTimer": 9999,
+  "mobDespawnDist": 96,
+  "disableLightReaction": true,
+  "maxBlockEntityDist": null,
+  "ambientBiomeOverride": "red",
+  "allowedLightBlocks": null,
+  "multiplayerSynced": false,
+  "defaultSpawn": {
+    "x": 0.5,
+    "y": 3,
+    "z": 13.5,
+    "yaw": 180
+  },
+  "fogColor": [
+    0.1,
+    0.03,
+    0.03
+  ],
+  "ambientColor": [
+    0.46,
+    0.24,
+    0.24
+  ],
+  "notes": "Ephemeral fractured pocket dimension fused to Dr. Julian Vance, entered via the Site B Rift Anchor Gate."
+}

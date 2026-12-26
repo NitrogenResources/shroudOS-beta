@@ -1,0 +1,70 @@
+{
+  "id": "mail_truck",
+  "numericId": 174,
+  "name": "MAIL TRUCK",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "model": "classic_car.geo.json",
+  "directional": true,
+  "entityRender": true,
+  "entityTexture": "mail_truck.png",
+  "customMesh": "mail_truck",
+  "multiBlockCollision": true,
+  "lightsOutOff": true,
+  "renderBounds": [
+    -1.15,
+    0,
+    -2.35,
+    1.15,
+    2.38,
+    2.35
+  ],
+  "components": {
+    "light_passthrough": true
+  },
+  "collisionBox": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  ],
+  "indestructible": true,
+  "breakTime": 999999,
+  "defaultBreakTime": 999999,
+  "tool": "pickaxe",
+  "maxStack": 1,
+  "faces": {
+    "all": {
+      "color": [
+        0.92,
+        0.91,
+        0.88
+      ],
+      "texture": "car_wheel.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "acousticReflectance": 0.72,
+  "placement": {
+    "faceTowardPlayer": true
+  }
+}

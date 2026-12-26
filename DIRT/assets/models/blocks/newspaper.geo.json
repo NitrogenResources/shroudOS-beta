@@ -1,0 +1,35 @@
+{
+  "format_version": "1.12.0",
+  "velum:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.newspaper",
+        "texture_width": 32,
+        "texture_height": 32,
+        "visible_bounds_width": 1.4,
+        "visible_bounds_height": 0.5,
+        "visible_bounds_offset": [0, 0.1, 0]
+      },
+      "bones": [
+        {
+          "name": "broadsheet",
+          "pivot": [0, 0, 0],
+          "cubes": [
+            {
+              "origin": [-7.0, 0.0, -5.2],
+              "size": [14.0, 0.45, 10.4],
+              "uv": {
+                "up": {"uv": [2, 4], "uv_size": [28, 24]},
+                "down": {"uv": [2, 4], "uv_size": [28, 24]},
+                "north": {"uv": [2, 4], "uv_size": [28, 1]},
+                "south": {"uv": [2, 27], "uv_size": [28, 1]},
+                "east": {"uv": [29, 4], "uv_size": [1, 24]},
+                "west": {"uv": [2, 4], "uv_size": [1, 24]}
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+[
+  {
+    "id": "berries",
+    "name": "BRRY",
+    "category": "food",
+    "maxStack": 64,
+    "heal": 2,
+    "plantBlock": "berry_bush",
+    "plantOn": [
+      "grass"
+    ],
+    "texture": "berries.png",
+    "color": [
+      0.88,
+      0.16,
+      0.24
+    ],
+    "vending": {
+      "price": 2,
+      "order": 4,
+      "nameKey": "form.ui.vending.item.berries.name",
+      "descKey": "form.ui.vending.item.berries.desc"
+    }
+  },
+  {
+    "id": "snack_bar",
+    "name": "SNACK",
+    "category": "food",
+    "consumableType": "food",
+    "maxStack": 32,
+    "heal": 4,
+    "texture": "snack_bar.png",
+    "color": [
+      0.76,
+      0.46,
+      0.24
+    ],
+    "vending": {
+      "price": 2,
+      "order": 3,
+      "nameKey": "form.ui.vending.item.snack_bar.name",
+      "descKey": "form.ui.vending.item.snack_bar.desc"
+    }
+  },
+  {
+    "id": "energy_drink",
+    "name": "ENERGY",
+    "category": "drink",
+    "consumableType": "drink",
+    "maxStack": 16,
+    "heal": 0,
+    "restRestore": 25,
+    "alwaysConsumable": true,
+    "effects": [
+      {
+        "id": "energy",
+        "duration": 120
+      }
+    ],
+    "texture": "energy_drink.png",
+    "model": "drink_can.geo.json",
+    "modelTexture": "energy_drink_model.png",
+    "returnItem": "empty_can",
+    "color": [
+      0.18,
+      0.92,
+      0.84
+    ],
+    "vending": {
+      "price": 3,
+      "order": 1,
+      "nameKey": "form.ui.vending.item.energy_drink.name",
+      "descKey": "form.ui.vending.item.energy_drink.desc"
+    }
+  },
+  {
+    "id": "almond_water",
+    "name": "ALMOND",
+    "category": "drink",
+    "consumableType": "drink",
+    "maxStack": 16,
+    "heal": 4,
+    "restRestore": 18,
+    "alwaysConsumable": true,
+    "clearsNegativeEffects": true,
+    "texture": "almond_water.png",
+    "model": "drink_can.geo.json",
+    "modelTexture": "almond_water_model.png",
+    "returnItem": "empty_can",
+    "color": [
+      0.68,
+      0.86,
+      0.96
+    ],
+    "vending": {
+      "price": 4,
+      "order": 2,
+      "nameKey": "form.ui.vending.item.almond_water.name",
+      "descKey": "form.ui.vending.item.almond_water.desc"
+    }
+  },
+  {
+    "id": "mre",
+    "name": "MRE",
+    "category": "food",
+    "consumableType": "food",
+    "maxStack": 16,
+    "heal": 10,
+    "texture": "mre.png",
+    "color": [
+      0.42,
+      0.48,
+      0.3
+    ]
+  },
+  {
+    "id": "cake_slice",
+    "name": "CAKE SLICE",
+    "category": "food",
+    "consumableType": "food",
+    "maxStack": 16,
+    "heal": 2,
+    "texture": "cake_slice.png",
+    "color": [
+      0.96,
+      0.90,
+      0.82
+    ]
+  },
+  {
+    "id": "raw_venison",
+    "name": "RAW VENISON",
+    "category": "food",
+    "consumableType": "food",
+    "maxStack": 16,
+    "heal": 2,
+    "effects": [
+      {
+        "id": "poisoning",
+        "duration": 10,
+        "chance": 0.30
+      }
+    ],
+    "texture": "raw_venison.png",
+    "color": [
+      0.76,
+      0.22,
+      0.25
+    ]
+  },
+  {
+    "id": "cooked_venison",
+    "name": "COOKED VENISON",
+    "category": "food",
+    "consumableType": "food",
+    "maxStack": 16,
+    "heal": 10,
+    "texture": "cooked_venison.png",
+    "color": [
+      0.56,
+      0.30,
+      0.15
+    ]
+  }
+]

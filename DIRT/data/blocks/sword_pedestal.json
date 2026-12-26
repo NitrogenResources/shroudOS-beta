@@ -1,0 +1,98 @@
+{
+  "id": "sword_pedestal",
+  "numericId": 68,
+  "name": "OBSIDIAN SLAB",
+  "solid": true,
+  "opaque": false,
+  "shape": "sword_pedestal",
+  "components": {
+    "light_passthrough": true,
+    "procedural_shape": true,
+    "uses_model": true
+  },
+  "collisionBox": [
+    0,
+    0,
+    0,
+    1,
+    0.5,
+    1
+  ],
+  "selectionBox": [
+    0,
+    0,
+    0,
+    1,
+    0.5,
+    1
+  ],
+  "selectionBoxStates": {
+    "0": [
+      0,
+      0,
+      0,
+      1,
+      0.5,
+      1
+    ],
+    "1": [
+      0.06,
+      0,
+      0.06,
+      0.94,
+      1.24,
+      0.94
+    ]
+  },
+  "lightLevel": 0.52,
+  "lightColor": [
+    0.68,
+    0.42,
+    0.96
+  ],
+  "breakTime": 1.6,
+  "preferredTool": "pickaxe",
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.22,
+        0.2,
+        0.28
+      ],
+      "texture": "castle_brick.png"
+    },
+    "blade": {
+      "color": [
+        0.35,
+        0.25,
+        0.55
+      ],
+      "texture": "black_blade_block.png"
+    },
+    "hilt": {
+      "color": [
+        0.42,
+        0.36,
+        0.52
+      ],
+      "texture": "castle_pillar_top.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "model": "sword_pedestal.geo.json",
+  "acousticReflectance": 0.66,
+  "interact": {
+    "type": "claim_pedestal",
+    "hudAction": "use",
+    "claimedBit": 1,
+    "itemId": "black_blade",
+    "sound": "blade_claim",
+    "successToast": "form.ui.toast.black_blade_claimed",
+    "emptyToast": "form.ui.toast.pedestal_empty"
+  }
+}

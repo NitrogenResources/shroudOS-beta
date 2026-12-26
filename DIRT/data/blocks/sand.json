@@ -1,0 +1,28 @@
+{
+  "id": "sand",
+  "numericId": 167,
+  "name": "SAND",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "breakTime": 0.5,
+  "faces": {
+    "all": {
+      "color": [
+        0.86,
+        0.81,
+        0.62
+      ],
+      "texture": "sand.png"
+    }
+  },
+  "sounds": {
+    "break": "sand_break",
+    "place": "sand_place",
+    "step": "sand_step"
+  },
+  "acousticReflectance": 0.45,
+  "tool": "shovel",
+  "defaultBreakTime": 0.75,
+  "scaleBreakTimeWithTool": true
+}

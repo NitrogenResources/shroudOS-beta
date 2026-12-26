@@ -1,0 +1,73 @@
+{
+  "id": "campfire",
+  "numericId": 42,
+  "name": "CAMPFIRE",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "components": {
+    "light_passthrough": true
+  },
+  "model": "campfire.geo.json",
+  "directional": false,
+  "collisionBox": [
+    0.0625,
+    0,
+    0.0625,
+    0.9375,
+    0.4375,
+    0.9375
+  ],
+  "selectionBox": [
+    0.0625,
+    0,
+    0.0625,
+    0.9375,
+    0.625,
+    0.9375
+  ],
+  "emissive": false,
+  "lightLevel": 1.08,
+  "lightColor": [ 1, 0.35, 0.0 ],
+  "damage_block": true,
+  "damage_amount": 2,
+  "damage_interval": 0.65,
+  "breakTime": 0.75,
+  "ambient_particle": "campfire_flame",
+  "ambient_interval": 0.16,
+  "ambient_particles": [
+    {
+      "particle": "campfire_smoke",
+      "interval": 0.48,
+      "offset": [
+        0,
+        0.06,
+        0
+      ]
+    }
+  ],
+  "ambient_sound": "campfire_crackle",
+  "ambient_sound_interval": 1.4,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.95,
+        0.54,
+        0.2
+      ],
+      "texture": "campfire.png"
+    }
+  },
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.66,
+  "emitOffset": [
+    0,
+    -0.18,
+    0
+  ]
+}

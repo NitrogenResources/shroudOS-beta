@@ -1,0 +1,17 @@
+{
+  "type": "velum:crafting_shaped",
+  "pattern": [
+    "PP",
+    "PP",
+    "PP"
+  ],
+  "key": {
+    "P": {
+      "item": "oak_planks"
+    }
+  },
+  "result": {
+    "item": "wooden_door",
+    "count": 3
+  }
+}

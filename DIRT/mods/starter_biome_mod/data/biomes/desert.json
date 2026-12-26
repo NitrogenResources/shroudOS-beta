@@ -1,0 +1,99 @@
+{
+  "id": "desert",
+  "name": "Desert",
+  "dimension": "overworld",
+  "enabled": true,
+  "outdoor": true,
+  "regionScale": 0.0028,
+  "floorBlock": "sand",
+  "fluidBlock": "water",
+  "ambientColor": [
+    0.045,
+    0.048,
+    0.056
+  ],
+  "fogColor": [
+    0.58,
+    0.72,
+    0.88
+  ],
+  "climate": {
+    "continentMin": 0.40,
+    "continentMax": 1.0,
+    "tempMin": 0.68,
+    "tempMax": 1,
+    "humidMin": 0,
+    "humidMax": 0.44
+  },
+  "weight": 0.95,
+  "terrain": {
+    "surfaceBlock": "sand",
+    "subsurfaceBlock": "sand",
+    "underwaterSurfaceBlock": "sand",
+    "deepBlock": "stone",
+    "bedrockBlock": "bedrock",
+    "bedrockRough": true,
+    "fluidBlock": "water",
+    "undergroundLavaBlock": "lava",
+    "lavaLevel": 8,
+    "baseHeight": 66.5,
+    "amplitude": 4.5,
+    "frequency": 0.018,
+    "detailAmplitude": 0.9,
+    "detailFrequency": 0.055,
+    "subsurfaceDepth": 4,
+    "waterLevel": 63,
+    "waterPonds": false,
+    "caves": {
+      "enabled": true,
+      "minY": 4,
+      "surfaceMargin": 4,
+      "threshold": 0.165,
+      "frequency": 0.055
+    },
+    "ores": [
+      {
+        "block": "coal_ore",
+        "minY": 5,
+        "maxY": 60,
+        "veinsPerChunk": 14,
+        "size": 9
+      },
+      {
+        "block": "iron_ore",
+        "minY": 5,
+        "maxY": 52,
+        "veinsPerChunk": 10,
+        "size": 7
+      },
+      {
+        "block": "gold_ore",
+        "minY": 3,
+        "maxY": 28,
+        "veinsPerChunk": 3,
+        "size": 5
+      },
+      {
+        "block": "diamond_ore",
+        "minY": 2,
+        "maxY": 16,
+        "veinsPerChunk": 2,
+        "size": 4
+      }
+    ],
+    "trees": {
+      "enabled": false
+    },
+    "scatter": [
+      {
+        "block": "cactus",
+        "chance": 0.018,
+        "minHeight": 1,
+        "maxHeight": 3,
+        "surfaceBlock": "sand",
+        "requireAdjacentClear": true,
+        "avoidWater": true
+      }
+    ]
+  }
+}

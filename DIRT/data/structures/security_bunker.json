@@ -1,0 +1,24 @@
+{
+  "id": "security_bunker",
+  "kind": "procedural",
+  "size": [21, 9, 21],
+  "palette": {
+    "F": { "id": "security_floor", "meta": 0 },
+    "W": { "id": "security_wall", "meta": 0 },
+    "C": { "id": "security_ceiling", "meta": 0 },
+    "T": { "id": "security_trim", "meta": 0 },
+    "P": { "id": "security_panel", "meta": 0 },
+    "M": { "id": "security_monitor", "meta": 0 },
+    "H": { "id": "chest", "meta": 0 }
+  },
+  "blocks": [],
+  "placement": { "enabled": false, "biomes": ["security"], "dimension": "substructure" },
+  "proceduralConfig": {
+    "cellSize": 560,
+    "halfExtent": 10,
+    "ceilY": 11,
+    "lootTableId": "hotel_chest",
+    "commandBayStructure": "security_command_bay",
+    "operatorStationStructure": "security_operator_station"
+  }
+}

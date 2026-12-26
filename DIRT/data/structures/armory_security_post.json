@@ -1,0 +1,31 @@
+{
+  "id": "armory_security_post",
+  "size": [5, 4, 2],
+  "palette": {
+    "H": { "id": "hazard_stripe" },
+    "K": { "id": "cracked_concrete" },
+    "R": { "id": "rusted_metal" },
+    "D": { "id": "desk", "meta": 0 },
+    "M": { "id": "control_monitor", "meta": 0 },
+    "A": { "id": "ammo_box", "meta": 0 },
+    "G": { "id": "pistol_block", "meta": 0 },
+    "C": { "id": "chest", "meta": 0 },
+    "B": { "id": "crowbar_block", "meta": 2 }
+  },
+  "blocks": [
+    { "pos": [0, 0, 0], "key": "H" },
+    { "pos": [0, 1, 0], "key": "R" },
+    { "pos": [0, 2, 0], "key": "K" },
+    { "pos": [1, 0, 0], "key": "D" },
+    { "pos": [1, 1, 0], "key": "A" },
+    { "pos": [2, 0, 0], "key": "D" },
+    { "pos": [2, 1, 0], "key": "M" },
+    { "pos": [3, 0, 0], "key": "D" },
+    { "pos": [3, 1, 0], "key": "G" },
+    { "pos": [4, 0, 0], "key": "H" },
+    { "pos": [4, 1, 0], "key": "R" },
+    { "pos": [4, 2, 0], "key": "K" },
+    { "pos": [3, 0, 1], "key": "B" },
+    { "pos": [4, 0, 1], "key": "C" }
+  ]
+}

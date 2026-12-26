@@ -1,0 +1,69 @@
+{
+  "id": "creeper",
+  "name": "CREEPER",
+  "hostile": true,
+  "maxHealth": 20,
+  "speed": 2,
+  "chaseSpeed": 3,
+  "hitbox": {
+    "width": 0.62,
+    "height": 1.68
+  },
+  "senseMode": "creeper",
+  "visionFovDot": 0.05,
+  "bumpDetectRange": 3.5,
+  "aggroRange": 20,
+  "leashRange": 28,
+  "creeperFuseTime": 1.5,
+  "creeperTriggerDist": 3.1,
+  "creeperAbortDist": 6.2,
+  "creeperExplosionRadius": 3.5,
+  "creeperExplosionDamage": 16,
+  "attack": {
+    "damage": 0,
+    "range": 0,
+    "cooldown": 1,
+    "knockback": 0
+  },
+  "spawnRules": {
+    "biomes": [
+      "plains",
+      "forest",
+      "pine_valley",
+      "desert"
+    ],
+    "allowCaveSpawn": true,
+    "maxCount": 5,
+    "weight": 10,
+    "minDistFromPlayer": 16,
+    "maxDistFromPlayer": 46,
+    "minDistFromSpawn": 12,
+    "maxLightLevel": 0.45
+  },
+  "lootTable": [
+    {
+      "itemId": "gunpowder",
+      "min": 0,
+      "max": 2,
+      "chance": 0.85
+    }
+  ],
+  "model": "creeper.geo.json",
+  "animation": "creeper.animation.json",
+  "texture": "creeper.png",
+  "animations": {
+    "idle": "animation.creeper.idle",
+    "walk": "animation.creeper.walk",
+    "run": "animation.creeper.run",
+    "jump": "animation.creeper.jump",
+    "airborne": "animation.creeper.airborne",
+    "land": "animation.creeper.land",
+    "attack": "animation.creeper.attack",
+    "death": "animation.creeper.death"
+  },
+  "sounds": {
+    "hurt": "mob_hurt",
+    "death": "mob_hurt",
+    "fuse": "creeper_fuse"
+  }
+}

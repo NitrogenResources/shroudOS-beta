@@ -1,0 +1,38 @@
+{
+  "id": "main",
+  "name": "DIMENSION // THE COMPLEX",
+  "builtin": true,
+  "halfExtent": null,
+  "defaultBiome": "default",
+  "outdoor": false,
+  "lightsOutEnabled": true,
+  "rainEnabled": true,
+  "ephemeral": false,
+  "persistChunks": true,
+  "persistentWaypoints": true,
+  "allowProceduralWallText": true,
+  "biomeGlitchEnabled": true,
+  "franticLights": false,
+  "floorY": 19,
+  "topCapY": 34,
+  "voidThreshold": 0.5,
+  "voidBehavior": "damage",
+  "mobSpawnTimer": 4,
+  "mobDespawnDist": 68,
+  "disableLightReaction": false,
+  "maxBlockEntityDist": null,
+  "ambientBiomeOverride": null,
+  "allowedLightBlocks": null,
+  "multiplayerSynced": true,
+  "fogColor": [
+    0.02,
+    0.022,
+    0.025
+  ],
+  "ambientColor": [
+    0.16,
+    0.16,
+    0.16
+  ],
+  "notes": "Infinite primary Backrooms procedural expanse with 8+ surface & indoor biomes."
+}

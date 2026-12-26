@@ -1,0 +1,27 @@
+{
+  "id": "diner_mirror",
+  "numericId": 139,
+  "name": "DINER MIRROR",
+  "solid": true,
+  "connectedTextures": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "minToolTier": 2,
+  "breakTime": 1.2,
+  "faces": {
+    "all": {
+      "color": [
+        0.8,
+        0.8,
+        0.84
+      ],
+      "texture": "diner_mirror.png"
+    }
+  },
+  "sounds": {
+    "break": "glass_break",
+    "place": "glass_place",
+    "step": "glass_step"
+  },
+  "acousticReflectance": 0.94
+}

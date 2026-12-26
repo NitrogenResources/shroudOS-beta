@@ -1,0 +1,71 @@
+{
+  "id": "tall_grass",
+  "numericId": 28,
+  "name": "T GRASS",
+  "solid": false,
+  "opaque": false,
+  "shape": "cross",
+  "components": {
+    "light_passthrough": true
+  },
+  "variableHeight": true,
+  "heightVariants": [
+    0.5,
+    0.76,
+    1,
+    1.32
+  ],
+  "collisionBox": [],
+  "selectionBoxStates": [
+    [
+      0.15,
+      0,
+      0.15,
+      0.85,
+      0.5,
+      0.85
+    ],
+    [
+      0.15,
+      0,
+      0.15,
+      0.85,
+      0.76,
+      0.85
+    ],
+    [
+      0.15,
+      0,
+      0.15,
+      0.85,
+      1,
+      0.85
+    ],
+    [
+      0.15,
+      0,
+      0.15,
+      0.85,
+      1,
+      0.85
+    ]
+  ],
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.28,
+        0.62,
+        0.24
+      ],
+      "texture": "tall_grass.png"
+    }
+  },
+  "sounds": {
+    "break": "grass_break",
+    "place": "grass_place",
+    "step": "grass_step"
+  },
+  "model": "tall_grass.geo.json",
+  "acousticReflectance": 0.36
+}

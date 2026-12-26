@@ -1,0 +1,38 @@
+{
+  "id": "forest_fern",
+  "numericId": 26,
+  "name": "FERN",
+  "solid": false,
+  "opaque": false,
+  "shape": "cross",
+  "components": {
+    "light_passthrough": true
+  },
+  "collisionBox": [],
+  "selectionBox": [
+    0.15,
+    0,
+    0.15,
+    0.85,
+    0.75,
+    0.85
+  ],
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.22,
+        0.56,
+        0.24
+      ],
+      "texture": "forest_fern.png"
+    }
+  },
+  "sounds": {
+    "break": "grass_break",
+    "place": "grass_place",
+    "step": "grass_step"
+  },
+  "model": "forest_fern.geo.json",
+  "acousticReflectance": 0.36
+}

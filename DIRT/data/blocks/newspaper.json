@@ -1,0 +1,52 @@
+{
+  "id": "newspaper",
+  "numericId": 171,
+  "name": "NEWSPAPER",
+  "solid": false,
+  "opaque": false,
+  "shape": "model",
+  "model": "newspaper.geo.json",
+  "components": {
+    "light_passthrough": true,
+    "lore_note": "newspaper"
+  },
+  "directional": true,
+  "iconFacing": 0,
+  "breakTime": 0.2,
+  "maxStack": 64,
+  "selectionBox": [
+    0.06,
+    0.0,
+    0.14,
+    0.94,
+    0.09,
+    0.86
+  ],
+  "faces": {
+    "all": {
+      "color": [
+        0.85,
+        0.81,
+        0.7
+      ],
+      "texture": "newspaper.png"
+    }
+  },
+  "sounds": {
+    "break": "cloth_break",
+    "place": "cloth_place",
+    "step": "cloth_step"
+  },
+  "itemTexture": "newspaper.png",
+  "useAction": "read_lore_note",
+  "hudUseAction": "read",
+  "acousticReflectance": 0.2,
+  "placement": {
+    "faceTowardPlayer": true
+  },
+  "interact": {
+    "type": "read_lore_note",
+    "docType": "newspaper",
+    "hudAction": "read"
+  }
+}

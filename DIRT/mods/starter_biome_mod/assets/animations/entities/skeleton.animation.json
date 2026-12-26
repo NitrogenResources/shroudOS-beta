@@ -1,0 +1,165 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.skeleton.idle": {
+      "loop": true,
+      "animation_length": 2.2,
+      "bones": {
+        "right_arm": {
+          "rotation": [
+            -75,
+            10,
+            0
+          ]
+        },
+        "left_arm": {
+          "rotation": [
+            -70,
+            -18,
+            0
+          ]
+        }
+      }
+    },
+    "animation.skeleton.walk": {
+      "loop": true,
+      "animation_length": 0.72,
+      "bones": {
+        "right_arm": {
+          "rotation": [
+            -75,
+            10,
+            0
+          ]
+        },
+        "left_arm": {
+          "rotation": [
+            -70,
+            -18,
+            0
+          ]
+        },
+        "left_leg": {
+          "rotation": {
+            "0.0": [
+              "math.sin(q.anim_time * 500) * 32",
+              0,
+              0
+            ]
+          }
+        },
+        "right_leg": {
+          "rotation": {
+            "0.0": [
+              "math.sin(q.anim_time * 500) * -32",
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "animation.skeleton.run": {
+      "loop": true,
+      "animation_length": 0.56,
+      "bones": {
+        "right_arm": {
+          "rotation": [
+            -82,
+            10,
+            0
+          ]
+        },
+        "left_arm": {
+          "rotation": [
+            -78,
+            -18,
+            0
+          ]
+        },
+        "left_leg": {
+          "rotation": {
+            "0.0": [
+              "math.sin(q.anim_time * 640) * 42",
+              0,
+              0
+            ]
+          }
+        },
+        "right_leg": {
+          "rotation": {
+            "0.0": [
+              "math.sin(q.anim_time * 640) * -42",
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "animation.skeleton.attack": {
+      "loop": false,
+      "animation_length": 0.3,
+      "bones": {
+        "right_arm": {
+          "rotation": {
+            "0.0": [
+              -88,
+              12,
+              0
+            ],
+            "0.12": [
+              -96,
+              12,
+              0
+            ],
+            "0.3": [
+              -82,
+              12,
+              0
+            ]
+          }
+        },
+        "left_arm": {
+          "rotation": [
+            -82,
+            -20,
+            0
+          ]
+        }
+      }
+    },
+    "animation.skeleton.death": {
+      "loop": false,
+      "animation_length": 0.5,
+      "bones": {
+        "torso": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.45": [
+              0,
+              0,
+              90
+            ]
+          },
+          "position": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.45": [
+              0,
+              -10,
+              0
+            ]
+          }
+        }
+      }
+    }
+  }
+}

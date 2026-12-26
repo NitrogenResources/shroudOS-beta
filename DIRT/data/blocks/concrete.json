@@ -1,0 +1,42 @@
+{
+  "id": "concrete",
+  "numericId": 34,
+  "name": "CONCRETE",
+  "solid": true,
+  "shape": "cube",
+  "tool": "pickaxe",
+  "breakTime": 2.6,
+  "defaultBreakTime": 2.8,
+  "maxStack": 64,
+  "connectedTextures": true,
+  "connectedTexture": "concrete_connected.png",
+  "faces": {
+    "all": {
+      "color": [
+        0.42,
+        0.44,
+        0.46
+      ],
+      "texture": "concrete.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.88,
+  "proceduralWall": true,
+  "minToolTier": 2,
+  "variants": {
+    "slab": true,
+    "stairs": true
+  },
+  "components": {
+    "grunge": {
+      "dirt": 0.62,
+      "rust": 0.56,
+      "blood": 0.28
+    }
+  }
+}

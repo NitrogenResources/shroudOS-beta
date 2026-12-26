@@ -1,0 +1,50 @@
+{
+  "id": "parking_sign",
+  "numericId": 176,
+  "name": "PARKING SIGN",
+  "solid": false,
+  "opaque": false,
+  "shape": "model",
+  "model": "parking_sign.geo.json",
+  "directional": true,
+  "lightLevel": 0.72,
+  "lightColor": [
+    0.46,
+    1.0,
+    0.64
+  ],
+  "components": {
+    "light_passthrough": true
+  },
+  "collisionBox": [],
+  "selectionBox": [
+    [
+      0.08,
+      0.25,
+      0.42,
+      0.92,
+      0.78,
+      0.58
+    ]
+  ],
+  "tool": "pickaxe",
+  "breakTime": 0.6,
+  "defaultBreakTime": 1.0,
+  "maxStack": 32,
+  "faces": {
+    "all": {
+      "color": [
+        0.46,
+        0.95,
+        0.62
+      ],
+      "texture": "parking_sign.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "acousticReflectance": 0.68
+}

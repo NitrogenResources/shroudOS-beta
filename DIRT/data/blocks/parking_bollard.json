@@ -1,0 +1,54 @@
+{
+  "id": "parking_bollard",
+  "numericId": 175,
+  "name": "PARKING BOLLARD",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "model": "parking_bollard.geo.json",
+  "directional": true,
+  "components": {
+    "light_passthrough": true
+  },
+  "collisionBox": [
+    [
+      0.34,
+      0,
+      0.34,
+      0.66,
+      1.0,
+      0.66
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.28,
+      0,
+      0.28,
+      0.72,
+      1.0,
+      0.72
+    ]
+  ],
+  "tool": "pickaxe",
+  "breakTime": 1.6,
+  "defaultBreakTime": 2.6,
+  "maxStack": 32,
+  "faces": {
+    "all": {
+      "color": [
+        0.82,
+        0.68,
+        0.16
+      ],
+      "texture": "parking_bollard.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "acousticReflectance": 0.74,
+  "minToolTier": 1
+}

@@ -1,0 +1,61 @@
+{
+  "id": "chair",
+  "numericId": 20,
+  "name": "CHAIR",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "components": {
+    "light_passthrough": true,
+    "chair_seat": true
+  },
+  "model": "chair.geo.json",
+  "directional": true,
+  "collisionBox": [
+    [
+      0.125,
+      0,
+      0.125,
+      0.875,
+      0.5,
+      0.875
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.125,
+      0,
+      0.125,
+      0.875,
+      0.5,
+      0.875
+    ]
+  ],
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.68,
+        0.48,
+        0.28
+      ],
+      "texture": "chair.png"
+    }
+  },
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "wood_step"
+  },
+  "acousticSemiTransparent": true,
+  "acousticReflectance": 0.66,
+  "emitOffset": [
+    0,
+    -0.02,
+    0
+  ],
+  "interact": {
+    "type": "sit",
+    "hudAction": "use"
+  }
+}

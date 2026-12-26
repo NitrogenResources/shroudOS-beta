@@ -1,0 +1,86 @@
+{
+  "id": "diner_patron",
+  "name": "MANNEQUIN PATRON",
+  "hostile": true,
+  "silent": true,
+  "maxHealth": 40,
+  "damageImmune": true,
+  "choppyAnim": true,
+  "staticCorruption": true,
+  "staticAmbient": 0.04,
+  "preferEntityAnimations": true,
+  "speed": 0,
+  "chaseSpeed": 3.4,
+  "hitbox": {
+    "width": 0.65,
+    "height": 1.92
+  },
+  "senseMode": "stalk_ambush",
+  "trackThroughWalls": true,
+  "noRandomRoam": true,
+  "visionFovDot": -1,
+  "bumpDetectRange": 40,
+  "loseSightTime": 99,
+  "aggroRange": 42,
+  "leashRange": 52,
+  "attack": {
+    "damage": 0,
+    "range": 0,
+    "cooldown": 99,
+    "knockback": 0
+  },
+  "lookReaction": {
+    "behavior": "freeze",
+    "fovDot": 0.52,
+    "maxDistance": 42,
+    "chaseSpeedMult": 0,
+    "hurtOnLook": 0
+  },
+  "jumpscare": {
+    "chance": 0.35,
+    "damage": 1,
+    "maxDistance": 12,
+    "duration": 0.55,
+    "distanceInFront": 1.1,
+    "cooldown": 16,
+    "playerCooldown": 4.0,
+    "despawnAfter": false,
+    "affectCreative": true
+  },
+  "spawnRules": {
+    "biomes": [
+      "diner"
+    ],
+    "weight": 0,
+    "spawnChance": 0,
+    "maxCount": 0
+  },
+  "lootTable": [],
+  "sounds": {
+    "staticHurt": "diner_shatter",
+    "staticGlitch": "diner_patron_shift",
+    "staticDespawn": "diner_patron_vanish",
+    "jumpscare": "diner_patron_scare",
+    "creak": "diner_patron_creak"
+  },
+  "model": "diner_patron.geo.json",
+  "animation": "diner_patron.animation.json",
+  "texture": "diner_patron.png",
+  "animations": {
+    "idle": "animation.diner_patron.idle",
+    "walk": "animation.diner_patron.walk",
+    "run": "animation.diner_patron.run",
+    "attack": "animation.diner_patron.attack",
+    "jumpscare": "animation.diner_patron.jumpscare",
+    "frozen": "animation.diner_patron.frozen",
+    "death": "animation.diner_patron.death"
+  },
+  "components": {
+    "damage_immune": true,
+    "static_burst_on_hit": true,
+    "stun_weapon": {
+      "itemId": "black_blade",
+      "duration": 6
+    }
+  }
+}

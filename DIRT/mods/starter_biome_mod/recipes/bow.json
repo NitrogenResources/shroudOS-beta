@@ -1,0 +1,16 @@
+{
+  "type": "velum:crafting_shaped",
+  "pattern": [
+    " ST",
+    "S T",
+    " ST"
+  ],
+  "key": {
+    "S": "stick",
+    "T": "string"
+  },
+  "result": {
+    "item": "bow",
+    "count": 1
+  }
+}

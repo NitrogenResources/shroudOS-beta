@@ -1,0 +1,38 @@
+{
+  "id": "suburb_hedge",
+  "size": [
+    2,
+    1,
+    1
+  ],
+  "palette": {
+    "A": {
+      "id": "pine_leaves"
+    }
+  },
+  "blocks": [
+    {
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "key": "A"
+    },
+    {
+      "pos": [
+        1,
+        0,
+        0
+      ],
+      "key": "A"
+    }
+  ],
+  "placement": {
+    "enabled": false,
+    "biomes": [
+      "suburb"
+    ],
+    "dimension": "main"
+  }
+}

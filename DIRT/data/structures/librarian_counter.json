@@ -1,0 +1,35 @@
+{
+  "id": "librarian_counter",
+  "size": [5, 3, 3],
+  "palette": {
+    "D": { "id": "desk", "meta": 2 },
+    "M": { "id": "computer", "meta": 0 },
+    "C": { "id": "chair", "meta": 2 },
+    "B": { "id": "bookshelf" },
+    "P": { "id": "wooden_pillar" }
+  },
+  "blocks": [
+    { "pos": [0, 0, 0], "key": "P" },
+    { "pos": [1, 0, 0], "key": "B" },
+    { "pos": [2, 0, 0], "key": "B" },
+    { "pos": [3, 0, 0], "key": "B" },
+    { "pos": [4, 0, 0], "key": "P" },
+    { "pos": [0, 1, 0], "key": "P" },
+    { "pos": [1, 1, 0], "key": "B" },
+    { "pos": [2, 1, 0], "key": "B" },
+    { "pos": [3, 1, 0], "key": "B" },
+    { "pos": [4, 1, 0], "key": "P" },
+    { "pos": [0, 2, 0], "key": "P" },
+    { "pos": [1, 2, 0], "key": "B" },
+    { "pos": [2, 2, 0], "key": "B" },
+    { "pos": [3, 2, 0], "key": "B" },
+    { "pos": [4, 2, 0], "key": "P" },
+    { "pos": [2, 0, 1], "key": "C" },
+    { "pos": [0, 0, 2], "key": "D" },
+    { "pos": [1, 0, 2], "key": "D" },
+    { "pos": [2, 0, 2], "key": "D" },
+    { "pos": [3, 0, 2], "key": "D" },
+    { "pos": [4, 0, 2], "key": "D" },
+    { "pos": [2, 1, 2], "key": "M" }
+  ]
+}

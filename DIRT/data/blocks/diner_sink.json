@@ -1,0 +1,52 @@
+{
+  "id": "diner_sink",
+  "numericId": 136,
+  "name": "DINER SINK",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "model": "diner_sink.geo.json",
+  "components": {
+    "light_passthrough": true
+  },
+  "directional": true,
+  "maxStack": 16,
+  "minToolTier": 2,
+  "breakTime": 1.6,
+  "collisionBox": [
+    [
+      0.12,
+      0,
+      0.28,
+      0.88,
+      0.88,
+      0.94
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.12,
+      0,
+      0.26,
+      0.88,
+      1.0,
+      0.94
+    ]
+  ],
+  "faces": {
+    "all": {
+      "color": [
+        0.88,
+        0.88,
+        0.9
+      ],
+      "texture": "diner_sink.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.88
+}

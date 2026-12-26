@@ -1,0 +1,67 @@
+{
+  "surfaces": {
+    "earth_ocean_deep": "space/earth_ocean_deep.png",
+    "earth_ocean": "space/earth_ocean.png",
+    "earth_ocean_shallow": "space/earth_ocean_shallow.png",
+    "earth_beach": "space/earth_beach.png",
+    "earth_desert": "space/earth_desert.png",
+    "earth_plains": "space/earth_plains.png",
+    "earth_forest": "space/earth_forest.png",
+    "earth_taiga": "space/earth_taiga.png",
+    "earth_mountain": "space/earth_mountain.png",
+    "earth_snow": "space/earth_snow.png",
+    "earth_ice": "space/earth_ice.png",
+    "moon_surface": "space/moon_surface.png",
+    "moon_mare": "space/moon_mare.png",
+    "cloud": "space/cloud.png"
+  },
+  "debrisCount": 48,
+  "debris": [
+    {
+      "id": "asteroid",
+      "model": "space/asteroid.geo.json",
+      "texture": "space/asteroid.png",
+      "weight": 0.40,
+      "scaleMin": 0.85,
+      "scaleMax": 2.15,
+      "modelScale": 1.0
+    },
+    {
+      "id": "concrete_slab",
+      "model": "space/concrete_slab.geo.json",
+      "texture": "space/concrete_slab.png",
+      "weight": 0.22,
+      "scaleMin": 0.85,
+      "scaleMax": 1.95,
+      "modelScale": 1.0
+    },
+    {
+      "id": "satellite",
+      "model": "space/satellite.geo.json",
+      "texture": "space/satellite.png",
+      "weight": 0.14,
+      "scaleMin": 1.05,
+      "scaleMax": 1.65,
+      "modelScale": 1.0,
+      "emissiveIntensity": 1.0
+    },
+    {
+      "id": "ice_comet",
+      "model": "space/ice_comet.geo.json",
+      "texture": "space/ice_comet.png",
+      "weight": 0.13,
+      "scaleMin": 0.85,
+      "scaleMax": 2.0,
+      "modelScale": 1.0
+    },
+    {
+      "id": "steel_girder",
+      "model": "space/steel_girder.geo.json",
+      "texture": "space/steel_girder.png",
+      "weight": 0.11,
+      "scaleMin": 0.85,
+      "scaleMax": 1.9,
+      "modelScale": 1.0
+    }
+  ]
+}

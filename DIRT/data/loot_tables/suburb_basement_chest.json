@@ -1,0 +1,26 @@
+{
+  "id": "suburb_basement_chest",
+  "slots": 8,
+  "maxPopulatedSlots": 6,
+  "flagPrefix": "sbcst",
+  "hashSeed": 9931,
+  "countHashSeed": 9941,
+  "rolls": [
+    { "id": "metal_scraps", "min": 2, "max": 6, "chance": 0.76 },
+    { "id": "wires", "min": 2, "max": 5, "chance": 0.68 },
+    { "id": "battery", "min": 1, "max": 3, "chance": 0.66 },
+    { "id": "mre", "min": 1, "max": 2, "chance": 0.52 },
+    { "id": "almond_water", "min": 1, "max": 2, "chance": 0.58 },
+    { "id": "pistol_ammo", "min": 4, "max": 10, "chance": 0.54 },
+    { "id": "lockpick", "min": 1, "max": 3, "chance": 0.52 },
+    { "id": "hammer", "min": 1, "max": 1, "chance": 0.32 },
+    { "id": "rusty_knife", "min": 1, "max": 1, "chance": 0.28 },
+    { "id": "flashlight", "min": 1, "max": 1, "chance": 0.30, "chargeMin": 80, "chargeSpan": 35 },
+    { "id": "scrap_chest", "min": 1, "max": 1, "chance": 0.16 },
+    { "id": "scrap_legs", "min": 1, "max": 1, "chance": 0.16 }
+  ],
+  "fallback": [
+    { "slot": 0, "id": "metal_scraps", "count": 3 },
+    { "slot": 1, "id": "mre", "count": 1 }
+  ]
+}

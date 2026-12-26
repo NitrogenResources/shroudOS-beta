@@ -1,0 +1,36 @@
+{
+  "id": "lava",
+  "name": "LAVA",
+  "solid": false,
+  "opaque": false,
+  "fluid": true,
+  "shape": "fluid",
+  "components": {
+    "light_passthrough": true
+  },
+  "emissive": true,
+  "forceFullLight": true,
+  "lightLevel": 0.96,
+  "emissiveLevel": 1,
+  "ambient_particle": "mc_flame",
+  "ambient_sound": "lava_pop",
+  "maxFlow": 4,
+  "viscosity": 0.35,
+  "alpha": 0.95,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.95,
+        0.44,
+        0.1
+      ],
+      "texture": "lava.png"
+    }
+  },
+  "sounds": {
+    "break": "lava_pop",
+    "place": "lava_pop",
+    "step": "lava_pop"
+  }
+}

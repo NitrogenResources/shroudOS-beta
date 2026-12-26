@@ -1,0 +1,56 @@
+{
+  "id": "dream_sky_islands",
+  "name": "REM POCKET // FLOATING ISLES",
+  "builtin": true,
+  "baseDimension": "dream",
+  "parentDimension": "dream",
+  "isDefaultVariant": false,
+  "variantPriority": 10,
+  "doorRanges": [
+    {
+      "min": 501,
+      "max": 600
+    }
+  ],
+  "halfExtent": null,
+  "defaultBiome": "sky_islands",
+  "outdoor": true,
+  "clouds": {
+    "enabled": true,
+    "height": 108,
+    "thickness": 4,
+    "speed": 1.4
+  },
+  "dynamicDayNight": true,
+  "lightsOutEnabled": false,
+  "rainEnabled": false,
+  "ephemeral": true,
+  "persistChunks": false,
+  "persistentWaypoints": false,
+  "allowProceduralWallText": false,
+  "biomeGlitchEnabled": false,
+  "franticLights": false,
+  "topCapY": 120,
+  "hasWakeBed": true,
+  "voidThreshold": 12,
+  "voidBehavior": "wake",
+  "mobSpawnTimer": 3.5,
+  "mobDespawnDist": 96,
+  "disableLightReaction": true,
+  "maxBlockEntityDist": null,
+  "ambientBiomeOverride": "forest",
+  "allowedLightBlocks": null,
+  "multiplayerSynced": false,
+  "defaultSpawn": {
+    "x": 0.5,
+    "y": 41,
+    "z": 0.5,
+    "yaw": -90
+  },
+  "castleBedPos": {
+    "x": 0.5,
+    "y": 50.5,
+    "z": -152.5
+  },
+  "notes": "Outdoor floating-island archipelago under a cycling skybox with balloons, pine trees, mantle-assisted parkour, and a waypoint-marked Rustic House exit (doors 501-600)."
+}

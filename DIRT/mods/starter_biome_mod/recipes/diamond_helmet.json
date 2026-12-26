@@ -1,0 +1,14 @@
+{
+  "type": "velum:crafting_shaped",
+  "pattern": [
+    "MMM",
+    "M M"
+  ],
+  "key": {
+    "M": "diamond"
+  },
+  "result": {
+    "item": "diamond_helmet",
+    "count": 1
+  }
+}

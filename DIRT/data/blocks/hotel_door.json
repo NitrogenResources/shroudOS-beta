@@ -1,0 +1,131 @@
+{
+  "id": "hotel_door",
+  "numericId": 117,
+  "name": "HOTEL DOOR",
+  "solid": true,
+  "opaque": false,
+  "shape": "door",
+  "components": {
+    "light_passthrough": true,
+    "procedural_shape": true
+  },
+  "dynamicSolid": true,
+  "directional": true,
+  "collisionBoxStates": {
+    "closed": [
+      0,
+      0,
+      0.36,
+      1,
+      1,
+      0.64
+    ],
+    "open": []
+  },
+  "selectionBoxStates": {
+    "closed": [
+      0,
+      0,
+      0.36,
+      1,
+      1,
+      0.64
+    ],
+    "open": [
+      [
+        0,
+        0,
+        0.36,
+        0.24,
+        1,
+        0.98
+      ],
+      [
+        0.88,
+        0,
+        0.36,
+        1,
+        1,
+        0.64
+      ]
+    ]
+  },
+  "tool": "axe",
+  "breakTime": 1,
+  "defaultBreakTime": 1.2,
+  "maxStack": 64,
+  "faces": {
+    "frame": {
+      "color": [
+        0.26,
+        0.13,
+        0.07
+      ]
+    },
+    "top": {
+      "color": [
+        0.34,
+        0.18,
+        0.09
+      ]
+    },
+    "bottom": {
+      "color": [
+        0.31,
+        0.16,
+        0.08
+      ]
+    },
+    "all": {
+      "color": [
+        0.33,
+        0.17,
+        0.09
+      ]
+    },
+    "open": {
+      "color": [
+        0.3,
+        0.15,
+        0.08
+      ]
+    }
+  },
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "wood_step",
+    "open": "door_open",
+    "close": "door_close"
+  },
+  "entityRender": true,
+  "entityTexture": "hotel_door.png",
+  "animation": "wooden_door.animation.json",
+  "model": "wooden_door.geo.json",
+  "doorBadge": {
+    "glyphTexture": "hotel_door_glyphs.png",
+    "glyphCols": 10,
+    "glyphChars": "0123456789",
+    "minNumber": 1,
+    "maxNumber": 999,
+    "bone": "door_panel",
+    "centerX": 0,
+    "centerY": 1.5275,
+    "zOffset": 0.0655,
+    "digitWidth": 0.084,
+    "digitHeight": 0.155,
+    "digitGap": 0.015,
+    "maxDistance": 36
+  },
+  "acousticSemiTransparent": true,
+  "acousticReflectance": 0.66,
+  "interact": {
+    "type": "toggle_door",
+    "hudAction": "use"
+  },
+  "placement": {
+    "tallTwoBlock": true,
+    "onPlaceMetaMask": 16
+  },
+  "minToolTier": 1
+}

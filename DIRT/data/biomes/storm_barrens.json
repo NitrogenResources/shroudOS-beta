@@ -1,0 +1,46 @@
+{
+  "id": "storm_barrens",
+  "name": "REM Pocket // Royal Storm Barrens",
+  "dimension": "dream_storm_castle",
+  "builtin": true,
+  "enabled": true,
+  "floorBlock": "stone",
+  "wallBlock": "castle_brick",
+  "ceilingBlock": "castle_brick",
+  "lightBlock": "candelabra",
+  "ceilingHeight": 24,
+  "waterLevel": 0,
+  "regionScale": 0.01,
+  "spawnThreshold": 0,
+  "outdoor": true,
+  "skyTop": [
+    0.05,
+    0.13,
+    0.44
+  ],
+  "skyBottom": [
+    0.16,
+    0.34,
+    0.84
+  ],
+  "ambientColor": [
+    0.24,
+    0.31,
+    0.56
+  ],
+  "fogColor": [
+    0.12,
+    0.25,
+    0.66
+  ],
+  "ambientMinGap": 4,
+  "ambientMaxGap": 12,
+  "ambientVolMin": 0.36,
+  "ambientVolMax": 0.55,
+  "ambientFallback": "dream",
+  "wallText": {
+    "enabled": false,
+    "messages": []
+  },
+  "notes": "Barren stone wasteland under a royal-blue lightning sky."
+}

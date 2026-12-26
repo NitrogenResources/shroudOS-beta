@@ -1,0 +1,59 @@
+{
+  "id": "road_barricade",
+  "numericId": 166,
+  "name": "ROAD BARRICADE",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "model": "road_barricade.geo.json",
+  "fenceConnect": true,
+  "fenceStyle": "road_barricade",
+  "directional": true,
+  "iconFacing": 0,
+  "components": {
+    "light_passthrough": true
+  },
+  "collisionBox": [
+    [
+      0,
+      0,
+      0.34,
+      1,
+      1,
+      0.66
+    ]
+  ],
+  "selectionBox": [
+    [
+      0,
+      0,
+      0.28,
+      1,
+      1,
+      0.72
+    ]
+  ],
+  "breakTime": 1.1,
+  "defaultBreakTime": 1.5,
+  "maxStack": 32,
+  "faces": {
+    "all": {
+      "color": [
+        0.92,
+        0.38,
+        0.08
+      ],
+      "texture": "road_barricade.png"
+    }
+  },
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "wood_step"
+  },
+  "acousticSemiTransparent": true,
+  "acousticReflectance": 0.72,
+  "placement": {
+    "faceTowardPlayer": true
+  }
+}

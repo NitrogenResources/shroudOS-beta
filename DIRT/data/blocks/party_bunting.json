@@ -1,0 +1,42 @@
+{
+  "id": "party_bunting",
+  "numericId": 114,
+  "name": "PARTY BUNTING",
+  "solid": false,
+  "opaque": false,
+  "hangsFromCeiling": true,
+  "shape": "model",
+  "components": {
+    "light_passthrough": true
+  },
+  "model": "party_bunting.geo.json",
+  "directional": true,
+  "collisionBox": [],
+  "selectionBox": [
+    0,
+    0.5625,
+    0.42,
+    1,
+    1,
+    0.58
+  ],
+  "breakTime": 0.3,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.92,
+        0.48,
+        0.64
+      ],
+      "texture": "party_bunting.png"
+    }
+  },
+  "sounds": {
+    "break": "cloth_break",
+    "place": "cloth_place",
+    "step": "cloth_step"
+  },
+  "acousticSemiTransparent": true,
+  "acousticReflectance": 0.58
+}

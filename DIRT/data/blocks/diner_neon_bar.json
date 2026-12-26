@@ -1,0 +1,46 @@
+{
+  "id": "diner_neon_bar",
+  "numericId": 125,
+  "name": "DINER NEON",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "minToolTier": 2,
+  "breakTime": 1.0,
+  "emissive": true,
+  "lightLevel": 0.94,
+  "lightColor": [
+    0.96,
+    0.96,
+    0.98
+  ],
+  "connectedTextures": true,
+  "faces": {
+    "top": {
+      "color": [0.96, 0.72, 0.76],
+      "texture": "diner_neon_bar_top.png",
+      "connectedTexture": "diner_neon_bar_top_connected.png"
+    },
+    "bottom": {
+      "color": [0.96, 0.72, 0.76],
+      "texture": "diner_neon_bar_top.png",
+      "connectedTexture": "diner_neon_bar_top_connected.png"
+    },
+    "side": {
+      "color": [0.96, 0.96, 0.98],
+      "texture": "diner_neon_bar.png",
+      "connectedTexture": "diner_neon_bar_connected.png"
+    },
+    "all": {
+      "color": [0.96, 0.96, 0.98],
+      "texture": "diner_neon_bar.png",
+      "connectedTexture": "diner_neon_bar_connected.png"
+    }
+  },
+  "sounds": {
+    "break": "glass_break",
+    "place": "glass_place",
+    "step": "glass_step"
+  },
+  "acousticReflectance": 0.72
+}

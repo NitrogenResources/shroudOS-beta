@@ -1,0 +1,67 @@
+{
+  "id": "park_bench",
+  "numericId": 156,
+  "name": "PARK BENCH",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "model": "park_bench.geo.json",
+  "iconFacing": 0,
+  "directional": true,
+  "components": {
+    "light_passthrough": true
+  },
+  "collisionBox": [
+    [
+      0,
+      0,
+      0.15,
+      1,
+      0.52,
+      0.85
+    ]
+  ],
+  "selectionBox": [
+    [
+      0,
+      0,
+      0.12,
+      1,
+      1,
+      0.88
+    ]
+  ],
+  "tool": "axe",
+  "breakTime": 1,
+  "defaultBreakTime": 1.3,
+  "maxStack": 32,
+  "benchConnect": true,
+  "faces": {
+    "all": {
+      "color": [
+        0.52,
+        0.36,
+        0.22
+      ],
+      "texture": "park_bench.png"
+    }
+  },
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "wood_step"
+  },
+  "acousticReflectance": 0.64,
+  "emitOffset": [
+    0,
+    -0.02,
+    0
+  ],
+  "interact": {
+    "type": "sit",
+    "hudAction": "use"
+  },
+  "placement": {
+    "faceTowardPlayer": true
+  }
+}

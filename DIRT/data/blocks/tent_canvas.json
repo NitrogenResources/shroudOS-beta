@@ -1,0 +1,26 @@
+{
+  "id": "tent_canvas",
+  "numericId": 44,
+  "name": "CANVAS",
+  "solid": true,
+  "shape": "cube",
+  "breakTime": 0.65,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.68,
+        0.63,
+        0.47
+      ],
+      "texture": "tent_canvas.png"
+    }
+  },
+  "sounds": {
+    "break": "cloth_break",
+    "place": "cloth_place",
+    "step": "cloth_step"
+  },
+  "acousticReflectance": 0.36,
+  "minToolTier": 1
+}

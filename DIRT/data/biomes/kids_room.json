@@ -1,0 +1,36 @@
+{
+  "id": "kids_room",
+  "name": "REM Pocket // Giant Playroom",
+  "dimension": "dream_kids_room",
+  "builtin": true,
+  "enabled": true,
+  "floorBlock": "oak_planks",
+  "wallBlock": "white_tile",
+  "ceilingBlock": "white_tile",
+  "lightBlock": "confetti_light",
+  "ceilingHeight": 45,
+  "waterLevel": 0,
+  "regionScale": 0.01,
+  "spawnThreshold": 0,
+  "outdoor": false,
+  "ambientColor": [
+    0.76,
+    0.72,
+    0.8
+  ],
+  "fogColor": [
+    0.76,
+    0.68,
+    0.86
+  ],
+  "ambientMinGap": 5,
+  "ambientMaxGap": 14,
+  "ambientVolMin": 0.3,
+  "ambientVolMax": 0.48,
+  "ambientFallback": "dream",
+  "wallText": {
+    "enabled": false,
+    "messages": []
+  },
+  "notes": "Giant bedroom Dream variant palette."
+}

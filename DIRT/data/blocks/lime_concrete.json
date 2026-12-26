@@ -1,0 +1,34 @@
+{
+  "id": "lime_concrete",
+  "numericId": 47,
+  "name": "LIME CONC",
+  "solid": true,
+  "shape": "cube",
+  "tool": "pickaxe",
+  "breakTime": 1.3,
+  "defaultBreakTime": 2.6,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.54,
+        0.82,
+        0.36
+      ],
+      "texture": "lime_concrete.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.88,
+  "proceduralWall": true,
+  "minToolTier": 2,
+  "components": {
+    "grunge": {
+      "dirt": 0.44
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "offersPerNpc": 5,
+  "offers": [
+    { "id": "berries", "itemId": "berries", "count": 4, "minPrice": 1, "maxPrice": 3, "likeGain": 14, "weight": 12 },
+    { "id": "snack_bar", "itemId": "snack_bar", "count": 1, "minPrice": 2, "maxPrice": 4, "likeGain": 18, "weight": 10 },
+    { "id": "almond_water", "itemId": "almond_water", "count": 1, "minPrice": 3, "maxPrice": 6, "likeGain": 22, "weight": 10 },
+    { "id": "energy_drink", "itemId": "energy_drink", "count": 1, "minPrice": 4, "maxPrice": 7, "likeGain": 22, "weight": 9 },
+    { "id": "mre", "itemId": "mre", "count": 1, "minPrice": 5, "maxPrice": 9, "likeGain": 26, "weight": 7 },
+    { "id": "battery", "itemId": "battery", "count": 1, "minPrice": 3, "maxPrice": 6, "likeGain": 20, "weight": 11 },
+    { "id": "metal_scraps", "itemId": "metal_scraps", "count": 3, "minPrice": 2, "maxPrice": 5, "likeGain": 16, "weight": 12 },
+    { "id": "wires", "itemId": "wires", "count": 3, "minPrice": 2, "maxPrice": 5, "likeGain": 16, "weight": 11 },
+    { "id": "glass_shard", "itemId": "glass_shard", "count": 3, "minPrice": 2, "maxPrice": 4, "likeGain": 15, "weight": 10 },
+    { "id": "pistol_ammo", "itemId": "pistol_ammo", "count": 6, "minPrice": 4, "maxPrice": 8, "likeGain": 24, "weight": 9 },
+    { "id": "lockpick", "itemId": "lockpick", "count": 2, "minPrice": 3, "maxPrice": 6, "likeGain": 20, "weight": 9 },
+    { "id": "flashlight", "itemId": "flashlight", "count": 1, "minPrice": 6, "maxPrice": 10, "likeGain": 26, "weight": 5 },
+    { "id": "hammer", "itemId": "hammer", "count": 1, "minPrice": 5, "maxPrice": 8, "likeGain": 24, "weight": 5 },
+    { "id": "rusty_knife", "itemId": "rusty_knife", "count": 1, "minPrice": 7, "maxPrice": 12, "likeGain": 28, "weight": 5 },
+    { "id": "pistol", "itemId": "pistol", "count": 1, "minPrice": 14, "maxPrice": 22, "likeGain": 36, "weight": 3 },
+    { "id": "scrap_helmet", "itemId": "scrap_helmet", "count": 1, "minPrice": 6, "maxPrice": 10, "likeGain": 25, "weight": 4 },
+    { "id": "scrap_chest", "itemId": "scrap_chest", "count": 1, "minPrice": 9, "maxPrice": 15, "likeGain": 32, "weight": 3 },
+    { "id": "scrap_legs", "itemId": "scrap_legs", "count": 1, "minPrice": 8, "maxPrice": 13, "likeGain": 28, "weight": 3 },
+    { "id": "scrap_boots", "itemId": "scrap_boots", "count": 1, "minPrice": 6, "maxPrice": 10, "likeGain": 25, "weight": 4 }
+  ]
+}

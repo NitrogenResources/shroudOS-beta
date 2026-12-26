@@ -1,0 +1,90 @@
+{
+  "id": "surge",
+  "name": "SURGE",
+  "hostile": true,
+  "allowHell": true,
+  "allowRun": true,
+  "runSpeedFloor": 7.0,
+  "maxHealth": 28,
+  "knockbackResistance": 0.25,
+  "damage_particle": "electrical_spark",
+  "canSwim": false,
+  "waterWeakness": {
+    "damage": 3,
+    "interval": 0.6,
+    "sparkInterval": 0.14,
+    "particle": "electrical_spark",
+    "sound": "electric_spark",
+    "shockSound": "electric_shock"
+  },
+  "speed": 2.6,
+  "chaseSpeed": 5.3,
+  "hitbox": {
+    "width": 0.68,
+    "height": 3.0
+  },
+  "senseMode": "sight",
+  "preferDark": true,
+  "searchAtLastKnown": true,
+  "visionFovDot": 0.15,
+  "hearingRange": 22,
+  "bumpDetectRange": 2.35,
+  "loseSightTime": 11.0,
+  "aggroRange": 24,
+  "leashRange": 32,
+  "attack": {
+    "damage": 5,
+    "range": 2.0,
+    "cooldown": 1.0,
+    "knockback": 6.5
+  },
+  "lookReaction": {
+    "behavior": "none"
+  },
+  "lightReaction": {
+    "behavior": "none"
+  },
+  "spawnRules": {
+    "biomes": ["default", "red", "library", "forest", "suburb", "hotel", "office"],
+    "maxCount": 3,
+    "minDistFromPlayer": 20,
+    "maxDistFromPlayer": 46,
+    "minDistFromSpawn": 16,
+    "maxLightLevel": 0.35
+  },
+  "lootTable": [
+    { "itemId": "wires", "min": 1, "max": 3, "chance": 0.70 },
+    { "itemId": "metal_scraps", "min": 1, "max": 3, "chance": 0.65 },
+    { "itemId": "battery", "min": 1, "max": 1, "chance": 0.40 }
+  ],
+  "model": "surge.geo.json",
+  "animation": "surge.animation.json",
+  "texture": "surge.png",
+  "emissiveAlpha": "cutout",
+  "emissiveIntensity": 1.24,
+  "emissiveAnim": {
+    "style": "server_rack",
+    "speed": 0.38,
+    "activeChance": 0.48,
+    "minBrightness": 0.0
+  },
+  "animations": {
+    "idle": "animation.surge.idle",
+    "walk": "animation.surge.walk",
+    "run": "animation.surge.run",
+    "jump": "animation.surge.jump",
+    "airborne": "animation.surge.airborne",
+    "land": "animation.surge.land",
+    "attack": "animation.surge.attack",
+    "frozen": "animation.surge.frozen"
+  },
+  "sounds": {
+    "idle": ["surge_idle", "surge_idle_2", "surge_idle_3"],
+    "search": ["surge_search", "surge_search_2"],
+    "aggro": ["surge_aggro", "surge_aggro_2"],
+    "attack": ["surge_attack", "surge_attack_2"],
+    "hurt": "surge_hurt",
+    "burn": "surge_burn",
+    "death": "surge_death"
+  }
+}

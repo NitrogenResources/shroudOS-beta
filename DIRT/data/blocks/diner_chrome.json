@@ -1,0 +1,33 @@
+{
+  "id": "diner_chrome",
+  "numericId": 123,
+  "name": "DINER CHROME",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "minToolTier": 2,
+  "breakTime": 1.8,
+  "connectedTextures": true,
+  "connectedTexture": "diner_chrome_connected.png",
+  "faces": {
+    "all": {
+      "color": [
+        0.76,
+        0.77,
+        0.79
+      ],
+      "texture": "diner_chrome.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "acousticReflectance": 0.92,
+  "components": {
+    "grunge": {
+      "dirt": 0.42
+    }
+  }
+}

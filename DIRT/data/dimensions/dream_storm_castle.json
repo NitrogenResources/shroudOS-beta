@@ -1,0 +1,75 @@
+{
+  "id": "dream_storm_castle",
+  "name": "REM POCKET // ROYAL STORM CITADEL",
+  "builtin": true,
+  "baseDimension": "dream",
+  "parentDimension": "dream",
+  "isDefaultVariant": false,
+  "variantPriority": 10,
+  "doorRanges": [
+    {
+      "min": 101,
+      "max": 200
+    }
+  ],
+  "halfExtent": null,
+  "defaultBiome": "storm_barrens",
+  "outdoor": true,
+  "clouds": {
+    "enabled": true,
+    "height": 108,
+    "thickness": 4,
+    "speed": 2
+  },
+  "lightningEnabled": true,
+  "lightsOutEnabled": false,
+  "rainEnabled": false,
+  "ephemeral": true,
+  "persistChunks": false,
+  "persistentWaypoints": false,
+  "allowProceduralWallText": false,
+  "biomeGlitchEnabled": false,
+  "franticLights": false,
+  "topCapY": 44,
+  "voidThreshold": 1.5,
+  "voidBehavior": "wake",
+  "mobSpawnTimer": 2.5,
+  "mobDespawnDist": 88,
+  "disableLightReaction": true,
+  "maxBlockEntityDist": null,
+  "ambientBiomeOverride": "storm_barrens",
+  "allowedLightBlocks": null,
+  "multiplayerSynced": false,
+  "defaultSpawn": {
+    "x": 0.5,
+    "y": 4,
+    "z": 116.5,
+    "yaw": -90
+  },
+  "castleBedPos": {
+    "x": 0.5,
+    "y": 13.5,
+    "z": -16.5
+  },
+  "skyTop": [
+    0.05,
+    0.13,
+    0.44
+  ],
+  "skyBottom": [
+    0.16,
+    0.34,
+    0.84
+  ],
+  "fogColor": [
+    0.12,
+    0.25,
+    0.66
+  ],
+  "ambientColor": [
+    0.24,
+    0.31,
+    0.56
+  ],
+  "notes": "Barren outdoor expanse under a royal-blue lightning sky with a furnished central castle patrolled by a silent armored sentinel (doors 101-200)."
+}

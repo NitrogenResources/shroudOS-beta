@@ -1,0 +1,54 @@
+{
+  "id": "angel",
+  "name": "ANGEL",
+  "hostile": false,
+  "stalkPlayer": true,
+  "stalkMinDist": 5.2,
+  "floating": true,
+  "maxHealth": 22,
+  "damage_particle": "blood",
+  "speed": 2.5,
+  "chaseSpeed": 3.2,
+  "hitbox": { "width": 0.82, "height": 1.35 },
+  "aggroRange": 36,
+  "leashRange": 60,
+  "attack": {
+    "damage": 0,
+    "range": 0,
+    "cooldown": 999,
+    "knockback": 0
+  },
+  "spawnRules": {
+    "biomes": ["dream", "storm_barrens"],
+    "weight": 18,
+    "maxCount": 14,
+    "minDistFromPlayer": 12,
+    "maxDistFromPlayer": 44,
+    "minDistFromSpawn": 6,
+    "maxLightLevel": 2.0
+  },
+  "lootTable": [
+    { "itemId": "flashing_light", "min": 1, "max": 1, "chance": 0.25 },
+    { "itemId": "glass_shard", "min": 1, "max": 2, "chance": 0.45 },
+    { "itemId": "energy_drink", "min": 1, "max": 1, "chance": 0.22 }
+  ],
+  "sounds": {
+    "idle": ["angel_ambient", "angel_ambient_2", "angel_ambient_3"],
+    "hurt": "angel_hurt",
+    "death": "angel_death"
+  },
+  "soundMaxDist": 38,
+  "soundRolloff": 1.28,
+  "idleSoundMinGap": 7.5,
+  "idleSoundMaxGap": 15.0,
+  "model": "angel.geo.json",
+  "animation": "angel.animation.json",
+  "texture": "angel.png",
+  "animations": {
+    "idle": "animation.angel.idle",
+    "walk": "animation.angel.walk",
+    "attack": "animation.angel.attack",
+    "frozen": "animation.angel.idle",
+    "death": "animation.angel.death"
+  }
+}

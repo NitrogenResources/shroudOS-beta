@@ -1,0 +1,34 @@
+{
+  "id": "office_conference_table",
+  "size": [6, 2, 4],
+  "palette": {
+    "DN": { "id": "desk", "meta": 0 },
+    "DS": { "id": "desk", "meta": 2 },
+    "M": { "id": "computer", "meta": 1 },
+    "CN": { "id": "chair", "meta": 0 },
+    "CS": { "id": "chair", "meta": 2 },
+    "CW": { "id": "chair", "meta": 3 }
+  },
+  "blocks": [
+    { "pos": [1, 0, 0], "key": "CS" },
+    { "pos": [2, 0, 0], "key": "CS" },
+    { "pos": [3, 0, 0], "key": "CS" },
+    { "pos": [4, 0, 0], "key": "CS" },
+    { "pos": [0, 0, 1], "key": "DS" },
+    { "pos": [1, 0, 1], "key": "DS" },
+    { "pos": [2, 0, 1], "key": "DS" },
+    { "pos": [3, 0, 1], "key": "DS" },
+    { "pos": [4, 0, 1], "key": "DS" },
+    { "pos": [0, 1, 1], "key": "M" },
+    { "pos": [5, 0, 1], "key": "CW" },
+    { "pos": [0, 0, 2], "key": "DN" },
+    { "pos": [1, 0, 2], "key": "DN" },
+    { "pos": [2, 0, 2], "key": "DN" },
+    { "pos": [3, 0, 2], "key": "DN" },
+    { "pos": [4, 0, 2], "key": "DN" },
+    { "pos": [1, 0, 3], "key": "CN" },
+    { "pos": [2, 0, 3], "key": "CN" },
+    { "pos": [3, 0, 3], "key": "CN" },
+    { "pos": [4, 0, 3], "key": "CN" }
+  ]
+}

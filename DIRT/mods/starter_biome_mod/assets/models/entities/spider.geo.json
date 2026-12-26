@@ -1,0 +1,346 @@
+{
+  "format_version": "1.12.0",
+  "velum:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.spider",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 2.5,
+        "visible_bounds_height": 2.5,
+        "visible_bounds_offset": [
+          0,
+          0.75,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "body",
+          "pivot": [
+            0,
+            5,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3,
+                3,
+                -3
+              ],
+              "size": [
+                6,
+                6,
+                6
+              ],
+              "uv": [
+                0,
+                16
+              ]
+            },
+            {
+              "origin": [
+                -5,
+                2,
+                3
+              ],
+              "size": [
+                10,
+                8,
+                12
+              ],
+              "uv": [
+                0,
+                28
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "parent": "body",
+          "pivot": [
+            0,
+            6,
+            -3
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4,
+                3,
+                -11
+              ],
+              "size": [
+                8,
+                8,
+                8
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg_l1",
+          "parent": "body",
+          "pivot": [
+            4,
+            6,
+            -2
+          ],
+          "rotation": [
+            0,
+            30,
+            -18
+          ],
+          "cubes": [
+            {
+              "origin": [
+                4,
+                5,
+                -3
+              ],
+              "size": [
+                14,
+                2,
+                2
+              ],
+              "uv": [
+                24,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg_l2",
+          "parent": "body",
+          "pivot": [
+            4,
+            6,
+            0
+          ],
+          "rotation": [
+            0,
+            10,
+            -18
+          ],
+          "cubes": [
+            {
+              "origin": [
+                4,
+                5,
+                -1
+              ],
+              "size": [
+                14,
+                2,
+                2
+              ],
+              "uv": [
+                24,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg_l3",
+          "parent": "body",
+          "pivot": [
+            4,
+            6,
+            2
+          ],
+          "rotation": [
+            0,
+            -10,
+            -18
+          ],
+          "cubes": [
+            {
+              "origin": [
+                4,
+                5,
+                1
+              ],
+              "size": [
+                14,
+                2,
+                2
+              ],
+              "uv": [
+                24,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg_l4",
+          "parent": "body",
+          "pivot": [
+            4,
+            6,
+            4
+          ],
+          "rotation": [
+            0,
+            -30,
+            -18
+          ],
+          "cubes": [
+            {
+              "origin": [
+                4,
+                5,
+                3
+              ],
+              "size": [
+                14,
+                2,
+                2
+              ],
+              "uv": [
+                24,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg_r1",
+          "parent": "body",
+          "pivot": [
+            -4,
+            6,
+            -2
+          ],
+          "rotation": [
+            0,
+            -30,
+            18
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -18,
+                5,
+                -3
+              ],
+              "size": [
+                14,
+                2,
+                2
+              ],
+              "uv": [
+                24,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg_r2",
+          "parent": "body",
+          "pivot": [
+            -4,
+            6,
+            0
+          ],
+          "rotation": [
+            0,
+            -10,
+            18
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -18,
+                5,
+                -1
+              ],
+              "size": [
+                14,
+                2,
+                2
+              ],
+              "uv": [
+                24,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg_r3",
+          "parent": "body",
+          "pivot": [
+            -4,
+            6,
+            2
+          ],
+          "rotation": [
+            0,
+            10,
+            18
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -18,
+                5,
+                1
+              ],
+              "size": [
+                14,
+                2,
+                2
+              ],
+              "uv": [
+                24,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg_r4",
+          "parent": "body",
+          "pivot": [
+            -4,
+            6,
+            4
+          ],
+          "rotation": [
+            0,
+            30,
+            18
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -18,
+                5,
+                3
+              ],
+              "size": [
+                14,
+                2,
+                2
+              ],
+              "uv": [
+                24,
+                16
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

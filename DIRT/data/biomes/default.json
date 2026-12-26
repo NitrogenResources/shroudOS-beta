@@ -1,0 +1,70 @@
+{
+  "id": "default",
+  "name": "Sector 00 // Yellow Corridors",
+  "dimension": "main",
+  "builtin": true,
+  "enabled": true,
+  "floorBlock": "yellow_floor",
+  "wallBlock": "yellow_wall",
+  "ceilingBlock": "yellow_ceiling",
+  "lightBlock": "flashing_light",
+  "pillarBlock": "yellow_wall",
+  "trimBlock": "oak_slab",
+  "ceilingHeight": 7,
+  "corridorScale": 8,
+  "corridorWidth": 4,
+  "wallDensity": 0.36,
+  "roomChance": 0.36,
+  "pillarDensity": 0.35,
+  "voidChance": 0.25,
+  "lightSpacing": 6,
+  "propDensity": 0.45,
+  "waterLevel": 0,
+  "regionScale": 0.011,
+  "spawnThreshold": 0,
+  "spawnSafetyRadius": 180,
+  "outdoor": false,
+  "ambientColor": [
+    0.16,
+    0.16,
+    0.16
+  ],
+  "fogColor": [
+    0.02,
+    0.022,
+    0.025
+  ],
+  "ambientMinGap": 6,
+  "ambientMaxGap": 18,
+  "ambientVolMin": 0.35,
+  "ambientVolMax": 0.55,
+  "includeInDreamAmalgam": true,
+  "wallText": {
+    "enabled": true,
+    "messages": [
+      "STILL LOST?",
+      "SAME YELLOW HALLS",
+      "FOLLOW THE BUZZ",
+      "FLOOR COLLAPSES AHEAD",
+      "NO SKY HERE",
+      "DON'T BLINK",
+      "> WEATHER.STORM",
+      "> HOSTILES.PURGE"
+    ]
+  },
+  "surroundingPalette": {
+    "wall": "yellow_wall",
+    "floor": "yellow_floor"
+  },
+  "runPalette": {
+    "floor": "yellow_floor",
+    "wall": "yellow_wall",
+    "ceiling": "yellow_ceiling",
+    "trim": "yellow_wall",
+    "propHurdle": "oak_planks",
+    "propTall": "yellow_wall",
+    "propAccent": "desk",
+    "outdoor": false
+  },
+  "notes": "Spawn sector & mono-yellow rooms, pitfall chambers, and void chasms."
+}

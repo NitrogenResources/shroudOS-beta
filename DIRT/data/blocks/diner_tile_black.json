@@ -1,0 +1,31 @@
+{
+  "id": "diner_tile_black",
+  "numericId": 120,
+  "name": "DINER BLK TILE",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "minToolTier": 2,
+  "breakTime": 1.6,
+  "faces": {
+    "all": {
+      "color": [
+        0.09,
+        0.09,
+        0.095
+      ],
+      "texture": "diner_tile_black.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.85,
+  "components": {
+    "protected_in_dimensions": [
+      "dream_diner"
+    ]
+  }
+}

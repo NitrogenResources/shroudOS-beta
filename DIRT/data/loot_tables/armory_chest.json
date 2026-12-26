@@ -1,0 +1,42 @@
+{
+  "id": "armory_chest",
+  "slots": 8,
+  "maxPopulatedSlots": 6,
+  "flagPrefix": "acst",
+  "rolls": [
+    {
+      "id": "flashlight",
+      "min": 1,
+      "max": 1,
+      "chance": 0.85,
+      "forceOnSalt": 0,
+      "chargeMin": 75,
+      "chargeSpan": 45,
+      "hashSeed": 9771
+    },
+    {
+      "id": "mre",
+      "min": 1,
+      "max": 2,
+      "chance": 0.85,
+      "forceOnSalt": 1,
+      "countChance": 0.45,
+      "hashSeed": 9773,
+      "countHashSeed": 9775,
+      "offsetX": 7,
+      "offsetZ": -5,
+      "countOffsetX": -3,
+      "countOffsetZ": 9
+    },
+    { "id": "pistol_ammo", "min": 4, "max": 12, "chance": 0.72, "hashSeed": 9779, "countHashSeed": 9783 },
+    { "id": "battery", "min": 1, "max": 2, "chance": 0.65, "hashSeed": 9780, "countHashSeed": 9784 },
+    { "id": "almond_water", "min": 1, "max": 2, "chance": 0.55, "hashSeed": 9781, "countHashSeed": 9785 },
+    { "id": "bandage", "min": 1, "max": 2, "chance": 0.5, "hashSeed": 9782, "countHashSeed": 9786 },
+    { "id": "lockpick", "min": 1, "max": 3, "chance": 0.48, "hashSeed": 9788, "countHashSeed": 9791 },
+    { "id": "mre", "min": 1, "max": 1, "chance": 0.45, "hashSeed": 9783, "countHashSeed": 9787 }
+  ],
+  "fallback": [
+    { "slot": 0, "id": "mre", "count": 1 },
+    { "slot": 1, "id": "flashlight", "count": 1, "charge": 90 }
+  ]
+}

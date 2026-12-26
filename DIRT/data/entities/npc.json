@@ -1,0 +1,105 @@
+{
+  "id": "npc",
+  "name": "SURVIVOR",
+  "hostile": false,
+  "neutral": true,
+  "persistent": true,
+  "spawnRules": null,
+  "maxHealth": 48,
+  "damage_particle": "blood",
+  "damageResistance": 0.35,
+  "speed": 3.15,
+  "chaseSpeed": 5.2,
+  "hitbox": {
+    "width": 0.65,
+    "height": 1.85
+  },
+  "aggroRange": 18,
+  "leashRange": 28,
+  "attack": {
+    "damage": 8,
+    "range": 2,
+    "cooldown": 0.72,
+    "knockback": 6
+  },
+  "lookReaction": {
+    "behavior": "none"
+  },
+  "lightReaction": {
+    "behavior": "none"
+  },
+  "lootTable": [
+    {
+      "itemId": "berries",
+      "min": 1,
+      "max": 2,
+      "chance": 0.7
+    },
+    {
+      "itemId": "metal_scraps",
+      "min": 1,
+      "max": 1,
+      "chance": 0.35
+    }
+  ],
+  "model": "npc.geo.json",
+  "animation": "humanoid.animation.json",
+  "texture": "npc.png",
+  "variants": [
+    "npc.png",
+    "npc_ranger.png",
+    "npc_scout.png",
+    "npc_worker.png"
+  ],
+  "roleTextures": {
+    "townsperson_a": "npc_town_a.png",
+    "townsperson_b": "npc_town_b.png",
+    "townsperson_c": "npc_town_c.png",
+    "diner_clerk": "npc_diner_clerk.png",
+    "video_clerk": "npc_video_clerk.png",
+    "gas_attendant": "npc_gas_attendant.png",
+    "postal_clerk": "npc_postal_clerk.png",
+    "lab_lobby": "npc_lab_lobby.png",
+    "lab_tech": "npc_doctor.png"
+  },
+  "animations": {
+    "idle": "animation.humanoid.idle",
+    "walk": "animation.humanoid.walk",
+    "run": "animation.humanoid.run",
+    "jump": "animation.humanoid.jump",
+    "airborne": "animation.humanoid.airborne",
+    "land": "animation.humanoid.land",
+    "attack": "animation.humanoid.attack",
+    "sleep_cuddle": "animation.humanoid.sleep_cuddle",
+    "death": "animation.humanoid.death"
+  },
+  "sounds": {
+    "idle": "npc_idle",
+    "aggro": "npc_aggro",
+    "attack": "npc_attack",
+    "hurt": "npc_hurt",
+    "death": "npc_death"
+  },
+  "components": {
+    "breeding": {
+      "enabled": true,
+      "blockedDimensions": [
+        "prologue"
+      ],
+      "cooldownMin": 220,
+      "cooldownMax": 360,
+      "retryMin": 25,
+      "retryMax": 50,
+      "maxNearby": 8,
+      "nearbyRadius": 24,
+      "mateDistance": 4.2,
+      "chance": 0.32
+    },
+    "interactable": {
+      "type": "npc_menu"
+    },
+    "persistent": true,
+    "friendly_fire_immune": true,
+    "clear_aggro_on_safe_reset": true
+  }
+}

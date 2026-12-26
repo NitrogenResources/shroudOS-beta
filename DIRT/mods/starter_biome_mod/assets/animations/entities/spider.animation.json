@@ -1,0 +1,221 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.spider.idle": {
+      "loop": true,
+      "animation_length": 2,
+      "bones": {
+        "body": {
+          "position": {
+            "0.0": [
+              0,
+              "math.sin(q.anim_time * 180) * 0.2",
+              0
+            ]
+          }
+        }
+      }
+    },
+    "animation.spider.walk": {
+      "loop": true,
+      "animation_length": 0.6,
+      "bones": {
+        "leg_l1": {
+          "rotation": {
+            "0.0": [
+              0,
+              "30 + math.sin(q.anim_time * 600) * 18",
+              -18
+            ]
+          }
+        },
+        "leg_l2": {
+          "rotation": {
+            "0.0": [
+              0,
+              "10 - math.sin(q.anim_time * 600) * 18",
+              -18
+            ]
+          }
+        },
+        "leg_l3": {
+          "rotation": {
+            "0.0": [
+              0,
+              "-10 + math.sin(q.anim_time * 600) * 18",
+              -18
+            ]
+          }
+        },
+        "leg_l4": {
+          "rotation": {
+            "0.0": [
+              0,
+              "-30 - math.sin(q.anim_time * 600) * 18",
+              -18
+            ]
+          }
+        },
+        "leg_r1": {
+          "rotation": {
+            "0.0": [
+              0,
+              "-30 - math.sin(q.anim_time * 600) * 18",
+              18
+            ]
+          }
+        },
+        "leg_r2": {
+          "rotation": {
+            "0.0": [
+              0,
+              "-10 + math.sin(q.anim_time * 600) * 18",
+              18
+            ]
+          }
+        },
+        "leg_r3": {
+          "rotation": {
+            "0.0": [
+              0,
+              "10 - math.sin(q.anim_time * 600) * 18",
+              18
+            ]
+          }
+        },
+        "leg_r4": {
+          "rotation": {
+            "0.0": [
+              0,
+              "30 + math.sin(q.anim_time * 600) * 18",
+              18
+            ]
+          }
+        }
+      }
+    },
+    "animation.spider.run": {
+      "loop": true,
+      "animation_length": 0.42,
+      "bones": {
+        "leg_l1": {
+          "rotation": {
+            "0.0": [
+              0,
+              "30 + math.sin(q.anim_time * 860) * 26",
+              -18
+            ]
+          }
+        },
+        "leg_l2": {
+          "rotation": {
+            "0.0": [
+              0,
+              "10 - math.sin(q.anim_time * 860) * 26",
+              -18
+            ]
+          }
+        },
+        "leg_l3": {
+          "rotation": {
+            "0.0": [
+              0,
+              "-10 + math.sin(q.anim_time * 860) * 26",
+              -18
+            ]
+          }
+        },
+        "leg_l4": {
+          "rotation": {
+            "0.0": [
+              0,
+              "-30 - math.sin(q.anim_time * 860) * 26",
+              -18
+            ]
+          }
+        },
+        "leg_r1": {
+          "rotation": {
+            "0.0": [
+              0,
+              "-30 - math.sin(q.anim_time * 860) * 26",
+              18
+            ]
+          }
+        },
+        "leg_r2": {
+          "rotation": {
+            "0.0": [
+              0,
+              "-10 + math.sin(q.anim_time * 860) * 26",
+              18
+            ]
+          }
+        },
+        "leg_r3": {
+          "rotation": {
+            "0.0": [
+              0,
+              "10 - math.sin(q.anim_time * 860) * 26",
+              18
+            ]
+          }
+        },
+        "leg_r4": {
+          "rotation": {
+            "0.0": [
+              0,
+              "30 + math.sin(q.anim_time * 860) * 26",
+              18
+            ]
+          }
+        }
+      }
+    },
+    "animation.spider.attack": {
+      "loop": false,
+      "animation_length": 0.35,
+      "bones": {
+        "body": {
+          "position": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.14": [
+              0,
+              3,
+              -3.5
+            ],
+            "0.35": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "animation.spider.death": {
+      "loop": false,
+      "animation_length": 0.45,
+      "bones": {
+        "body": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.4": [
+              0,
+              0,
+              180
+            ]
+          }
+        }
+      }
+    }
+  }
+}

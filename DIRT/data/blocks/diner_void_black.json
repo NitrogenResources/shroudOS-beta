@@ -1,0 +1,17 @@
+{
+  "id": "diner_void_black",
+  "numericId": 122,
+  "name": "WINDOW VOID",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "indestructible": true,
+  "faces": {
+    "all": {
+      "color": [0.02, 0.02, 0.02],
+      "texture": "diner_void_black.png"
+    }
+  },
+  "sounds": { "break": "stone_break", "place": "stone_place", "step": "stone_step" },
+  "acousticReflectance": 0.05
+}

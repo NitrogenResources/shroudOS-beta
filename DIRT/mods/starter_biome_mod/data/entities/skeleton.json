@@ -1,0 +1,83 @@
+{
+  "id": "skeleton",
+  "name": "SKELETON",
+  "hostile": true,
+  "humanoid": true,
+  "maxHealth": 20,
+  "speed": 2.2,
+  "chaseSpeed": 3.2,
+  "hitbox": {
+    "width": 0.62,
+    "height": 1.9
+  },
+  "senseMode": "sight",
+  "visionFovDot": 0.1,
+  "bumpDetectRange": 3,
+  "aggroRange": 24,
+  "leashRange": 34,
+  "attack": {
+    "damage": 3,
+    "range": 1.6,
+    "cooldown": 1.9,
+    "knockback": 3.5,
+    "ranged": {
+      "preferredRange": 10.5,
+      "retreatRange": 4.2,
+      "maxRange": 20,
+      "speed": 26,
+      "spread": 0.04,
+      "cooldown": 2,
+      "damage": 4
+    }
+  },
+  "lightReaction": {
+    "behavior": "sun_burn",
+    "threshold": 0.85,
+    "burnDamagePerSec": 2.5
+  },
+  "spawnRules": {
+    "biomes": [
+      "plains",
+      "forest",
+      "pine_valley",
+      "desert"
+    ],
+    "allowCaveSpawn": true,
+    "maxCount": 5,
+    "weight": 10,
+    "minDistFromPlayer": 16,
+    "maxDistFromPlayer": 46,
+    "minDistFromSpawn": 12,
+    "maxLightLevel": 0.45
+  },
+  "lootTable": [
+    {
+      "itemId": "bone",
+      "min": 0,
+      "max": 2,
+      "chance": 0.85
+    },
+    {
+      "itemId": "arrow",
+      "min": 0,
+      "max": 2,
+      "chance": 0.85
+    }
+  ],
+  "model": "skeleton.geo.json",
+  "animation": "skeleton.animation.json",
+  "texture": "skeleton.png",
+  "animations": {
+    "idle": "animation.skeleton.idle",
+    "walk": "animation.skeleton.walk",
+    "run": "animation.skeleton.run",
+    "attack": "animation.skeleton.attack",
+    "death": "animation.skeleton.death"
+  },
+  "sounds": {
+    "idle": "skeleton_idle",
+    "hurt": "mob_hurt",
+    "death": "mob_hurt",
+    "shoot": "bow_shoot"
+  }
+}

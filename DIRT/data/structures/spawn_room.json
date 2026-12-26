@@ -1,0 +1,31 @@
+{
+  "id": "spawn_room",
+  "kind": "procedural",
+  "size": [32, 12, 32],
+  "palette": {
+    "F": { "id": "yellow_floor", "meta": 0 },
+    "W": { "id": "yellow_wall", "meta": 0 },
+    "C": { "id": "yellow_ceiling", "meta": 0 },
+    "L": { "id": "flashing_light", "meta": 0 }
+  },
+  "blocks": [],
+  "placement": { "enabled": false, "biomes": ["default"], "dimension": "main" },
+  "proceduralConfig": {
+    "minX": -8,
+    "maxX": 23,
+    "minZ": -8,
+    "maxZ": 23,
+    "ceilY": 11,
+    "exitMin": 6,
+    "exitMax": 10,
+    "pillarRects": [
+      { "x0": -2, "x1": -1, "z0": -2, "z1": -1 },
+      { "x0": 16, "x1": 17, "z0": -2, "z1": -1 },
+      { "x0": -2, "x1": -1, "z0": 16, "z1": 17 },
+      { "x0": 16, "x1": 17, "z0": 16, "z1": 17 }
+    ],
+    "starterArteryReach": 44,
+    "starterArteryMin": 6,
+    "starterArteryMax": 10
+  }
+}

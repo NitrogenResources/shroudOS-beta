@@ -1,0 +1,27 @@
+{
+  "id": "elevator_floor",
+  "numericId": 81,
+  "name": "ELEVATOR FLOOR",
+  "solid": true,
+  "opaque": true,
+  "indestructible": true,
+  "tool": "pickaxe",
+  "breakTime": 4,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.16,
+        0.17,
+        0.19
+      ],
+      "texture": "elevator_floor.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.66
+}

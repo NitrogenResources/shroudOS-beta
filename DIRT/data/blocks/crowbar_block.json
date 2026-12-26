@@ -1,0 +1,72 @@
+{
+  "id": "crowbar_block",
+  "numericId": 145,
+  "name": "CROWBAR",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "components": {
+    "light_passthrough": true
+  },
+  "directional": true,
+  "dropSelf": false,
+  "dropsItem": "crowbar",
+  "breakTime": 0,
+  "defaultBreakTime": 0,
+  "maxStack": 1,
+  "collisionBox": [
+    [
+      0.125,
+      0,
+      0.0625,
+      0.875,
+      0.22,
+      0.9375
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.125,
+      0,
+      0.0625,
+      0.875,
+      0.22,
+      0.9375
+    ]
+  ],
+  "faces": {
+    "all": {
+      "color": [
+        0.78,
+        0.22,
+        0.18
+      ],
+      "texture": "crowbar_block.png"
+    },
+    "outline": {
+      "color": [
+        1.0,
+        0.9,
+        0.18
+      ],
+      "texture": "crowbar_block_outline.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "model": "crowbar_block.geo.json",
+  "itemTexture": "crowbar.png",
+  "acousticReflectance": 0.72,
+  "emitOffset": [
+    0,
+    -0.02,
+    0
+  ],
+  "interact": {
+    "type": "pickup_self",
+    "hudAction": "use"
+  }
+}

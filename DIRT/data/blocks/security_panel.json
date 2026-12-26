@@ -1,0 +1,95 @@
+{
+  "id": "security_panel",
+  "numericId": 99,
+  "name": "SECURITY PANEL",
+  "solid": true,
+  "opaque": false,
+  "shape": "security_panel",
+  "components": {
+    "light_passthrough": true,
+    "procedural_shape": true,
+    "console_screen": true,
+    "active_on_texture": true,
+    "box_icon": true
+  },
+  "directional": true,
+  "indestructible": true,
+  "breakTime": 999999,
+  "defaultBreakTime": 999999,
+  "dropSelf": false,
+  "emissive": true,
+  "lightLevel": 0.64,
+  "lightColor": [
+    0.22,
+    0.88,
+    0.96
+  ],
+  "collisionBox": [
+    [
+      0.04,
+      0,
+      0.06,
+      0.96,
+      0.98,
+      0.94
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.04,
+      0,
+      0.06,
+      0.96,
+      0.98,
+      0.94
+    ]
+  ],
+  "ambient_particle": "electrical_spark",
+  "ambient_interval": 3.5,
+  "ambient_sound": "workstation_hum",
+  "ambient_sound_interval": 4.8,
+  "maxStack": 16,
+  "faces": {
+    "all": {
+      "color": [
+        0.19,
+        0.23,
+        0.28
+      ],
+      "texture": "security_panel.png"
+    },
+    "front": {
+      "color": [
+        0.26,
+        0.48,
+        0.54
+      ],
+      "texture": "security_panel_front.png"
+    },
+    "on": {
+      "color": [
+        0.24,
+        0.78,
+        0.62
+      ],
+      "texture": "security_panel_on.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "model": "security_panel.geo.json",
+  "acousticReflectance": 0.66,
+  "emitOffset": [
+    0,
+    -0.48,
+    0
+  ],
+  "interact": {
+    "type": "open_ui",
+    "ui": "security_panel",
+    "hudAction": "use"
+  }
+}

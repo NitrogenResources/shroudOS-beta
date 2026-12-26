@@ -1,0 +1,20 @@
+{
+  "type": "velum:crafting_shaped",
+  "pattern": [
+    "MMM",
+    " P ",
+    " P "
+  ],
+  "key": {
+    "M": {
+      "item": "metal_scraps"
+    },
+    "P": {
+      "item": "oak_planks"
+    }
+  },
+  "result": {
+    "item": "hammer",
+    "count": 1
+  }
+}

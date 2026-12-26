@@ -1,0 +1,24 @@
+{
+  "id": "suburb_house_chest",
+  "slots": 8,
+  "maxPopulatedSlots": 6,
+  "flagPrefix": "shcst",
+  "hashSeed": 9911,
+  "countHashSeed": 9917,
+  "rolls": [
+    { "id": "almond_water", "min": 1, "max": 2, "chance": 0.68 },
+    { "id": "snack_bar", "min": 1, "max": 3, "chance": 0.72 },
+    { "id": "coin", "min": 2, "max": 7, "chance": 0.64 },
+    { "id": "battery", "min": 1, "max": 2, "chance": 0.54 },
+    { "id": "berries", "min": 2, "max": 5, "chance": 0.42 },
+    { "id": "wires", "min": 1, "max": 3, "chance": 0.38 },
+    { "id": "marker", "min": 1, "max": 1, "chance": 0.28 },
+    { "id": "lockpick", "min": 1, "max": 2, "chance": 0.46 },
+    { "id": "flashlight", "min": 1, "max": 1, "chance": 0.22, "chargeMin": 65, "chargeSpan": 45 },
+    { "id": "hammer", "min": 1, "max": 1, "chance": 0.14 }
+  ],
+  "fallback": [
+    { "slot": 0, "id": "snack_bar", "count": 2 },
+    { "slot": 1, "id": "coin", "count": 3 }
+  ]
+}

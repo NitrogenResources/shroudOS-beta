@@ -1,0 +1,23 @@
+{
+  "id": "hotel_chest",
+  "slots": 8,
+  "maxPopulatedSlots": 6,
+  "flagPrefix": "hchest",
+  "hashSeed": 8801,
+  "countHashSeed": 8833,
+  "rolls": [
+    { "id": "almond_water", "min": 1, "max": 2, "chance": 0.72 },
+    { "id": "water_bottle", "min": 1, "max": 2, "chance": 0.65 },
+    { "id": "canned_food", "min": 1, "max": 2, "chance": 0.62 },
+    { "id": "coin", "min": 2, "max": 6, "chance": 0.78 },
+    { "id": "battery", "min": 1, "max": 2, "chance": 0.45 },
+    { "id": "bandage", "min": 1, "max": 2, "chance": 0.5 },
+    { "id": "marker", "min": 1, "max": 1, "chance": 0.28 },
+    { "id": "lockpick", "min": 1, "max": 2, "chance": 0.38 },
+    { "id": "flashlight", "min": 1, "max": 1, "chance": 0.16, "charge": 75 }
+  ],
+  "fallback": [
+    { "slot": 0, "id": "almond_water", "count": 1 },
+    { "slot": 1, "id": "coin", "count": 3 }
+  ]
+}

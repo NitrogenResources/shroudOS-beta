@@ -1,0 +1,120 @@
+{
+  "id": "faceling",
+  "name": "FACELING",
+  "hostile": false,
+  "neutral": true,
+  "maxHealth": 28,
+  "damage_particle": "blood",
+  "speed": 3.1,
+  "chaseSpeed": 5.4,
+  "hitbox": {
+    "width": 0.65,
+    "height": 1.85
+  },
+  "spotRange": 20,
+  "aggroRange": 24,
+  "leashRange": 30,
+  "runawayDespawnDist": 26,
+  "attack": {
+    "damage": 6,
+    "range": 1.95,
+    "cooldown": 0.88,
+    "knockback": 5.5
+  },
+  "lookReaction": {
+    "behavior": "freeze",
+    "fovDot": 0.9,
+    "maxDistance": 22,
+    "chaseSpeedMult": 0,
+    "hurtOnLook": 0
+  },
+  "lightReaction": {
+    "behavior": "none"
+  },
+  "spawnRules": {
+    "biomes": [
+      "suburb",
+      "hotel",
+      "arcade",
+      "office"
+    ],
+    "dayOnly": true,
+    "weight": 10,
+    "maxCount": 5,
+    "minDistFromPlayer": 14,
+    "maxDistFromPlayer": 40,
+    "minDistFromSpawn": 16,
+    "maxLightLevel": 1,
+    "biomeOverrides": {
+      "arcade": {
+        "maxCount": 20,
+        "minDistFromPlayer": 7,
+        "maxDistFromPlayer": 36,
+        "attempts": 28,
+        "maxSpawnsPerTick": 3
+      },
+      "hotel_garage": {
+        "maxCount": 6,
+        "spawnChance": 0.92,
+        "minDistFromPlayer": 14,
+        "maxDistFromPlayer": 42,
+        "maxLightLevel": 1.0,
+        "attempts": 14,
+        "maxSpawnsPerTick": 2,
+        "substructureMinY": 8,
+        "substructureMaxY": 13
+      }
+    }
+  },
+  "lootTable": [
+    {
+      "itemId": "coin",
+      "min": 1,
+      "max": 3,
+      "chance": 0.5
+    },
+    {
+      "itemId": "almond_water",
+      "min": 1,
+      "max": 1,
+      "chance": 0.2
+    },
+    {
+      "itemId": "wires",
+      "min": 1,
+      "max": 2,
+      "chance": 0.3
+    }
+  ],
+  "sounds": {
+    "idle": "faceling_idle",
+    "aggro": "faceling_aggro",
+    "attack": "faceling_attack",
+    "hurt": "faceling_hurt",
+    "death": "faceling_death"
+  },
+  "model": "faceling.geo.json",
+  "animation": "humanoid.animation.json",
+  "texture": "faceling.png",
+  "variants": [
+    "faceling.png",
+    "faceling_tan.png",
+    "faceling_crimson.png",
+    "faceling_suit.png"
+  ],
+  "animations": {
+    "idle": "animation.humanoid.idle",
+    "walk": "animation.humanoid.walk",
+    "run": "animation.humanoid.run",
+    "jump": "animation.humanoid.jump",
+    "airborne": "animation.humanoid.airborne",
+    "land": "animation.humanoid.land",
+    "attack": "animation.humanoid.attack",
+    "frozen": "animation.humanoid.frozen",
+    "arcade": "animation.humanoid.arcade",
+    "death": "animation.humanoid.death"
+  },
+  "components": {
+    "arcade_aggro_toast": true
+  }
+}

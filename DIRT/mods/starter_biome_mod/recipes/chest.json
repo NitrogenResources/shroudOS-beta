@@ -1,0 +1,18 @@
+{
+  "type": "velum:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "P P",
+    "PPP"
+  ],
+  "key": {
+    "P": [
+      "oak_planks",
+      "pine_planks"
+    ]
+  },
+  "result": {
+    "item": "chest",
+    "count": 1
+  }
+}

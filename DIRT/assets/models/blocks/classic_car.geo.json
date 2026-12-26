@@ -1,0 +1,47 @@
+{
+  "format_version": "1.12.0",
+  "velum:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.classic_car",
+        "texture_width": 256,
+        "texture_height": 256,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 2,
+        "visible_bounds_offset": [0, 0.75, 0]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [0, 0, 0],
+          "cubes": [
+            {
+              "origin": [-7, 2, -16],
+              "size": [14, 6, 32],
+              "uv": {
+                "north": { "uv": [0, 0], "uv_size": [64, 32] },
+                "south": { "uv": [0, 0], "uv_size": [64, 32] },
+                "east":  { "uv": [0, 0], "uv_size": [128, 32] },
+                "west":  { "uv": [0, 0], "uv_size": [128, 32] },
+                "up":    { "uv": [0, 0], "uv_size": [64, 128] },
+                "down":  { "uv": [192, 224], "uv_size": [64, 32] }
+              }
+            },
+            {
+              "origin": [-6, 8, -9],
+              "size": [12, 5, 16],
+              "uv": {
+                "north": { "uv": [0, 192], "uv_size": [64, 64] },
+                "south": { "uv": [0, 192], "uv_size": [64, 64] },
+                "east":  { "uv": [0, 192], "uv_size": [64, 64] },
+                "west":  { "uv": [0, 192], "uv_size": [64, 64] },
+                "up":    { "uv": [0, 0], "uv_size": [64, 64] },
+                "down":  { "uv": [192, 224], "uv_size": [64, 32] }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

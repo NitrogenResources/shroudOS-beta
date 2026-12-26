@@ -1,0 +1,122 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.diner_patron.idle": {
+      "loop": true,
+      "animation_length": 4.0,
+      "bones": {
+        "head": {
+          "rotation": [6, -12, 4]
+        },
+        "left_arm": {
+          "rotation": [-52, 10, 4]
+        },
+        "right_arm": {
+          "rotation": [-34, -8, -4]
+        }
+      }
+    },
+    "animation.diner_patron.frozen": {
+      "loop": true,
+      "animation_length": 2.0,
+      "bones": {
+        "head": {
+          "rotation": [8, 0, -6]
+        },
+        "left_arm": {
+          "rotation": [-68, 14, 0]
+        },
+        "right_arm": {
+          "rotation": [-22, -6, 0]
+        }
+      }
+    },
+    "animation.diner_patron.walk": {
+      "loop": true,
+      "animation_length": 0.9,
+      "bones": {
+        "body": {
+          "rotation": [10, 0, 0]
+        },
+        "head": {
+          "rotation": [-8, 0, 12]
+        },
+        "left_arm": {
+          "rotation": [-74, 8, -4]
+        },
+        "right_arm": {
+          "rotation": [-70, -8, 4]
+        },
+        "left_leg": {
+          "rotation": ["math.sin(q.anim_time * 400) * 26", 0, 0]
+        },
+        "right_leg": {
+          "rotation": ["math.sin(q.anim_time * 400) * -26", 0, 0]
+        }
+      }
+    },
+    "animation.diner_patron.run": {
+      "loop": true,
+      "animation_length": 0.6,
+      "bones": {
+        "body": {
+          "rotation": [16, 0, 0]
+        },
+        "head": {
+          "rotation": [-14, 0, -10]
+        },
+        "left_arm": {
+          "rotation": [-86, 12, 0]
+        },
+        "right_arm": {
+          "rotation": [-84, -12, 0]
+        },
+        "left_leg": {
+          "rotation": ["math.sin(q.anim_time * 600) * 34", 0, 0]
+        },
+        "right_leg": {
+          "rotation": ["math.sin(q.anim_time * 600) * -34", 0, 0]
+        }
+      }
+    },
+    "animation.diner_patron.attack": {
+      "loop": false,
+      "animation_length": 0.5,
+      "bones": {
+        "left_arm": {
+          "rotation": [-95, 0, 0]
+        },
+        "right_arm": {
+          "rotation": [-95, 0, 0]
+        }
+      }
+    },
+    "animation.diner_patron.death": {
+      "loop": false,
+      "animation_length": 0.6,
+      "bones": {
+        "body": {
+          "rotation": [90, 0, 0]
+        }
+      }
+    },
+    "animation.diner_patron.jumpscare": {
+      "loop": false,
+      "animation_length": 0.55,
+      "bones": {
+        "body": {
+          "rotation": [18, 0, 0]
+        },
+        "head": {
+          "rotation": [-16, 0, 20]
+        },
+        "left_arm": {
+          "rotation": [-108, -18, -28]
+        },
+        "right_arm": {
+          "rotation": [-108, 18, 28]
+        }
+      }
+    }
+  }
+}

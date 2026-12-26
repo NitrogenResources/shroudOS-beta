@@ -1,0 +1,88 @@
+{
+  "id": "ammo_box",
+  "numericId": 104,
+  "name": "AMMO BOX",
+  "solid": true,
+  "opaque": false,
+  "shape": "chest",
+  "components": {
+    "light_passthrough": true,
+    "procedural_shape": true,
+    "box_icon": true,
+    "container": {
+      "lootable": true,
+      "lockable": false
+    }
+  },
+  "directional": true,
+  "isContainer": true,
+  "slots": 4,
+  "allowedItems": [
+    "pistol_ammo"
+  ],
+  "collisionBox": [
+    0.0625,
+    0,
+    0.0625,
+    0.9375,
+    0.5625,
+    0.9375
+  ],
+  "selectionBox": [
+    0.0625,
+    0,
+    0.0625,
+    0.9375,
+    0.5625,
+    0.9375
+  ],
+  "tool": "pickaxe",
+  "breakTime": 1.4,
+  "defaultBreakTime": 2,
+  "maxStack": 16,
+  "faces": {
+    "all": {
+      "color": [
+        0.28,
+        0.34,
+        0.22
+      ],
+      "texture": "ammo_box_side.png"
+    },
+    "front": {
+      "color": [
+        0.32,
+        0.38,
+        0.24
+      ],
+      "texture": "ammo_box_front.png"
+    },
+    "top": {
+      "color": [
+        0.3,
+        0.36,
+        0.22
+      ],
+      "texture": "ammo_box_top.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step",
+    "open": "ammo_box_open",
+    "close": "ammo_box_close"
+  },
+  "entityRender": true,
+  "entityTexture": "ammo_box.png",
+  "animation": "ammo_box.animation.json",
+  "model": "ammo_box.geo.json",
+  "acousticReflectance": 0.66,
+  "interact": {
+    "type": "open_container",
+    "hudAction": "open"
+  },
+  "placement": {
+    "faceTowardPlayer": true
+  }
+}

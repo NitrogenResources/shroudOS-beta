@@ -1,0 +1,84 @@
+{
+  "id": "server_rack",
+  "numericId": 59,
+  "name": "SERVER RACK",
+  "solid": true,
+  "opaque": false,
+  "shape": "server_rack",
+  "components": {
+    "light_passthrough": true,
+    "procedural_shape": true,
+    "console_screen": true,
+    "box_icon": true
+  },
+  "directional": true,
+  "collisionBox": [
+    [
+      0.08,
+      0,
+      0.08,
+      0.92,
+      1,
+      0.92
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.08,
+      0,
+      0.08,
+      0.92,
+      1,
+      0.92
+    ]
+  ],
+  "tool": "pickaxe",
+  "breakTime": 1.4,
+  "defaultBreakTime": 3,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.16,
+        0.19,
+        0.22
+      ],
+      "texture": "server_rack_side.png"
+    },
+    "front": {
+      "color": [
+        0.18,
+        0.22,
+        0.26
+      ],
+      "texture": "server_rack_front.png",
+      "animAtlas": {
+        "texture": "server_rack_front_atlas.png",
+        "cols": 8,
+        "rows": 4,
+        "count": 32,
+        "speed": 0.35
+      }
+    },
+    "top": {
+      "color": [
+        0.15,
+        0.18,
+        0.2
+      ],
+      "texture": "server_rack_top.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "model": "server_rack.geo.json",
+  "acousticSemiTransparent": true,
+  "acousticReflectance": 0.88,
+  "placement": {
+    "faceTowardPlayer": true
+  },
+  "minToolTier": 2
+}

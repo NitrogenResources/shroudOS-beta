@@ -1,0 +1,25 @@
+{
+  "id": "arcade_floor",
+  "numericId": 82,
+  "name": "ARCADE FLOOR",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.09,
+        0.1,
+        0.14
+      ],
+      "texture": "arcade_floor.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "cloth_step"
+  },
+  "acousticReflectance": 0.66,
+  "minToolTier": 1
+}

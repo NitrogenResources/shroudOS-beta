@@ -1,0 +1,67 @@
+{
+  "id": "vance_boss",
+  "name": "DR. JULIAN VANCE",
+  "hostile": true,
+  "persistent": true,
+  "maxHealth": 260,
+  "damageResistance": 0.18,
+  "knockbackResistance": 0.72,
+  "damage_particle": "blood",
+  "speed": 2.6,
+  "chaseSpeed": 3.6,
+  "hitbox": { "width": 0.96, "height": 2.75 },
+  "senseMode": "sight",
+  "trackThroughWalls": true,
+  "preferDark": false,
+  "searchAtLastKnown": true,
+  "visionFovDot": -1.0,
+  "hearingRange": 64,
+  "bumpDetectRange": 4.0,
+  "loseSightTime": 60.0,
+  "aggroRange": 64,
+  "leashRange": 96,
+  "idleSoundMinGap": 5.5,
+  "idleSoundMaxGap": 10.5,
+  "attack": {
+    "damage": 9,
+    "range": 2.9,
+    "cooldown": 1.08,
+    "knockback": 8.8
+  },
+  "lookReaction": {
+    "behavior": "none"
+  },
+  "lightReaction": {
+    "behavior": "none"
+  },
+  "spawnRules": null,
+  "lootTable": [],
+  "model": "vance_boss.geo.json",
+  "animation": "vance_boss.animation.json",
+  "texture": "vance_boss.png",
+  "emissiveAlpha": "cutout",
+  "emissiveIntensity": 1.85,
+  "emissiveAnim": [1.0, 1.48, 0.88, 0.36],
+  "animations": {
+    "idle": "animation.vance_boss.idle",
+    "walk": "animation.vance_boss.walk",
+    "run": "animation.vance_boss.run",
+    "swim": "animation.vance_boss.walk",
+    "jump": "animation.vance_boss.jump",
+    "airborne": "animation.vance_boss.airborne",
+    "land": "animation.vance_boss.land",
+    "attack": "animation.vance_boss.attack",
+    "frozen": "animation.vance_boss.idle",
+    "death": "animation.vance_boss.death"
+  },
+  "sounds": {
+    "idle": "vance_idle",
+    "aggro": "vance_aggro",
+    "attack": "vance_attack",
+    "hurt": "vance_hurt",
+    "death": "vance_death"
+  },
+  "components": {
+    "persistent": true
+  }
+}

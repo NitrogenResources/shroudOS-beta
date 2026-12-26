@@ -1,0 +1,17 @@
+{
+  "type": "velum:crafting_shaped",
+  "pattern": [
+    "PP",
+    "PP"
+  ],
+  "key": {
+    "P": [
+      "oak_planks",
+      "pine_planks"
+    ]
+  },
+  "result": {
+    "item": "crafting_table",
+    "count": 1
+  }
+}

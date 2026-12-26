@@ -1,0 +1,119 @@
+{
+  "id": "pipe",
+  "numericId": 37,
+  "name": "PIPE",
+  "solid": true,
+  "opaque": false,
+  "shape": "pipe",
+  "components": {
+    "light_passthrough": true,
+    "procedural_shape": true
+  },
+  "directional": true,
+  "collisionBoxStates": {
+    "0": [
+      0.3,
+      0,
+      0.3,
+      0.7,
+      1,
+      0.7
+    ],
+    "1": [
+      0,
+      0.3,
+      0.3,
+      1,
+      0.7,
+      0.7
+    ],
+    "2": [
+      0.3,
+      0.3,
+      0,
+      0.7,
+      0.7,
+      1
+    ],
+    "default": [
+      0.25,
+      0.25,
+      0.25,
+      0.75,
+      0.75,
+      0.75
+    ]
+  },
+  "selectionBoxStates": {
+    "0": [
+      0.25,
+      0,
+      0.25,
+      0.75,
+      1,
+      0.75
+    ],
+    "1": [
+      0,
+      0.25,
+      0.25,
+      1,
+      0.75,
+      0.75
+    ],
+    "2": [
+      0.25,
+      0.25,
+      0,
+      0.75,
+      0.75,
+      1
+    ],
+    "default": [
+      0.25,
+      0.25,
+      0.25,
+      0.75,
+      0.75,
+      0.75
+    ]
+  },
+  "tool": "pickaxe",
+  "breakTime": 1.1,
+  "defaultBreakTime": 2.5,
+  "ambient_sound": "pipe_steam",
+  "ambient_particle": "pipe_drip",
+  "ambient_interval": 6.5,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.52,
+        0.56,
+        0.6
+      ],
+      "texture": "pipe.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "model": "pipe.geo.json",
+  "acousticReflectance": 0.88,
+  "emitOffset": [
+    0,
+    -0.08,
+    0
+  ],
+  "placement": {
+    "axisRotatable": true
+  },
+  "minToolTier": 2,
+  "ambient_interval_min": 2.4,
+  "ambient_interval_max": 12.5,
+  "ambient_chance": 0.65,
+  "ambient_sound_chance": 0.35,
+  "ambient_sound_interval": 2.5
+}

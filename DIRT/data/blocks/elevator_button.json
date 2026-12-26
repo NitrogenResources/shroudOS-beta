@@ -1,0 +1,63 @@
+{
+  "id": "elevator_button",
+  "numericId": 75,
+  "name": "CALL BUTTON",
+  "solid": false,
+  "opaque": false,
+  "shape": "model",
+  "components": {
+    "light_passthrough": true
+  },
+  "directional": true,
+  "indestructible": true,
+  "collisionBox": [],
+  "selectionBox": [
+    0.31,
+    0.25,
+    0,
+    0.69,
+    0.75,
+    0.16
+  ],
+  "tool": "pickaxe",
+  "breakTime": 1.2,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.34,
+        0.35,
+        0.38
+      ],
+      "texture": "elevator_button.png"
+    },
+    "indicator": {
+      "color": [
+        0.96,
+        0.74,
+        0.28
+      ],
+      "texture": "elevator_button_lit.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "model": "elevator_button.geo.json",
+  "acousticReflectance": 0.66,
+  "emitOffset": [
+    0,
+    -0.02,
+    0
+  ],
+  "interact": {
+    "type": "elevator_button",
+    "hudAction": "use"
+  },
+  "placement": {
+    "attachWallFace": true,
+    "wallAttachFlip": true
+  }
+}

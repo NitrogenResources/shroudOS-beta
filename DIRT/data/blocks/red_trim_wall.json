@@ -1,0 +1,52 @@
+{
+  "id": "red_trim_wall",
+  "name": "SECTOR BULKHEAD",
+  "solid": true,
+  "shape": "cube",
+  "tool": "pickaxe",
+  "breakTime": 3,
+  "defaultBreakTime": 3.4,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.74,
+        0.52,
+        0.54
+      ],
+      "texture": "red_trim_wall.png",
+      "connectedTexture": "red_trim_wall_connected.png"
+    },
+    "top": {
+      "color": [
+        0.58,
+        0.52,
+        0.54
+      ],
+      "texture": "red_trim_top.png"
+    },
+    "bottom": {
+      "color": [
+        0.48,
+        0.44,
+        0.46
+      ],
+      "texture": "red_trim_top.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.86,
+  "proceduralWall": true,
+  "minToolTier": 2,
+  "components": {
+    "grunge": {
+      "dirt": 0.65,
+      "rust": 0.52,
+      "blood": 0.28
+    }
+  }
+}

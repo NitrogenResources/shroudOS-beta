@@ -1,0 +1,60 @@
+{
+  "id": "cactus",
+  "name": "CACTUS",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "breakTime": 0.4,
+  "faces": {
+    "top": {
+      "color": [
+        0.3,
+        0.68,
+        0.26
+      ],
+      "texture": "cactus_top.png"
+    },
+    "bottom": {
+      "color": [
+        0.24,
+        0.56,
+        0.2
+      ],
+      "texture": "cactus_top.png"
+    },
+    "side": {
+      "color": [
+        0.24,
+        0.58,
+        0.22
+      ],
+      "texture": "cactus_side.png"
+    }
+  },
+  "sounds": {
+    "break": "cloth_step",
+    "place": "cloth_step",
+    "step": "cloth_step"
+  },
+  "acousticReflectance": 0.72,
+  "opaque": false,
+  "components": {
+    "light_passthrough": true
+  },
+  "collisionBox": [
+    0.0625,
+    0,
+    0.0625,
+    0.9375,
+    1,
+    0.9375
+  ],
+  "selectionBox": [
+    0.0625,
+    0,
+    0.0625,
+    0.9375,
+    1,
+    0.9375
+  ]
+}

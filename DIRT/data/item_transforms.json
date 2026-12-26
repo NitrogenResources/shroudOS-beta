@@ -1,0 +1,654 @@
+{
+  "rotationOrder": "YXZ",
+  "firstPerson": {
+    "types": {
+      "default": {
+        "offset": [
+          0,
+          0.18,
+          -0.06
+        ],
+        "rotation": [
+          0,
+          -40,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "block": {
+        "offset": [
+          0,
+          0.17,
+          -0.06
+        ],
+        "rotation": [
+          0,
+          -5,
+          0
+        ],
+        "scale": [
+          0.85,
+          0.85,
+          0.85
+        ]
+      },
+      "entity_block": {
+        "offset": [
+          0,
+          0.14,
+          -0.08
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.85,
+          0.85,
+          0.85
+        ]
+      },
+      "model3d": {
+        "offset": [
+          -0.06,
+          0.08,
+          -0.18
+        ],
+        "rotation": [
+          -6,
+          -1,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "tool": {
+        "offset": [
+          0,
+          0.24,
+          -0.06
+        ],
+        "rotation": [
+          0,
+          -72,
+          45
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "sword": {
+        "offset": [
+          0,
+          0.24,
+          -0.06
+        ],
+        "rotation": [
+          0,
+          -72,
+          45
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "hammer": {
+        "offset": [
+          0,
+          0.24,
+          -0.06
+        ],
+        "rotation": [
+          0,
+          -72,
+          45
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "items": {
+      "pistol": {
+        "offset": [
+          -0.04,
+          0.09,
+          -0.25
+        ],
+        "rotation": [
+          -2,
+          2,
+          0
+        ],
+        "scale": [
+          1.06,
+          1.06,
+          1.06
+        ]
+      },
+      "pistol_flashlight": {
+        "offset": [
+          -0.04,
+          0.09,
+          -0.25
+        ],
+        "rotation": [
+          -2,
+          2,
+          0
+        ],
+        "scale": [
+          1.06,
+          1.06,
+          1.06
+        ]
+      },
+      "party_popper": {
+        "offset": [
+          -0.04,
+          0.12,
+          -0.06
+        ],
+        "rotation": [
+          -12,
+          18,
+          6
+        ],
+        "scale": [
+          0.92,
+          0.92,
+          0.92
+        ]
+      },
+      "strobe_flare": {
+        "offset": [
+          -0.04,
+          0.12,
+          -0.06
+        ],
+        "rotation": [
+          -12,
+          18,
+          6
+        ],
+        "scale": [
+          0.92,
+          0.92,
+          0.92
+        ]
+      },
+      "controller": {
+        "offset": [
+          -0.03,
+          0.08,
+          -0.04
+        ],
+        "rotation": [
+          -16,
+          -20,
+          4
+        ],
+        "scale": [
+          0.88,
+          0.88,
+          0.88
+        ]
+      },
+      "party_launcher": {
+        "offset": [
+          -0.02,
+          0.14,
+          -0.22
+        ],
+        "rotation": [
+          -4,
+          2,
+          0
+        ],
+        "scale": [
+          1.35,
+          1.35,
+          1.35
+        ]
+      },
+      "crowbar": {
+        "offset": [
+          0,
+          0.24,
+          -0.06
+        ],
+        "rotation": [
+          0,
+          -72,
+          45
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "energy_drink": {
+        "offset": [
+          -0.02,
+          0.08,
+          -0.04
+        ],
+        "rotation": [
+          0,
+          164,
+          0
+        ],
+        "scale": [
+          0.92,
+          0.92,
+          0.92
+        ]
+      },
+      "almond_water": {
+        "offset": [
+          -0.02,
+          0.08,
+          -0.04
+        ],
+        "rotation": [
+          0,
+          164,
+          0
+        ],
+        "scale": [
+          0.92,
+          0.92,
+          0.92
+        ]
+      }
+    }
+  },
+  "thirdPerson": {
+    "types": {
+      "default": {
+        "offset": [
+          0.375,
+          0.87,
+          -0.25
+        ],
+        "rotation": [
+          90,
+          174,
+          -10
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "holdPose": "hold_item",
+        "holdWeight": 0.75
+      },
+      "block": {
+        "offset": [
+          0.375,
+          0.88,
+          -0.16
+        ],
+        "rotation": [
+          28,
+          200,
+          0
+        ],
+        "scale": [
+          0.75,
+          0.75,
+          0.75
+        ],
+        "holdPose": "hold_item",
+        "holdWeight": 0.75
+      },
+      "model3d_block": {
+        "offset": [
+          0.375,
+          0.88,
+          -0.16
+        ],
+        "rotation": [
+          16,
+          198,
+          0
+        ],
+        "scale": [
+          0.95,
+          0.95,
+          0.95
+        ],
+        "holdPose": "hold_item",
+        "holdWeight": 0.75
+      },
+      "model3d": {
+        "offset": [
+          0.375,
+          0.88,
+          -0.15
+        ],
+        "rotation": [
+          -8,
+          0,
+          0
+        ],
+        "scale": [
+          0.95,
+          0.95,
+          0.95
+        ],
+        "holdPose": "hold_item",
+        "holdWeight": 0.75
+      },
+      "tool": {
+        "offset": [
+          0.375,
+          0.87,
+          -0.1
+        ],
+        "rotation": [
+          0,
+          -90,
+          151.2
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "postOffset": [
+          0.14,
+          0.1,
+          0
+        ],
+        "holdPose": "hold_item",
+        "holdWeight": 0.75
+      },
+      "sword": {
+        "offset": [
+          0.375,
+          0.84,
+          -0.04
+        ],
+        "rotation": [
+          0,
+          -90,
+          136.8
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "postOffset": [
+          0.15,
+          0.15,
+          0
+        ],
+        "holdPose": "hold_sword",
+        "holdWeight": 0.9
+      },
+      "hammer": {
+        "offset": [
+          0.375,
+          0.84,
+          -0.04
+        ],
+        "rotation": [
+          0,
+          -90,
+          136.8
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "postOffset": [
+          0.15,
+          0.15,
+          0
+        ],
+        "holdPose": "hold_sword",
+        "holdWeight": 0.9
+      },
+      "gun": {
+        "offset": [
+          0.375,
+          0.85,
+          -0.14
+        ],
+        "rotation": [
+          -86,
+          0,
+          0
+        ],
+        "scale": [
+          0.92,
+          0.92,
+          0.92
+        ],
+        "holdPose": "hold_pistol",
+        "holdWeight": 1
+      }
+    },
+    "items": {
+      "hammer": {
+        "offset": [
+          0.375,
+          0.84,
+          -0.04
+        ],
+        "rotation": [
+          0,
+          -90,
+          136.8
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "postOffset": [
+          0.15,
+          0.15,
+          0
+        ],
+        "holdPose": "hold_sword",
+        "holdWeight": 0.9
+      },
+      "pistol": {
+        "offset": [
+          0.375,
+          0.85,
+          -0.14
+        ],
+        "rotation": [
+          -86,
+          0,
+          0
+        ],
+        "scale": [
+          0.92,
+          0.92,
+          0.92
+        ],
+        "holdPose": "hold_pistol",
+        "holdWeight": 1
+      },
+      "pistol_flashlight": {
+        "offset": [
+          0.375,
+          0.85,
+          -0.14
+        ],
+        "rotation": [
+          -86,
+          0,
+          0
+        ],
+        "scale": [
+          0.92,
+          0.92,
+          0.92
+        ],
+        "holdPose": "hold_pistol",
+        "holdWeight": 1
+      },
+      "party_popper": {
+        "offset": [
+          0.375,
+          0.94,
+          -0.15
+        ],
+        "rotation": [
+          -22,
+          24,
+          0
+        ],
+        "scale": [
+          0.85,
+          0.85,
+          0.85
+        ],
+        "holdPose": "hold_item",
+        "holdWeight": 0.75
+      },
+      "strobe_flare": {
+        "offset": [
+          0.375,
+          0.94,
+          -0.15
+        ],
+        "rotation": [
+          -22,
+          24,
+          0
+        ],
+        "scale": [
+          0.85,
+          0.85,
+          0.85
+        ],
+        "holdPose": "hold_item",
+        "holdWeight": 0.75
+      },
+      "controller": {
+        "offset": [
+          0.365,
+          0.94,
+          -0.14
+        ],
+        "rotation": [
+          -28,
+          -16,
+          4
+        ],
+        "scale": [
+          0.80,
+          0.80,
+          0.80
+        ],
+        "holdPose": "hold_item",
+        "holdWeight": 0.78
+      },
+      "party_launcher": {
+        "offset": [
+          0.375,
+          0.86,
+          -0.18
+        ],
+        "rotation": [
+          -86,
+          0,
+          0
+        ],
+        "scale": [
+          1.15,
+          1.15,
+          1.15
+        ],
+        "holdPose": "hold_pistol",
+        "holdWeight": 1
+      },
+      "crowbar": {
+        "offset": [
+          0.375,
+          0.84,
+          -0.04
+        ],
+        "rotation": [
+          0,
+          -90,
+          136.8
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "postOffset": [
+          0.15,
+          0.15,
+          0
+        ],
+        "holdPose": "hold_sword",
+        "holdWeight": 0.9
+      },
+      "energy_drink": {
+        "offset": [
+          0.375,
+          0.88,
+          -0.14
+        ],
+        "rotation": [
+          0,
+          180,
+          0
+        ],
+        "scale": [
+          0.9,
+          0.9,
+          0.9
+        ],
+        "holdPose": "hold_item",
+        "holdWeight": 0.75
+      },
+      "almond_water": {
+        "offset": [
+          0.375,
+          0.88,
+          -0.14
+        ],
+        "rotation": [
+          0,
+          180,
+          0
+        ],
+        "scale": [
+          0.9,
+          0.9,
+          0.9
+        ],
+        "holdPose": "hold_item",
+        "holdWeight": 0.75
+      }
+    }
+  }
+}

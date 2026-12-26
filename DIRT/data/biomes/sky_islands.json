@@ -1,0 +1,37 @@
+{
+  "id": "sky_islands",
+  "name": "REM Pocket // Floating Isles",
+  "dimension": "dream_sky_islands",
+  "builtin": true,
+  "enabled": true,
+  "floorBlock": "grass",
+  "wallBlock": "stone",
+  "ceilingBlock": "air",
+  "lightBlock": "wooden_lamp_post",
+  "ceilingHeight": 120,
+  "waterLevel": 0,
+  "regionScale": 0.01,
+  "spawnThreshold": 0,
+  "outdoor": true,
+  "rainEligible": false,
+  "ambientColor": [
+    0.045,
+    0.048,
+    0.056
+  ],
+  "fogColor": [
+    0.22,
+    0.36,
+    0.52
+  ],
+  "ambientMinGap": 4,
+  "ambientMaxGap": 12,
+  "ambientVolMin": 0.25,
+  "ambientVolMax": 0.45,
+  "ambientFallback": "forest",
+  "wallText": {
+    "enabled": false,
+    "messages": []
+  },
+  "notes": "Lush floating grass, dirt, and stone islands with woodland foliage, pine trees, and drifting balloons under a natural cycling outdoor sky."
+}

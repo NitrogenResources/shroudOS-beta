@@ -1,0 +1,49 @@
+{
+  "appId": "com.realityforge.studio",
+  "productName": "Reality Forge",
+  "asar": false,
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist/**/*",
+    "blockbench clone/server.mjs",
+    "blockbench clone/apiHandlers.mjs",
+    "blockbench clone/electron-main.cjs",
+    "blockbench clone/reality-forge-icon.png",
+    "package.json"
+  ],
+  "extraMetadata": {
+    "name": "reality-forge",
+    "version": "1.0.0",
+    "main": "blockbench clone/electron-main.cjs"
+  },
+  "win": {
+    "icon": "blockbench clone/reality-forge-icon.png",
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      },
+      {
+        "target": "portable",
+        "arch": ["x64"]
+      }
+    ]
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "Reality Forge"
+  },
+  "mac": {
+    "icon": "blockbench clone/reality-forge-icon.png",
+    "target": ["dmg"]
+  },
+  "linux": {
+    "icon": "blockbench clone/reality-forge-icon.png",
+    "target": ["AppImage"]
+  }
+}

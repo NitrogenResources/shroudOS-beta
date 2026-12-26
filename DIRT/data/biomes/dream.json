@@ -1,0 +1,45 @@
+{
+  "id": "dream",
+  "name": "REM Pocket // The Amalgam",
+  "dimension": "dream",
+  "builtin": true,
+  "enabled": true,
+  "floorBlock": "castle_brick",
+  "wallBlock": "castle_brick",
+  "ceilingBlock": "castle_brick",
+  "lightBlock": "candelabra",
+  "pillarBlock": "castle_pillar",
+  "trimBlock": "castle_carpet",
+  "ceilingHeight": 12,
+  "corridorScale": 16,
+  "corridorWidth": 4,
+  "wallDensity": 0.25,
+  "roomChance": 0.5,
+  "pillarDensity": 0.4,
+  "voidChance": 0.35,
+  "lightSpacing": 6,
+  "propDensity": 0.7,
+  "waterLevel": 0,
+  "regionScale": 0.005,
+  "spawnThreshold": 0,
+  "outdoor": false,
+  "ambientColor": [
+    0.52,
+    0.28,
+    0.48
+  ],
+  "fogColor": [
+    0.72,
+    0.18,
+    0.56
+  ],
+  "ambientMinGap": 3,
+  "ambientMaxGap": 10,
+  "ambientVolMin": 0.38,
+  "ambientVolMax": 0.58,
+  "wallText": {
+    "enabled": false,
+    "messages": []
+  },
+  "notes": "Astral violet citadel guarding the Black Blade pedestal over void chasms."
+}

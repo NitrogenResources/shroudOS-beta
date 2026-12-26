@@ -1,0 +1,44 @@
+{
+  "id": "hell",
+  "name": "ANOMALY // HELL",
+  "builtin": true,
+  "halfExtent": null,
+  "defaultBiome": "default",
+  "outdoor": false,
+  "lightsOutEnabled": false,
+  "rainEnabled": false,
+  "ephemeral": true,
+  "persistChunks": false,
+  "persistentWaypoints": false,
+  "allowProceduralWallText": true,
+  "biomeGlitchEnabled": true,
+  "franticLights": false,
+  "topCapY": 31,
+  "voidThreshold": 0.5,
+  "voidBehavior": "hell_void",
+  "mobSpawnTimer": 1.2,
+  "mobDespawnDist": 68,
+  "disableLightReaction": false,
+  "maxBlockEntityDist": null,
+  "ambientBiomeOverride": null,
+  "allowedLightBlocks": [
+    "red_flashing_light"
+  ],
+  "multiplayerSynced": false,
+  "defaultSpawn": {
+    "x": 8.5,
+    "y": 4,
+    "z": 8.5
+  },
+  "fogColor": [
+    0.025,
+    0.009,
+    0.01
+  ],
+  "ambientColor": [
+    0.14,
+    0.09,
+    0.09
+  ],
+  "notes": "Private, temporary afterlife dimension mirroring the main dimension with jumbled biomes & structures, midnight sky, red flashing lights, higher entity spawns, unsettling mutations, and a single hidden white-void escape room."
+}

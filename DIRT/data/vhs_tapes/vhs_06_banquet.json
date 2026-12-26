@@ -1,0 +1,3298 @@
+{
+  "id": "vhs_06_banquet",
+  "tapeId": 5,
+  "code": "VHS_06",
+  "shortKey": "form.ui.vhs.tape.5.short",
+  "shortFallback": "BANQUET_CAM_09",
+  "titleKey": "form.ui.vhs.tape.5.title",
+  "titleFallback": "PARTY HALL B // 15:08",
+  "channel": "CAM-09 // SECTOR 06 BANQUET",
+  "dateStamp": "1993-04-14 15:08",
+  "duration": 19,
+  "lockTime": 10.6,
+  "anomalyTime": 10.6,
+  "stage": {
+    "boxes": [
+      {
+        "min": [
+          -11,
+          4,
+          -11
+        ],
+        "max": [
+          12,
+          4,
+          -11
+        ],
+        "block": "party_floor"
+      },
+      {
+        "min": [
+          -11,
+          4,
+          -10
+        ],
+        "max": [
+          -3,
+          4,
+          12
+        ],
+        "block": "party_floor"
+      },
+      {
+        "min": [
+          -2,
+          4,
+          -10
+        ],
+        "max": [
+          3,
+          4,
+          11
+        ],
+        "block": "party_checkered_floor"
+      },
+      {
+        "min": [
+          4,
+          4,
+          -10
+        ],
+        "max": [
+          12,
+          4,
+          12
+        ],
+        "block": "party_floor"
+      },
+      {
+        "min": [
+          -2,
+          4,
+          12
+        ],
+        "max": [
+          3,
+          4,
+          12
+        ],
+        "block": "party_floor"
+      },
+      {
+        "min": [
+          -11,
+          5,
+          -11
+        ],
+        "max": [
+          -11,
+          9,
+          -11
+        ],
+        "block": "party_wall"
+      },
+      {
+        "min": [
+          -4,
+          5,
+          -11
+        ],
+        "max": [
+          -4,
+          5,
+          -7
+        ],
+        "block": "pink_concrete"
+      },
+      {
+        "min": [
+          0,
+          5,
+          -11
+        ],
+        "max": [
+          0,
+          5,
+          -7
+        ],
+        "block": "pink_concrete"
+      },
+      {
+        "min": [
+          4,
+          5,
+          -11
+        ],
+        "max": [
+          4,
+          5,
+          -7
+        ],
+        "block": "pink_concrete"
+      },
+      {
+        "min": [
+          12,
+          5,
+          -11
+        ],
+        "max": [
+          12,
+          9,
+          -11
+        ],
+        "block": "party_wall"
+      },
+      {
+        "min": [
+          -11,
+          5,
+          -10
+        ],
+        "max": [
+          -11,
+          5,
+          11
+        ],
+        "block": "pink_concrete"
+      },
+      {
+        "min": [
+          -3,
+          5,
+          -10
+        ],
+        "max": [
+          -1,
+          5,
+          -7
+        ],
+        "block": "pink_concrete"
+      },
+      {
+        "min": [
+          1,
+          5,
+          -10
+        ],
+        "max": [
+          3,
+          5,
+          -7
+        ],
+        "block": "pink_concrete"
+      },
+      {
+        "min": [
+          5,
+          5,
+          -10
+        ],
+        "max": [
+          5,
+          5,
+          -7
+        ],
+        "block": "pink_concrete"
+      },
+      {
+        "min": [
+          12,
+          5,
+          -10
+        ],
+        "max": [
+          12,
+          5,
+          11
+        ],
+        "block": "pink_concrete"
+      },
+      {
+        "min": [
+          -4,
+          5,
+          -6
+        ],
+        "max": [
+          5,
+          5,
+          -6
+        ],
+        "block": "oak_slab"
+      },
+      {
+        "min": [
+          -1,
+          5,
+          1
+        ],
+        "max": [
+          1,
+          5,
+          1
+        ],
+        "block": "chair",
+        "meta": 2
+      },
+      {
+        "min": [
+          -2,
+          5,
+          2
+        ],
+        "max": [
+          2,
+          5,
+          3
+        ],
+        "block": "desk"
+      },
+      {
+        "min": [
+          -9,
+          5,
+          3
+        ],
+        "max": [
+          -7,
+          5,
+          3
+        ],
+        "block": "desk"
+      },
+      {
+        "min": [
+          6,
+          5,
+          3
+        ],
+        "max": [
+          8,
+          5,
+          3
+        ],
+        "block": "desk"
+      },
+      {
+        "min": [
+          -1,
+          5,
+          4
+        ],
+        "max": [
+          1,
+          5,
+          4
+        ],
+        "block": "chair"
+      },
+      {
+        "min": [
+          -11,
+          5,
+          12
+        ],
+        "max": [
+          -11,
+          9,
+          12
+        ],
+        "block": "party_wall"
+      },
+      {
+        "min": [
+          12,
+          5,
+          12
+        ],
+        "max": [
+          12,
+          9,
+          12
+        ],
+        "block": "party_wall"
+      },
+      {
+        "min": [
+          -10,
+          6,
+          -11
+        ],
+        "max": [
+          11,
+          9,
+          -11
+        ],
+        "block": "party_wall"
+      },
+      {
+        "min": [
+          -11,
+          6,
+          -10
+        ],
+        "max": [
+          -11,
+          9,
+          11
+        ],
+        "block": "party_wall"
+      },
+      {
+        "min": [
+          12,
+          6,
+          -10
+        ],
+        "max": [
+          12,
+          9,
+          11
+        ],
+        "block": "party_wall"
+      },
+      {
+        "min": [
+          -10,
+          6,
+          12
+        ],
+        "max": [
+          11,
+          9,
+          12
+        ],
+        "block": "party_wall"
+      },
+      {
+        "min": [
+          -11,
+          10,
+          -11
+        ],
+        "max": [
+          12,
+          10,
+          -6
+        ],
+        "block": "party_ceiling"
+      },
+      {
+        "min": [
+          -11,
+          10,
+          -5
+        ],
+        "max": [
+          -6,
+          10,
+          12
+        ],
+        "block": "party_ceiling"
+      },
+      {
+        "min": [
+          -5,
+          10,
+          -5
+        ],
+        "max": [
+          -4,
+          10,
+          -5
+        ],
+        "block": "confetti_light"
+      },
+      {
+        "min": [
+          -3,
+          10,
+          -5
+        ],
+        "max": [
+          4,
+          10,
+          0
+        ],
+        "block": "party_ceiling"
+      },
+      {
+        "min": [
+          5,
+          10,
+          -5
+        ],
+        "max": [
+          6,
+          10,
+          -5
+        ],
+        "block": "confetti_light"
+      },
+      {
+        "min": [
+          7,
+          10,
+          -5
+        ],
+        "max": [
+          12,
+          10,
+          12
+        ],
+        "block": "party_ceiling"
+      },
+      {
+        "min": [
+          -5,
+          10,
+          -4
+        ],
+        "max": [
+          -4,
+          10,
+          5
+        ],
+        "block": "party_ceiling"
+      },
+      {
+        "min": [
+          5,
+          10,
+          -4
+        ],
+        "max": [
+          6,
+          10,
+          5
+        ],
+        "block": "party_ceiling"
+      },
+      {
+        "min": [
+          -3,
+          10,
+          1
+        ],
+        "max": [
+          -1,
+          10,
+          12
+        ],
+        "block": "party_ceiling"
+      },
+      {
+        "min": [
+          0,
+          10,
+          1
+        ],
+        "max": [
+          1,
+          10,
+          1
+        ],
+        "block": "confetti_light"
+      },
+      {
+        "min": [
+          2,
+          10,
+          1
+        ],
+        "max": [
+          4,
+          10,
+          12
+        ],
+        "block": "party_ceiling"
+      },
+      {
+        "min": [
+          0,
+          10,
+          2
+        ],
+        "max": [
+          1,
+          10,
+          12
+        ],
+        "block": "party_ceiling"
+      },
+      {
+        "min": [
+          -5,
+          10,
+          6
+        ],
+        "max": [
+          -4,
+          10,
+          6
+        ],
+        "block": "confetti_light"
+      },
+      {
+        "min": [
+          5,
+          10,
+          6
+        ],
+        "max": [
+          6,
+          10,
+          6
+        ],
+        "block": "confetti_light"
+      },
+      {
+        "min": [
+          -5,
+          10,
+          7
+        ],
+        "max": [
+          -4,
+          10,
+          12
+        ],
+        "block": "party_ceiling"
+      },
+      {
+        "min": [
+          5,
+          10,
+          7
+        ],
+        "max": [
+          6,
+          10,
+          12
+        ],
+        "block": "party_ceiling"
+      }
+    ],
+    "blocks": [
+      {
+        "pos": [
+          -10,
+          5,
+          -11
+        ],
+        "block": "lime_concrete"
+      },
+      {
+        "pos": [
+          -9,
+          5,
+          -11
+        ],
+        "block": "yellow_concrete"
+      },
+      {
+        "pos": [
+          -8,
+          5,
+          -11
+        ],
+        "block": "pink_concrete"
+      },
+      {
+        "pos": [
+          -7,
+          5,
+          -11
+        ],
+        "block": "blue_concrete"
+      },
+      {
+        "pos": [
+          -6,
+          5,
+          -11
+        ],
+        "block": "lime_concrete"
+      },
+      {
+        "pos": [
+          -5,
+          5,
+          -11
+        ],
+        "block": "yellow_concrete"
+      },
+      {
+        "pos": [
+          -3,
+          5,
+          -11
+        ],
+        "block": "blue_concrete"
+      },
+      {
+        "pos": [
+          -2,
+          5,
+          -11
+        ],
+        "block": "lime_concrete"
+      },
+      {
+        "pos": [
+          -1,
+          5,
+          -11
+        ],
+        "block": "yellow_concrete"
+      },
+      {
+        "pos": [
+          1,
+          5,
+          -11
+        ],
+        "block": "blue_concrete"
+      },
+      {
+        "pos": [
+          2,
+          5,
+          -11
+        ],
+        "block": "lime_concrete"
+      },
+      {
+        "pos": [
+          3,
+          5,
+          -11
+        ],
+        "block": "yellow_concrete"
+      },
+      {
+        "pos": [
+          5,
+          5,
+          -11
+        ],
+        "block": "blue_concrete"
+      },
+      {
+        "pos": [
+          6,
+          5,
+          -11
+        ],
+        "block": "lime_concrete"
+      },
+      {
+        "pos": [
+          7,
+          5,
+          -11
+        ],
+        "block": "yellow_concrete"
+      },
+      {
+        "pos": [
+          8,
+          5,
+          -11
+        ],
+        "block": "pink_concrete"
+      },
+      {
+        "pos": [
+          9,
+          5,
+          -11
+        ],
+        "block": "blue_concrete"
+      },
+      {
+        "pos": [
+          10,
+          5,
+          -11
+        ],
+        "block": "lime_concrete"
+      },
+      {
+        "pos": [
+          11,
+          5,
+          -11
+        ],
+        "block": "yellow_concrete"
+      },
+      {
+        "pos": [
+          10,
+          5,
+          -9
+        ],
+        "block": "arcade_machine",
+        "meta": 1
+      },
+      {
+        "pos": [
+          -6,
+          5,
+          -4
+        ],
+        "block": "yellow_concrete"
+      },
+      {
+        "pos": [
+          7,
+          5,
+          -4
+        ],
+        "block": "lime_concrete"
+      },
+      {
+        "pos": [
+          -8,
+          5,
+          2
+        ],
+        "block": "chair",
+        "meta": 2
+      },
+      {
+        "pos": [
+          7,
+          5,
+          2
+        ],
+        "block": "chair",
+        "meta": 2
+      },
+      {
+        "pos": [
+          -8,
+          5,
+          4
+        ],
+        "block": "chair"
+      },
+      {
+        "pos": [
+          7,
+          5,
+          4
+        ],
+        "block": "chair"
+      },
+      {
+        "pos": [
+          -6,
+          5,
+          5
+        ],
+        "block": "pink_concrete"
+      },
+      {
+        "pos": [
+          7,
+          5,
+          5
+        ],
+        "block": "blue_concrete"
+      },
+      {
+        "pos": [
+          -10,
+          5,
+          12
+        ],
+        "block": "lime_concrete"
+      },
+      {
+        "pos": [
+          -9,
+          5,
+          12
+        ],
+        "block": "yellow_concrete"
+      },
+      {
+        "pos": [
+          -8,
+          5,
+          12
+        ],
+        "block": "pink_concrete"
+      },
+      {
+        "pos": [
+          -7,
+          5,
+          12
+        ],
+        "block": "blue_concrete"
+      },
+      {
+        "pos": [
+          -6,
+          5,
+          12
+        ],
+        "block": "lime_concrete"
+      },
+      {
+        "pos": [
+          -5,
+          5,
+          12
+        ],
+        "block": "yellow_concrete"
+      },
+      {
+        "pos": [
+          -4,
+          5,
+          12
+        ],
+        "block": "pink_concrete"
+      },
+      {
+        "pos": [
+          -3,
+          5,
+          12
+        ],
+        "block": "blue_concrete"
+      },
+      {
+        "pos": [
+          -2,
+          5,
+          12
+        ],
+        "block": "lime_concrete"
+      },
+      {
+        "pos": [
+          -1,
+          5,
+          12
+        ],
+        "block": "yellow_concrete"
+      },
+      {
+        "pos": [
+          0,
+          5,
+          12
+        ],
+        "block": "pink_concrete"
+      },
+      {
+        "pos": [
+          1,
+          5,
+          12
+        ],
+        "block": "blue_concrete"
+      },
+      {
+        "pos": [
+          2,
+          5,
+          12
+        ],
+        "block": "lime_concrete"
+      },
+      {
+        "pos": [
+          3,
+          5,
+          12
+        ],
+        "block": "yellow_concrete"
+      },
+      {
+        "pos": [
+          4,
+          5,
+          12
+        ],
+        "block": "pink_concrete"
+      },
+      {
+        "pos": [
+          5,
+          5,
+          12
+        ],
+        "block": "blue_concrete"
+      },
+      {
+        "pos": [
+          6,
+          5,
+          12
+        ],
+        "block": "lime_concrete"
+      },
+      {
+        "pos": [
+          7,
+          5,
+          12
+        ],
+        "block": "yellow_concrete"
+      },
+      {
+        "pos": [
+          8,
+          5,
+          12
+        ],
+        "block": "pink_concrete"
+      },
+      {
+        "pos": [
+          9,
+          5,
+          12
+        ],
+        "block": "blue_concrete"
+      },
+      {
+        "pos": [
+          10,
+          5,
+          12
+        ],
+        "block": "lime_concrete"
+      },
+      {
+        "pos": [
+          11,
+          5,
+          12
+        ],
+        "block": "yellow_concrete"
+      },
+      {
+        "pos": [
+          10,
+          6,
+          -9
+        ],
+        "block": "arcade_machine",
+        "meta": 9
+      },
+      {
+        "pos": [
+          0,
+          6,
+          -8
+        ],
+        "block": "gift_box",
+        "meta": 2
+      },
+      {
+        "pos": [
+          -6,
+          6,
+          -4
+        ],
+        "block": "pink_concrete"
+      },
+      {
+        "pos": [
+          7,
+          6,
+          -4
+        ],
+        "block": "blue_concrete"
+      },
+      {
+        "pos": [
+          -1,
+          6,
+          2
+        ],
+        "block": "gift_box"
+      },
+      {
+        "pos": [
+          0,
+          6,
+          2
+        ],
+        "block": "cake"
+      },
+      {
+        "pos": [
+          2,
+          6,
+          2
+        ],
+        "block": "gift_box",
+        "meta": 1
+      },
+      {
+        "pos": [
+          -8,
+          6,
+          3
+        ],
+        "block": "cake"
+      },
+      {
+        "pos": [
+          7,
+          6,
+          3
+        ],
+        "block": "cake"
+      },
+      {
+        "pos": [
+          -6,
+          6,
+          5
+        ],
+        "block": "lime_concrete"
+      },
+      {
+        "pos": [
+          7,
+          6,
+          5
+        ],
+        "block": "yellow_concrete"
+      },
+      {
+        "pos": [
+          -6,
+          7,
+          -4
+        ],
+        "block": "yellow_concrete"
+      },
+      {
+        "pos": [
+          7,
+          7,
+          -4
+        ],
+        "block": "lime_concrete"
+      },
+      {
+        "pos": [
+          -6,
+          7,
+          5
+        ],
+        "block": "pink_concrete"
+      },
+      {
+        "pos": [
+          7,
+          7,
+          5
+        ],
+        "block": "blue_concrete"
+      },
+      {
+        "pos": [
+          -6,
+          8,
+          -4
+        ],
+        "block": "pink_concrete"
+      },
+      {
+        "pos": [
+          7,
+          8,
+          -4
+        ],
+        "block": "blue_concrete"
+      },
+      {
+        "pos": [
+          -6,
+          8,
+          5
+        ],
+        "block": "lime_concrete"
+      },
+      {
+        "pos": [
+          7,
+          8,
+          5
+        ],
+        "block": "yellow_concrete"
+      },
+      {
+        "pos": [
+          -5,
+          9,
+          -5
+        ],
+        "block": "party_bunting"
+      },
+      {
+        "pos": [
+          -3,
+          9,
+          -5
+        ],
+        "block": "party_bunting"
+      },
+      {
+        "pos": [
+          -1,
+          9,
+          -5
+        ],
+        "block": "party_bunting"
+      },
+      {
+        "pos": [
+          1,
+          9,
+          -5
+        ],
+        "block": "party_bunting"
+      },
+      {
+        "pos": [
+          3,
+          9,
+          -5
+        ],
+        "block": "party_bunting"
+      },
+      {
+        "pos": [
+          5,
+          9,
+          -5
+        ],
+        "block": "party_bunting"
+      },
+      {
+        "pos": [
+          -6,
+          9,
+          -4
+        ],
+        "block": "yellow_concrete"
+      },
+      {
+        "pos": [
+          7,
+          9,
+          -4
+        ],
+        "block": "lime_concrete"
+      },
+      {
+        "pos": [
+          -6,
+          9,
+          5
+        ],
+        "block": "pink_concrete"
+      },
+      {
+        "pos": [
+          -5,
+          9,
+          5
+        ],
+        "block": "party_bunting"
+      },
+      {
+        "pos": [
+          -3,
+          9,
+          5
+        ],
+        "block": "party_bunting"
+      },
+      {
+        "pos": [
+          -1,
+          9,
+          5
+        ],
+        "block": "party_bunting"
+      },
+      {
+        "pos": [
+          1,
+          9,
+          5
+        ],
+        "block": "party_bunting"
+      },
+      {
+        "pos": [
+          3,
+          9,
+          5
+        ],
+        "block": "party_bunting"
+      },
+      {
+        "pos": [
+          5,
+          9,
+          5
+        ],
+        "block": "party_bunting"
+      },
+      {
+        "pos": [
+          7,
+          9,
+          5
+        ],
+        "block": "blue_concrete"
+      }
+    ],
+    "structures": [],
+    "doors": [],
+    "lightGroups": {}
+  },
+  "actors": [
+    {
+      "id": "b1",
+      "entityId": "balloon",
+      "pos": [
+        -1.8,
+        6.42,
+        2.45
+      ],
+      "yaw": 0,
+      "headYaw": 0,
+      "onGround": false,
+      "keyframes": [
+        {
+          "t": 0,
+          "pos": [
+            -1.8,
+            6.42,
+            2.45
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 1,
+          "pos": [
+            -1.55,
+            6.13,
+            2.31
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 2,
+          "pos": [
+            -1.72,
+            6.03,
+            2.05
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 3,
+          "pos": [
+            -2.02,
+            6.38,
+            1.95
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 4,
+          "pos": [
+            -1.96,
+            6.26,
+            2.12
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 5,
+          "pos": [
+            -1.64,
+            5.98,
+            2.38
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 6,
+          "pos": [
+            -1.59,
+            6.29,
+            2.44
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 7,
+          "pos": [
+            -1.89,
+            6.36,
+            2.24
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 8,
+          "pos": [
+            -2.04,
+            6.01,
+            2
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 9,
+          "pos": [
+            -1.79,
+            6.16,
+            1.98
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 10,
+          "pos": [
+            -1.55,
+            6.42,
+            2.2
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 11,
+          "pos": [
+            -1.72,
+            6.1,
+            2.42
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 12,
+          "pos": [
+            -2.02,
+            6.05,
+            2.4
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 13,
+          "pos": [
+            -1.95,
+            6.4,
+            2.16
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 14,
+          "pos": [
+            -1.63,
+            6.22,
+            1.96
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 15,
+          "pos": [
+            -1.59,
+            5.99,
+            2.02
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 16,
+          "pos": [
+            -1.9,
+            6.32,
+            2.28
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 17,
+          "pos": [
+            -2.04,
+            6.34,
+            2.45
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 18,
+          "pos": [
+            -1.78,
+            5.99,
+            2.35
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 19,
+          "pos": [
+            -1.55,
+            6.19,
+            2.08
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "entityId": "balloon",
+      "pos": [
+        2.62,
+        6.09,
+        2.47
+      ],
+      "yaw": 0,
+      "headYaw": 0,
+      "onGround": false,
+      "keyframes": [
+        {
+          "t": 0,
+          "pos": [
+            2.62,
+            6.09,
+            2.47
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 1,
+          "pos": [
+            2.31,
+            6.06,
+            2.35
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 2,
+          "pos": [
+            2.15,
+            6.4,
+            2.5
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 3,
+          "pos": [
+            2.4,
+            6.21,
+            2.76
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 4,
+          "pos": [
+            2.65,
+            5.99,
+            2.84
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 5,
+          "pos": [
+            2.48,
+            6.33,
+            2.66
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 6,
+          "pos": [
+            2.18,
+            6.33,
+            2.41
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 7,
+          "pos": [
+            2.25,
+            5.99,
+            2.37
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 8,
+          "pos": [
+            2.57,
+            6.2,
+            2.58
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 9,
+          "pos": [
+            2.61,
+            6.41,
+            2.81
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 10,
+          "pos": [
+            2.3,
+            6.06,
+            2.82
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 11,
+          "pos": [
+            2.16,
+            6.08,
+            2.58
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 12,
+          "pos": [
+            2.41,
+            6.41,
+            2.37
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 13,
+          "pos": [
+            2.65,
+            6.18,
+            2.41
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 14,
+          "pos": [
+            2.47,
+            6,
+            2.65
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 15,
+          "pos": [
+            2.18,
+            6.35,
+            2.84
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 16,
+          "pos": [
+            2.25,
+            6.3,
+            2.76
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 17,
+          "pos": [
+            2.57,
+            5.98,
+            2.51
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 18,
+          "pos": [
+            2.61,
+            6.24,
+            2.35
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 19,
+          "pos": [
+            2.3,
+            6.39,
+            2.47
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        }
+      ]
+    },
+    {
+      "id": "b3",
+      "entityId": "balloon",
+      "pos": [
+        0.31,
+        6.76,
+        -7.36
+      ],
+      "yaw": 0,
+      "headYaw": 0,
+      "onGround": false,
+      "keyframes": [
+        {
+          "t": 0,
+          "pos": [
+            0.31,
+            6.76,
+            -7.36
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 1,
+          "pos": [
+            0.31,
+            7.1,
+            -7.11
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 2,
+          "pos": [
+            0.62,
+            6.91,
+            -6.95
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 3,
+          "pos": [
+            0.74,
+            6.69,
+            -7.07
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 4,
+          "pos": [
+            0.46,
+            7.03,
+            -7.33
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 5,
+          "pos": [
+            0.25,
+            7.03,
+            -7.45
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 6,
+          "pos": [
+            0.46,
+            6.69,
+            -7.3
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 7,
+          "pos": [
+            0.74,
+            6.9,
+            -7.04
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 8,
+          "pos": [
+            0.62,
+            7.11,
+            -6.96
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 9,
+          "pos": [
+            0.31,
+            6.76,
+            -7.14
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 10,
+          "pos": [
+            0.31,
+            6.78,
+            -7.39
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 11,
+          "pos": [
+            0.63,
+            7.11,
+            -7.43
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 12,
+          "pos": [
+            0.73,
+            6.88,
+            -7.22
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 13,
+          "pos": [
+            0.45,
+            6.7,
+            -6.99
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 14,
+          "pos": [
+            0.25,
+            7.05,
+            -6.99
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 15,
+          "pos": [
+            0.47,
+            7,
+            -7.22
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 16,
+          "pos": [
+            0.74,
+            6.68,
+            -7.43
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 17,
+          "pos": [
+            0.61,
+            6.94,
+            -7.39
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 18,
+          "pos": [
+            0.3,
+            7.09,
+            -7.14
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        },
+        {
+          "t": 19,
+          "pos": [
+            0.32,
+            6.74,
+            -6.96
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0,
+          "onGround": false
+        }
+      ]
+    },
+    {
+      "id": "victim",
+      "entityId": "npc",
+      "pos": [
+        0.5,
+        5,
+        9.5
+      ],
+      "yaw": 3.142,
+      "headYaw": 3.142,
+      "onGround": true,
+      "keyframes": [
+        {
+          "t": 0,
+          "pos": [
+            0.5,
+            5,
+            9.5
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "walk",
+          "speed": 1.6
+        },
+        {
+          "t": 1,
+          "pos": [
+            0.5,
+            5,
+            9.31
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "walk",
+          "speed": 1.6
+        },
+        {
+          "t": 2,
+          "pos": [
+            0.5,
+            5,
+            8.36
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "walk",
+          "speed": 1.6
+        },
+        {
+          "t": 3,
+          "pos": [
+            0.5,
+            5,
+            7.01
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "walk",
+          "speed": 1.6
+        },
+        {
+          "t": 4,
+          "pos": [
+            0.5,
+            5,
+            5.7
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "walk",
+          "speed": 1.6
+        },
+        {
+          "t": 5,
+          "pos": [
+            0.5,
+            5,
+            4.89
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "walk",
+          "speed": 1.6
+        },
+        {
+          "t": 5.4,
+          "pos": [
+            0.5,
+            5,
+            4.8
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "walk",
+          "speed": 1.6
+        },
+        {
+          "t": 5.6,
+          "pos": [
+            0.5,
+            5,
+            4.8
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.488,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 6.6,
+          "pos": [
+            0.5,
+            5,
+            4.8
+          ],
+          "yaw": 3.142,
+          "headYaw": 2.892,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 7.6,
+          "pos": [
+            0.5,
+            5,
+            4.8
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.194,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 9,
+          "pos": [
+            0.5,
+            5,
+            4.8
+          ],
+          "yaw": 3.142,
+          "headYaw": 2.971,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 10.2,
+          "pos": [
+            0.5,
+            5,
+            4.8
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.267,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 10.4,
+          "pos": [
+            0.5,
+            5,
+            4.8
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.408,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 10.6,
+          "pos": [
+            0.5,
+            5,
+            4.8
+          ],
+          "yaw": -1.03,
+          "headYaw": -1.03,
+          "animState": "run",
+          "speed": 5.2
+        },
+        {
+          "t": 11.6,
+          "pos": [
+            0.03,
+            5,
+            5.08
+          ],
+          "yaw": -1.03,
+          "headYaw": -1.03,
+          "animState": "run",
+          "speed": 5.2
+        },
+        {
+          "t": 12.6,
+          "pos": [
+            -1.2,
+            5,
+            5.82
+          ],
+          "yaw": -1.03,
+          "headYaw": -1.03,
+          "animState": "run",
+          "speed": 5.2
+        },
+        {
+          "t": 13.6,
+          "pos": [
+            -2.89,
+            5,
+            6.83
+          ],
+          "yaw": -1.03,
+          "headYaw": -1.03,
+          "animState": "run",
+          "speed": 5.2
+        },
+        {
+          "t": 14.6,
+          "pos": [
+            -4.75,
+            5,
+            7.95
+          ],
+          "yaw": -1.03,
+          "headYaw": -1.03,
+          "animState": "run",
+          "speed": 5.2
+        },
+        {
+          "t": 15.6,
+          "pos": [
+            -6.49,
+            5,
+            9
+          ],
+          "yaw": -1.03,
+          "headYaw": -1.03,
+          "animState": "run",
+          "speed": 5.2
+        },
+        {
+          "t": 16.6,
+          "pos": [
+            -7.83,
+            5,
+            9.8
+          ],
+          "yaw": -1.03,
+          "headYaw": -1.03,
+          "animState": "run",
+          "speed": 5.2
+        },
+        {
+          "t": 17.6,
+          "pos": [
+            -8.48,
+            5,
+            10.19
+          ],
+          "yaw": -1.03,
+          "headYaw": -1.03,
+          "animState": "run",
+          "speed": 5.2
+        },
+        {
+          "t": 17.8,
+          "pos": [
+            -8.5,
+            5,
+            10.2
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 19,
+          "pos": [
+            -8.5,
+            5,
+            10.2
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0
+        }
+      ],
+      "weapon": "flashlight"
+    },
+    {
+      "id": "pg1",
+      "entityId": "partygoer",
+      "pos": [
+        0.5,
+        6,
+        -8
+      ],
+      "yaw": 0,
+      "headYaw": 0,
+      "onGround": true,
+      "keyframes": [
+        {
+          "t": 0,
+          "pos": [
+            0.5,
+            6,
+            -8
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 5.4,
+          "pos": [
+            0.5,
+            6,
+            -8
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 5.6,
+          "pos": [
+            0.5,
+            6,
+            -8
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "walk",
+          "speed": 1.6
+        },
+        {
+          "t": 6.6,
+          "pos": [
+            0.5,
+            6,
+            -7.48
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "walk",
+          "speed": 1.6
+        },
+        {
+          "t": 7.4,
+          "pos": [
+            0.5,
+            5.74,
+            -6.53
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "walk",
+          "speed": 1.6
+        },
+        {
+          "t": 8.2,
+          "pos": [
+            0.5,
+            5,
+            -5.38
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "walk",
+          "speed": 1.6
+        },
+        {
+          "t": 9.2,
+          "pos": [
+            0.5,
+            5,
+            -4.03
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "walk",
+          "speed": 1.6
+        },
+        {
+          "t": 10.2,
+          "pos": [
+            0.5,
+            5,
+            -3.25
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "walk",
+          "speed": 1.6
+        },
+        {
+          "t": 10.4,
+          "pos": [
+            0.5,
+            5,
+            -3.21
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "walk",
+          "speed": 1.6
+        },
+        {
+          "t": 10.6,
+          "pos": [
+            0.5,
+            5,
+            -3.2
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true
+        },
+        {
+          "t": 11.6,
+          "pos": [
+            0.25,
+            5,
+            -2.62
+          ],
+          "yaw": -0.029,
+          "headYaw": -0.029,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true
+        },
+        {
+          "t": 12.6,
+          "pos": [
+            -0.4,
+            5,
+            -1.1
+          ],
+          "yaw": -0.115,
+          "headYaw": -0.115,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true
+        },
+        {
+          "t": 13.6,
+          "pos": [
+            -1.3,
+            5,
+            1.01
+          ],
+          "yaw": -0.266,
+          "headYaw": -0.266,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true
+        },
+        {
+          "t": 13.8,
+          "pos": [
+            -1.5,
+            5,
+            1.47
+          ],
+          "yaw": -0.305,
+          "headYaw": -0.305,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true,
+          "attack": 0.48
+        },
+        {
+          "t": 14.8,
+          "pos": [
+            -2.5,
+            5,
+            3.83
+          ],
+          "yaw": -0.542,
+          "headYaw": -0.542,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true
+        },
+        {
+          "t": 15.8,
+          "pos": [
+            -3.44,
+            5,
+            6.01
+          ],
+          "yaw": -0.815,
+          "headYaw": -0.815,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true
+        },
+        {
+          "t": 16.8,
+          "pos": [
+            -4.15,
+            5,
+            7.68
+          ],
+          "yaw": -1.047,
+          "headYaw": -1.047,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true
+        },
+        {
+          "t": 17.8,
+          "pos": [
+            -4.49,
+            5,
+            8.47
+          ],
+          "yaw": -1.165,
+          "headYaw": -1.165,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true
+        },
+        {
+          "t": 18,
+          "pos": [
+            -4.5,
+            5,
+            8.5
+          ],
+          "yaw": -1.169,
+          "headYaw": -1.169,
+          "animState": "idle",
+          "speed": 0,
+          "aggro": true
+        },
+        {
+          "t": 19,
+          "pos": [
+            -4.5,
+            5,
+            8.5
+          ],
+          "yaw": -1.169,
+          "headYaw": -1.169,
+          "animState": "idle",
+          "speed": 0,
+          "aggro": true
+        }
+      ]
+    },
+    {
+      "id": "pg2",
+      "entityId": "partygoer",
+      "pos": [
+        -8.2,
+        5,
+        -2.5
+      ],
+      "yaw": 0.873,
+      "headYaw": 0.873,
+      "onGround": true,
+      "keyframes": [
+        {
+          "t": 0,
+          "pos": [
+            -8.2,
+            5,
+            -2.5
+          ],
+          "yaw": 0.873,
+          "headYaw": 0.873,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 9.4,
+          "pos": [
+            -8.2,
+            5,
+            -2.5
+          ],
+          "yaw": 0.873,
+          "headYaw": 0.873,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 9.6,
+          "pos": [
+            -8.2,
+            5,
+            -2.5
+          ],
+          "yaw": 0.873,
+          "headYaw": 0.873,
+          "animState": "walk",
+          "speed": 2.2
+        },
+        {
+          "t": 10.4,
+          "pos": [
+            -8.01,
+            5,
+            -2.18
+          ],
+          "yaw": 0.883,
+          "headYaw": 0.883,
+          "animState": "walk",
+          "speed": 2.2
+        },
+        {
+          "t": 10.6,
+          "pos": [
+            -7.92,
+            5,
+            -2.04
+          ],
+          "yaw": 0.889,
+          "headYaw": 0.889,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        },
+        {
+          "t": 11.6,
+          "pos": [
+            -7.26,
+            5,
+            -0.96
+          ],
+          "yaw": 0.879,
+          "headYaw": 0.879,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        },
+        {
+          "t": 12.6,
+          "pos": [
+            -6.34,
+            5,
+            0.55
+          ],
+          "yaw": 0.774,
+          "headYaw": 0.774,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        },
+        {
+          "t": 13.6,
+          "pos": [
+            -5.29,
+            5,
+            2.28
+          ],
+          "yaw": 0.486,
+          "headYaw": 0.486,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        },
+        {
+          "t": 13.8,
+          "pos": [
+            -5.07,
+            5,
+            2.64
+          ],
+          "yaw": 0.391,
+          "headYaw": 0.391,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true,
+          "attack": 0.48
+        },
+        {
+          "t": 14.8,
+          "pos": [
+            -4.01,
+            5,
+            4.38
+          ],
+          "yaw": -0.284,
+          "headYaw": -0.284,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        },
+        {
+          "t": 15.8,
+          "pos": [
+            -3.07,
+            5,
+            5.92
+          ],
+          "yaw": -0.852,
+          "headYaw": -0.852,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        },
+        {
+          "t": 16.8,
+          "pos": [
+            -2.38,
+            5,
+            7.05
+          ],
+          "yaw": -1.101,
+          "headYaw": -1.101,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        },
+        {
+          "t": 17.8,
+          "pos": [
+            -2.06,
+            5,
+            7.58
+          ],
+          "yaw": -1.185,
+          "headYaw": -1.185,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        },
+        {
+          "t": 19,
+          "pos": [
+            -2.05,
+            5,
+            7.6
+          ],
+          "yaw": -1.188,
+          "headYaw": -1.188,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        }
+      ]
+    },
+    {
+      "id": "pg3",
+      "entityId": "partygoer",
+      "pos": [
+        8.5,
+        5,
+        -2.5
+      ],
+      "yaw": -0.831,
+      "headYaw": -0.831,
+      "onGround": true,
+      "keyframes": [
+        {
+          "t": 0,
+          "pos": [
+            8.5,
+            5,
+            -2.5
+          ],
+          "yaw": -0.831,
+          "headYaw": -0.831,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 9.4,
+          "pos": [
+            8.5,
+            5,
+            -2.5
+          ],
+          "yaw": -0.831,
+          "headYaw": -0.831,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 9.6,
+          "pos": [
+            8.5,
+            5,
+            -2.5
+          ],
+          "yaw": -0.831,
+          "headYaw": -0.831,
+          "animState": "walk",
+          "speed": 2.2
+        },
+        {
+          "t": 10.4,
+          "pos": [
+            8.3,
+            5,
+            -2.18
+          ],
+          "yaw": -0.841,
+          "headYaw": -0.841,
+          "animState": "walk",
+          "speed": 2.2
+        },
+        {
+          "t": 10.6,
+          "pos": [
+            8.21,
+            5,
+            -2.04
+          ],
+          "yaw": -0.845,
+          "headYaw": -0.845,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        },
+        {
+          "t": 11.6,
+          "pos": [
+            7.52,
+            5,
+            -0.96
+          ],
+          "yaw": -0.893,
+          "headYaw": -0.893,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        },
+        {
+          "t": 12.6,
+          "pos": [
+            6.57,
+            5,
+            0.55
+          ],
+          "yaw": -0.975,
+          "headYaw": -0.975,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        },
+        {
+          "t": 13.6,
+          "pos": [
+            5.48,
+            5,
+            2.28
+          ],
+          "yaw": -1.073,
+          "headYaw": -1.073,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        },
+        {
+          "t": 14.6,
+          "pos": [
+            4.37,
+            5,
+            4.04
+          ],
+          "yaw": -1.166,
+          "headYaw": -1.166,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        },
+        {
+          "t": 15.6,
+          "pos": [
+            3.36,
+            5,
+            5.64
+          ],
+          "yaw": -1.243,
+          "headYaw": -1.243,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        },
+        {
+          "t": 16.6,
+          "pos": [
+            2.59,
+            5,
+            6.87
+          ],
+          "yaw": -1.297,
+          "headYaw": -1.297,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        },
+        {
+          "t": 17.6,
+          "pos": [
+            2.17,
+            5,
+            7.54
+          ],
+          "yaw": -1.327,
+          "headYaw": -1.327,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        },
+        {
+          "t": 19,
+          "pos": [
+            2.13,
+            5,
+            7.6
+          ],
+          "yaw": -1.331,
+          "headYaw": -1.331,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        }
+      ]
+    }
+  ],
+  "cameras": [
+    {
+      "t": 0,
+      "end": 5.6,
+      "label": "CAM-09A // STAGE OVERLOOK",
+      "pos": [
+        -9.6,
+        8.8,
+        -9.4
+      ],
+      "posEnd": [
+        -9.6,
+        8.8,
+        -9.4
+      ],
+      "target": [
+        -4.38,
+        7.35,
+        -3.51
+      ],
+      "targetMid": [
+        -4.38,
+        7.35,
+        -3.51
+      ],
+      "targetEnd": [
+        -4.38,
+        7.35,
+        -3.51
+      ],
+      "shake": 0.008,
+      "glitch": 0.14
+    },
+    {
+      "t": 5.6,
+      "end": 13,
+      "label": "CAM-09B // CAKE TABLE",
+      "pos": [
+        9.5,
+        7.6,
+        9.5
+      ],
+      "posEnd": [
+        9.5,
+        7.6,
+        9.5
+      ],
+      "target": [
+        4.6,
+        6.73,
+        3.23
+      ],
+      "targetMid": [
+        4.6,
+        6.73,
+        3.24
+      ],
+      "targetEnd": [
+        4.61,
+        6.72,
+        3.23
+      ],
+      "shake": 0.03,
+      "glitch": 0.14
+    },
+    {
+      "t": 13,
+      "end": 19,
+      "label": "CAM-09C // SOUTH AISLE",
+      "pos": [
+        -9.5,
+        8.8,
+        10.2
+      ],
+      "posEnd": [
+        -9.5,
+        8.8,
+        10.2
+      ],
+      "target": [
+        -4.49,
+        7.17,
+        4.18
+      ],
+      "targetMid": [
+        -3.24,
+        5.85,
+        6.2
+      ],
+      "targetEnd": [
+        -2.82,
+        5.08,
+        7.86
+      ],
+      "shake": 0.03,
+      "glitch": 0.42
+    }
+  ],
+  "events": [
+    {
+      "t": 5.6,
+      "kind": "sound",
+      "sound": "balloon_pop",
+      "volume": 0.72
+    },
+    {
+      "t": 5.6,
+      "kind": "particle",
+      "effect": "confetti_explosion",
+      "pos": [
+        -1.8,
+        7,
+        2.2
+      ]
+    },
+    {
+      "t": 10.6,
+      "kind": "sound",
+      "sound": "partygoer_aggro",
+      "volume": 0.78
+    },
+    {
+      "t": 10.6,
+      "kind": "sound",
+      "sound": "party_launcher_explode",
+      "volume": 0.65
+    },
+    {
+      "t": 10.6,
+      "kind": "particle",
+      "effect": "confetti_blast",
+      "pos": [
+        0.5,
+        6.8,
+        -6.5
+      ]
+    },
+    {
+      "t": 10.6,
+      "kind": "particle",
+      "effect": "confetti_explosion",
+      "pos": [
+        2.4,
+        7.2,
+        2.6
+      ]
+    },
+    {
+      "t": 10.6,
+      "kind": "blocks",
+      "changes": [
+        {
+          "pos": [
+            -5,
+            10,
+            -5
+          ],
+          "block": "red_flashing_light"
+        },
+        {
+          "pos": [
+            -4,
+            10,
+            -5
+          ],
+          "block": "pink_flashing_light"
+        },
+        {
+          "pos": [
+            5,
+            10,
+            -5
+          ],
+          "block": "red_flashing_light"
+        },
+        {
+          "pos": [
+            6,
+            10,
+            -5
+          ],
+          "block": "pink_flashing_light"
+        },
+        {
+          "pos": [
+            -5,
+            10,
+            6
+          ],
+          "block": "red_flashing_light"
+        },
+        {
+          "pos": [
+            -4,
+            10,
+            6
+          ],
+          "block": "pink_flashing_light"
+        },
+        {
+          "pos": [
+            5,
+            10,
+            6
+          ],
+          "block": "red_flashing_light"
+        },
+        {
+          "pos": [
+            6,
+            10,
+            6
+          ],
+          "block": "pink_flashing_light"
+        },
+        {
+          "pos": [
+            0,
+            10,
+            1
+          ],
+          "block": "red_flashing_light"
+        },
+        {
+          "pos": [
+            1,
+            10,
+            1
+          ],
+          "block": "pink_flashing_light"
+        }
+      ]
+    },
+    {
+      "t": 13.8,
+      "kind": "sound",
+      "sound": "partygoer_attack",
+      "volume": 0.8
+    },
+    {
+      "t": 13.8,
+      "kind": "particle",
+      "effect": "confetti_explosion",
+      "pos": [
+        0.5,
+        6.2,
+        4.5
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "t": 0.4,
+      "end": 5,
+      "key": "form.ui.vhs.tape.5.cue0",
+      "text": "[15:08:11] PARTY BANQUET HALLWAY STANDBY."
+    },
+    {
+      "t": 5.3,
+      "end": 10.3,
+      "key": "form.ui.vhs.tape.5.cue1",
+      "text": "AUDIO: CALLIOPE CHIMES & BALLOON RUPTURE NEAR STAGE."
+    },
+    {
+      "t": 10.6,
+      "end": 14.6,
+      "key": "form.ui.vhs.tape.5.cue2",
+      "text": "[SIGNAL ANOMALY] HOSTILE PARTYGOERS CLOSING IN!"
+    },
+    {
+      "t": 14.8,
+      "end": 18.6,
+      "key": "form.ui.vhs.tape.5.cue3",
+      "text": "SIGNAL LOCKED // DO NOT FOLLOW BALLOONS PAST STAGE."
+    }
+  ]
+}

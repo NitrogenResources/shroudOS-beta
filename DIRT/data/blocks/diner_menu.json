@@ -1,0 +1,45 @@
+{
+  "id": "diner_menu",
+  "numericId": 130,
+  "name": "CORRUPTED MENU",
+  "solid": false,
+  "opaque": false,
+  "shape": "model",
+  "model": "diner_menu.geo.json",
+  "components": {
+    "light_passthrough": true
+  },
+  "directional": true,
+  "maxStack": 16,
+  "indestructible": true,
+  "selectionBox": [
+    [
+      0.14,
+      0,
+      0.2,
+      0.86,
+      0.14,
+      0.8
+    ]
+  ],
+  "faces": {
+    "all": {
+      "color": [
+        0.88,
+        0.88,
+        0.9
+      ],
+      "texture": "diner_menu.png"
+    }
+  },
+  "sounds": {
+    "break": "cloth_break",
+    "place": "cloth_place",
+    "step": "cloth_step"
+  },
+  "acousticReflectance": 0.32,
+  "interact": {
+    "type": "diner_menu",
+    "hudAction": "use"
+  }
+}

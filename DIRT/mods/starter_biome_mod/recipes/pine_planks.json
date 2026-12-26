@@ -1,0 +1,10 @@
+{
+  "type": "velum:crafting_shapeless",
+  "ingredients": [
+    "pine_log"
+  ],
+  "result": {
+    "item": "pine_planks",
+    "count": 4
+  }
+}

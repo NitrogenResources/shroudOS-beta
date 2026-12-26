@@ -1,0 +1,18 @@
+{
+  "id": "overworld",
+  "name": "Overworld",
+  "isDefault": true,
+  "halfExtent": null,
+  "defaultBiome": "plains",
+  "outdoor": true,
+  "lightsOutEnabled": false,
+  "rainEnabled": true,
+  "biomeGlitchEnabled": false,
+  "ephemeral": false,
+  "persistChunks": true,
+  "persistentWaypoints": true,
+  "floorY": 63,
+  "topCapY": 127,
+  "ambientColor": [0.045, 0.048, 0.056],
+  "fogColor": [0.46, 0.66, 0.88]
+}

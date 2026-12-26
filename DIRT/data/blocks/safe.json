@@ -1,0 +1,85 @@
+{
+  "id": "safe",
+  "numericId": 53,
+  "name": "SAFE",
+  "solid": true,
+  "opaque": false,
+  "shape": "safe",
+  "components": {
+    "light_passthrough": true,
+    "procedural_shape": true,
+    "box_icon": true,
+    "container": {
+      "lootable": true,
+      "lockable": true
+    }
+  },
+  "directional": true,
+  "collisionBox": [
+    [
+      0.1,
+      0,
+      0.1,
+      0.9,
+      0.88,
+      0.9
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.1,
+      0,
+      0.1,
+      0.9,
+      0.88,
+      0.9
+    ]
+  ],
+  "tool": "pickaxe",
+  "breakTime": 2.2,
+  "defaultBreakTime": 4.8,
+  "maxStack": 16,
+  "faces": {
+    "all": {
+      "color": [
+        0.28,
+        0.31,
+        0.35
+      ],
+      "texture": "safe_side.png"
+    },
+    "front": {
+      "color": [
+        0.32,
+        0.36,
+        0.4
+      ],
+      "texture": "safe_front.png"
+    },
+    "open": {
+      "color": [
+        0.22,
+        0.25,
+        0.28
+      ],
+      "texture": "safe_open.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "model": "safe.geo.json",
+  "acousticReflectance": 0.66,
+  "interact": {
+    "type": "open_safe",
+    "hudAction": "open",
+    "openedBit": 4
+  },
+  "placement": {
+    "faceTowardPlayer": true,
+    "onPlaceMetaMask": 8
+  },
+  "minToolTier": 2
+}

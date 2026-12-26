@@ -1,0 +1,72 @@
+{
+  "id": "painting",
+  "numericId": 67,
+  "name": "PAINTING",
+  "solid": false,
+  "opaque": false,
+  "shape": "painting",
+  "components": {
+    "light_passthrough": true,
+    "procedural_shape": true,
+    "uses_model": true
+  },
+  "directional": true,
+  "selectionBox": [
+    0.06,
+    0.08,
+    0,
+    0.94,
+    0.92,
+    0.08
+  ],
+  "breakTime": 0.4,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.46,
+        0.3,
+        0.18
+      ],
+      "atlas": "paintings.png",
+      "atlasCols": 4,
+      "atlasRows": 4,
+      "variantCount": 16
+    },
+    "frame": {
+      "color": [
+        0.34,
+        0.22,
+        0.14
+      ],
+      "texture": "oak_planks.png"
+    },
+    "variant": {
+      "color": [
+        0.85,
+        0.8,
+        0.78
+      ],
+      "atlas": "paintings.png",
+      "atlasCols": 4,
+      "atlasRows": 4,
+      "variantCount": 16
+    }
+  },
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "wood_step"
+  },
+  "itemTexture": "painting.png",
+  "model": "painting.geo.json",
+  "acousticReflectance": 0.66,
+  "placement": {
+    "attachWallFace": true,
+    "wallAttachFlip": true,
+    "faceTowardPlayer": true,
+    "randomVariantShift": 2,
+    "randomVariantMask": 63,
+    "randomVariantCount": 16
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "white_tile",
+  "numericId": 14,
+  "name": "WHT TILE",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.88,
+        0.9,
+        0.92
+      ],
+      "texture": "white_tile.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.88,
+  "proceduralWall": true,
+  "minToolTier": 1,
+  "components": {
+    "protected_in_dimensions": [
+      "dream_diner"
+    ],
+    "grunge": {
+      "dirt": 0.48,
+      "rust": 0.34
+    }
+  }
+}

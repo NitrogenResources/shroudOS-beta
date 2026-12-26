@@ -1,0 +1,101 @@
+{
+  "id": "floppy_console",
+  "numericId": 60,
+  "name": "FLOPPY CONSOLE",
+  "solid": true,
+  "opaque": false,
+  "shape": "floppy_console",
+  "components": {
+    "light_passthrough": true,
+    "procedural_shape": true,
+    "console_screen": true,
+    "active_on_texture": true,
+    "box_icon": true
+  },
+  "directional": true,
+  "indestructible": true,
+  "breakTime": 999999,
+  "defaultBreakTime": 999999,
+  "dropSelf": false,
+  "emissive": true,
+  "lightLevel": 0.38,
+  "lightColor": [
+    0.24,
+    0.96,
+    0.56
+  ],
+  "collisionBox": [
+    [
+      0.08,
+      0,
+      0.08,
+      0.92,
+      0.94,
+      0.92
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.08,
+      0,
+      0.08,
+      0.92,
+      0.94,
+      0.92
+    ]
+  ],
+  "ambient_particle": "workstation_spark",
+  "ambient_interval": 4.2,
+  "ambient_sound": "workstation_hum",
+  "ambient_sound_interval": 5.5,
+  "maxStack": 16,
+  "faces": {
+    "all": {
+      "color": [
+        0.22,
+        0.26,
+        0.28
+      ],
+      "texture": "console_side.png"
+    },
+    "front": {
+      "color": [
+        0.24,
+        0.3,
+        0.32
+      ],
+      "texture": "floppy_console_full.png"
+    },
+    "on": {
+      "color": [
+        0.24,
+        0.28,
+        0.3
+      ],
+      "texture": "floppy_console_empty.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "model": "floppy_console.geo.json",
+  "acousticReflectance": 0.66,
+  "emitOffset": [
+    0,
+    -0.48,
+    0
+  ],
+  "interact": {
+    "type": "claim_item",
+    "hudAction": "use",
+    "claimedBit": 4,
+    "itemId": "floppy_disk",
+    "sound": "disk_collect",
+    "emptyToast": "form.ui.toast.console_empty"
+  },
+  "placement": {
+    "faceTowardPlayer": true
+  }
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "floppy_disk",
+    "name": "FLOPPY DISK",
+    "category": "special",
+    "maxStack": 16,
+    "color": [
+      0.18,
+      0.42,
+      0.88
+    ],
+    "excludeFromNpcTrades": true
+  },
+  {
+    "id": "controller",
+    "name": "CONTROLLER",
+    "category": "special",
+    "maxStack": 1,
+    "texture": "controller.png",
+    "model": "controller.geo.json",
+    "modelTexture": "controller_model.png",
+    "color": [
+      0.14,
+      0.92,
+      0.48
+    ],
+    "excludeFromNpcTrades": true,
+    "useAction": "open_controller",
+    "hudUseAction": "open"
+  },
+  {
+    "id": "vhs_tape",
+    "name": "VHS TAPE",
+    "category": "special",
+    "maxStack": 16,
+    "texture": "vhs_tape.png",
+    "color": [
+      0.22,
+      0.24,
+      0.28
+    ],
+    "excludeFromNpcTrades": true
+  },
+  {
+    "id": "hard_drive",
+    "name": "HARD DRIVE",
+    "category": "special",
+    "maxStack": 1,
+    "texture": "hard_drive.png",
+    "color": [
+      0.86,
+      0.24,
+      0.22
+    ],
+    "excludeFromNpcTrades": true,
+    "keepOnDeath": true
+  }
+]

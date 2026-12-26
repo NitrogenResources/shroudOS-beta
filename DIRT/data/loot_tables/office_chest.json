@@ -1,0 +1,24 @@
+{
+  "id": "office_chest",
+  "slots": 8,
+  "maxPopulatedSlots": 6,
+  "flagPrefix": "ochest",
+  "hashSeed": 9881,
+  "countHashSeed": 9893,
+  "rolls": [
+    { "id": "almond_water", "min": 1, "max": 2, "chance": 0.74 },
+    { "id": "water_bottle", "min": 1, "max": 2, "chance": 0.68 },
+    { "id": "canned_food", "min": 1, "max": 2, "chance": 0.56 },
+    { "id": "battery", "min": 1, "max": 2, "chance": 0.62 },
+    { "id": "wires", "min": 1, "max": 3, "chance": 0.48 },
+    { "id": "coin", "min": 2, "max": 7, "chance": 0.72 },
+    { "id": "bandage", "min": 1, "max": 2, "chance": 0.44 },
+    { "id": "marker", "min": 1, "max": 1, "chance": 0.35 },
+    { "id": "lockpick", "min": 1, "max": 2, "chance": 0.42 },
+    { "id": "flashlight", "min": 1, "max": 1, "chance": 0.18, "charge": 80 }
+  ],
+  "fallback": [
+    { "slot": 0, "id": "almond_water", "count": 1 },
+    { "slot": 1, "id": "battery", "count": 1 }
+  ]
+}

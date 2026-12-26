@@ -1,0 +1,61 @@
+{
+  "id": "pig",
+  "name": "PIG",
+  "hostile": false,
+  "passive": true,
+  "fleeOnHit": true,
+  "panicDuration": 4.5,
+  "fleeSpeed": 4.6,
+  "maxHealth": 10,
+  "speed": 1.9,
+  "chaseSpeed": 4.4,
+  "hitbox": {
+    "width": 0.85,
+    "height": 0.9
+  },
+  "spawnRules": {
+    "biomes": [
+      "plains",
+      "forest",
+      "pine_valley",
+      "ocean"
+    ],
+    "dayOnly": true,
+    "requireSurfaceBlock": [
+      "grass"
+    ],
+    "maxCount": 6,
+    "weight": 10,
+    "minDistFromPlayer": 12,
+    "maxDistFromPlayer": 46,
+    "minDistFromSpawn": 8,
+    "minLightLevel": 0.45,
+    "maxLightLevel": 1
+  },
+  "lootTable": [
+    {
+      "itemId": "raw_porkchop",
+      "min": 1,
+      "max": 3,
+      "chance": 1
+    }
+  ],
+  "model": "pig.geo.json",
+  "animation": "pig.animation.json",
+  "texture": "pig.png",
+  "animations": {
+    "idle": "animation.pig.idle",
+    "walk": "animation.pig.walk",
+    "run": "animation.pig.run",
+    "jump": "animation.pig.jump",
+    "airborne": "animation.pig.airborne",
+    "land": "animation.pig.land",
+    "attack": "animation.pig.attack",
+    "death": "animation.pig.death"
+  },
+  "sounds": {
+    "idle": "pig_idle",
+    "hurt": "mob_hurt",
+    "death": "mob_hurt"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "wool_white",
+  "name": "WOOL",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "breakTime": 0.3,
+  "faces": {
+    "all": {
+      "color": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "texture": "wool_white.png"
+    }
+  },
+  "sounds": {
+    "break": "cloth_step",
+    "place": "cloth_step",
+    "step": "cloth_step"
+  },
+  "acousticReflectance": 0.22,
+  "tool": "shears",
+  "defaultBreakTime": 0.8,
+  "scaleBreakTimeWithTool": true
+}

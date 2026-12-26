@@ -1,0 +1,23 @@
+{
+  "id": "suburb_gas_station_chest",
+  "slots": 8,
+  "maxPopulatedSlots": 6,
+  "flagPrefix": "sgcst",
+  "hashSeed": 9949,
+  "countHashSeed": 9967,
+  "rolls": [
+    { "id": "energy_drink", "min": 1, "max": 3, "chance": 0.76 },
+    { "id": "snack_bar", "min": 2, "max": 4, "chance": 0.80 },
+    { "id": "coin", "min": 4, "max": 11, "chance": 0.82 },
+    { "id": "almond_water", "min": 1, "max": 2, "chance": 0.68 },
+    { "id": "battery", "min": 1, "max": 3, "chance": 0.62 },
+    { "id": "mre", "min": 1, "max": 1, "chance": 0.38 },
+    { "id": "pistol_ammo", "min": 4, "max": 9, "chance": 0.40 },
+    { "id": "lockpick", "min": 1, "max": 3, "chance": 0.48 },
+    { "id": "flashlight", "min": 1, "max": 1, "chance": 0.28, "chargeMin": 75, "chargeSpan": 40 }
+  ],
+  "fallback": [
+    { "slot": 0, "id": "energy_drink", "count": 1 },
+    { "slot": 1, "id": "snack_bar", "count": 2 }
+  ]
+}

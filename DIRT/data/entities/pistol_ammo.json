@@ -1,0 +1,23 @@
+{
+  "id": "pistol_ammo",
+  "name": "PISTOL BULLET",
+  "projectile": true,
+  "projectileKind": "bullet",
+  "hostile": false,
+  "passive": true,
+  "maxHealth": 1,
+  "speed": 72,
+  "maxDistance": 96,
+  "damage": 14,
+  "hitbox": { "width": 0.16, "height": 0.16 },
+  "spawnRules": null,
+  "lootTable": [],
+  "model": null,
+  "texture": null,
+  "animation": null,
+  "animations": {},
+  "sounds": {
+    "shoot": "pistol_shoot",
+    "impact": "bullet_impact"
+  }
+}

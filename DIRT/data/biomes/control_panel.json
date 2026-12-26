@@ -1,0 +1,65 @@
+{
+  "id": "control_panel",
+  "name": "Facility // Control Panel",
+  "dimension": "main",
+  "builtin": true,
+  "enabled": true,
+  "floorBlock": "concrete",
+  "wallBlock": "concrete",
+  "ceilingBlock": "power_ceiling",
+  "lightBlock": "flashing_light",
+  "pillarBlock": "bricks",
+  "trimBlock": "pipe",
+  "ceilingHeight": 8,
+  "corridorScale": 22,
+  "corridorWidth": 4,
+  "wallDensity": 0.35,
+  "roomChance": 1,
+  "pillarDensity": 0.3,
+  "voidChance": 0,
+  "lightSpacing": 6,
+  "propDensity": 0.75,
+  "waterLevel": 0,
+  "regionScale": 0.01,
+  "spawnThreshold": 0.65,
+  "outdoor": false,
+  "ambientColor": [
+    0.14,
+    0.18,
+    0.15
+  ],
+  "fogColor": [
+    0.014,
+    0.025,
+    0.018
+  ],
+  "ambientMinGap": 4,
+  "ambientMaxGap": 12,
+  "ambientVolMin": 0.35,
+  "ambientVolMax": 0.55,
+  "includeInDreamAmalgam": true,
+  "dreamTechFragment": true,
+  "wallText": {
+    "enabled": true,
+    "messages": [
+      "> LOC.PING",
+      "> POWER.RESTORE",
+      "> WEATHER.CLEAR"
+    ]
+  },
+  "surroundingPalette": {
+    "wall": "yellow_wall",
+    "floor": "yellow_floor"
+  },
+  "runPalette": {
+    "floor": "security_floor",
+    "wall": "security_wall",
+    "ceiling": "security_ceiling",
+    "trim": "security_trim",
+    "propHurdle": "desk",
+    "propTall": "server_rack",
+    "propAccent": "control_monitor",
+    "outdoor": false
+  },
+  "notes": "22x22 4-Bay Floppy Disk drive array unlocking slot 0 Controller."
+}

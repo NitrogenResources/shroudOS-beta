@@ -1,0 +1,65 @@
+{
+  "id": "party",
+  "name": "Sector 06 // Party Halls",
+  "dimension": "main",
+  "builtin": true,
+  "enabled": true,
+  "floorBlock": "party_floor",
+  "wallBlock": "party_wall",
+  "ceilingBlock": "party_ceiling",
+  "lightBlock": "flashing_light",
+  "pillarBlock": "party_wall",
+  "ceilingHeight": 9,
+  "corridorScale": 24,
+  "corridorWidth": 6,
+  "wallDensity": 0.32,
+  "roomChance": 0.88,
+  "pillarDensity": 0.25,
+  "voidChance": 0,
+  "lightSpacing": 8,
+  "propDensity": 0.8,
+  "waterLevel": 0,
+  "regionScale": 0.0046,
+  "spawnThreshold": 0.2,
+  "outdoor": false,
+  "ambientColor": [
+    0.18,
+    0.18,
+    0.16
+  ],
+  "fogColor": [
+    0.02,
+    0.02,
+    0.024
+  ],
+  "ambientMinGap": 5,
+  "ambientMaxGap": 15,
+  "ambientVolMin": 0.35,
+  "ambientVolMax": 0.55,
+  "includeInDreamAmalgam": true,
+  "wallText": {
+    "enabled": true,
+    "messages": [
+      "HAVE FUN :)",
+      "COME TO THE PARTY =)",
+      "DON'T POP THEM",
+      "CAKE IS WAITING :)",
+      "SMILE FOR US"
+    ]
+  },
+  "surroundingPalette": {
+    "wall": "party_wall",
+    "floor": "party_floor"
+  },
+  "runPalette": {
+    "floor": "party_floor",
+    "wall": "party_wall",
+    "ceiling": "party_ceiling",
+    "trim": "pink_concrete",
+    "propHurdle": "party_table",
+    "propTall": "party_wall",
+    "propAccent": "party_snack_table",
+    "outdoor": false
+  },
+  "notes": "Confetti carpets, balloons, banquet cake tables, and Partygoers."
+}

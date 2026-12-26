@@ -1,0 +1,55 @@
+{
+  "id": "vance_rift_gate",
+  "numericId": 172,
+  "name": "RIFT ANCHOR GATE",
+  "solid": false,
+  "opaque": false,
+  "shape": "run_door",
+  "components": {
+    "light_passthrough": true,
+    "procedural_shape": true
+  },
+  "directional": true,
+  "indestructible": true,
+  "breakTime": 999999,
+  "defaultBreakTime": 999999,
+  "dropSelf": false,
+  "emissive": true,
+  "lightLevel": 0.96,
+  "lightColor": [1.0, 0.28, 0.14],
+  "collisionBox": [],
+  "selectionBox": [
+    [0, 0, 0.34, 1, 1, 0.66]
+  ],
+  "maxStack": 16,
+  "faces": {
+    "frame": {
+      "color": [0.24, 0.22, 0.24],
+      "texture": "vance_rift_gate_frame.png"
+    },
+    "bottom": {
+      "color": [1.0, 0.34, 0.18],
+      "texture": "vance_rift_gate_bottom.png"
+    },
+    "top": {
+      "color": [1.0, 0.38, 0.22],
+      "texture": "vance_rift_gate_top.png"
+    },
+    "all": {
+      "color": [1.0, 0.34, 0.18],
+      "texture": "vance_rift_gate_core.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "model": "vance_rift_gate.geo.json",
+  "acousticReflectance": 0.72,
+  "emitOffset": [0, -0.48, 0],
+  "interact": {
+    "type": "enter_vance_pocket",
+    "hudAction": "use"
+  }
+}

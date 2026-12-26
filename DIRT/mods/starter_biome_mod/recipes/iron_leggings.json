@@ -1,0 +1,15 @@
+{
+  "type": "velum:crafting_shaped",
+  "pattern": [
+    "MMM",
+    "M M",
+    "M M"
+  ],
+  "key": {
+    "M": "iron_ingot"
+  },
+  "result": {
+    "item": "iron_leggings",
+    "count": 1
+  }
+}

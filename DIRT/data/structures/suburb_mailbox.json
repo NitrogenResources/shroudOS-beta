@@ -1,0 +1,31 @@
+{
+  "id": "suburb_mailbox",
+  "size": [
+    1,
+    1,
+    1
+  ],
+  "palette": {
+    "A": {
+      "id": "mailbox",
+      "meta": 2
+    }
+  },
+  "blocks": [
+    {
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "key": "A"
+    }
+  ],
+  "placement": {
+    "enabled": false,
+    "biomes": [
+      "suburb"
+    ],
+    "dimension": "main"
+  }
+}

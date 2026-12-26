@@ -1,0 +1,28 @@
+{
+  "id": "red_catwalk_slab",
+  "name": "SECTOR SLAB",
+  "solid": true,
+  "shape": "slab",
+  "tool": "pickaxe",
+  "breakTime": 1.2,
+  "defaultBreakTime": 2.4,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.74,
+        0.58,
+        0.6
+      ],
+      "texture": "red_catwalk_slab.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "model": "red_catwalk_slab.geo.json",
+  "acousticReflectance": 0.72,
+  "minToolTier": 2
+}

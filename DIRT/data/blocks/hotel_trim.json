@@ -1,0 +1,34 @@
+{
+  "id": "hotel_trim",
+  "numericId": 79,
+  "name": "MAHOGANY TRIM",
+  "solid": true,
+  "opaque": true,
+  "tool": "axe",
+  "breakTime": 1.15,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.34,
+        0.18,
+        0.11
+      ],
+      "texture": "hotel_trim.png"
+    }
+  },
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "wood_step"
+  },
+  "acousticReflectance": 0.66,
+  "proceduralWall": true,
+  "minToolTier": 1,
+  "components": {
+    "grunge": {
+      "dirt": 0.42,
+      "blood": 0.12
+    }
+  }
+}

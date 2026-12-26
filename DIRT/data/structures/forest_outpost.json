@@ -1,0 +1,25 @@
+{
+  "id": "forest_outpost",
+  "kind": "procedural",
+  "size": [21, 8, 21],
+  "palette": {
+    "P": { "id": "forest_path", "meta": 0 },
+    "G": { "id": "grass", "meta": 0 },
+    "C": { "id": "campfire", "meta": 0 },
+    "T": { "id": "tent_canvas", "meta": 0 }
+  },
+  "blocks": [],
+  "placement": { "enabled": false, "biomes": ["forest"], "dimension": "main" },
+  "proceduralConfig": {
+    "clearingRadius": 10,
+    "campfireStructure": "forest_campfire",
+    "trailPostStructure": "forest_trail_post",
+    "tentLargeStructure": "camp_tent_large",
+    "tentSmallStructure": "camp_tent_small",
+    "cartStructure": "camp_cart",
+    "npcId": "npc",
+    "npcBaseOffsets": [[-2.5, -2.5], [2.5, -2.5], [-2.5, 2.5]],
+    "npcBonusOffset": [2.5, 2.5],
+    "npcBonusChance": 0.72
+  }
+}

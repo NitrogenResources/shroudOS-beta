@@ -1,0 +1,15 @@
+{
+  "type": "velum:crafting_shaped",
+  "pattern": [
+    "MMM",
+    "M M",
+    "M M"
+  ],
+  "key": {
+    "M": "leather"
+  },
+  "result": {
+    "item": "leather_leggings",
+    "count": 1
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "run",
+  "name": "DIMENSION // THE PURGE",
+  "builtin": true,
+  "halfExtent": null,
+  "defaultBiome": "run",
+  "outdoor": false,
+  "lightsOutEnabled": false,
+  "rainEnabled": false,
+  "ephemeral": true,
+  "persistChunks": false,
+  "persistentWaypoints": false,
+  "allowProceduralWallText": false,
+  "biomeGlitchEnabled": false,
+  "franticLights": true,
+  "topCapY": 24,
+  "voidThreshold": 2.5,
+  "voidBehavior": "fail_escape",
+  "mobSpawnTimer": 1.2,
+  "mobDespawnDist": 44,
+  "disableLightReaction": true,
+  "maxBlockEntityDist": null,
+  "ambientBiomeOverride": "run",
+  "allowedLightBlocks": [
+    "red_flashing_light",
+    "green_flashing_light",
+    "run_door"
+  ],
+  "multiplayerSynced": false,
+  "defaultSpawn": {
+    "x": 0.5,
+    "y": 4.1,
+    "z": 8.5,
+    "yaw": -90
+  },
+  "exitDoorPos": {
+    "x": 0.5,
+    "y": 5,
+    "z": -221.5
+  },
+  "alarmPulse": {
+    "active": true,
+    "speed": 4.2,
+    "min": 0.35,
+    "max": 0.85
+  },
+  "cameraShake": {
+    "speedX": 23,
+    "speedY": 19,
+    "ampX": 0.01,
+    "ampY": 0.01
+  },
+  "fogColor": [
+    0.045,
+    0.008,
+    0.012
+  ],
+  "ambientColor": [
+    0.24,
+    0.09,
+    0.1
+  ],
+  "notes": "Linear 225-block multi-biome emergency gauntlet culminating at the exit door."
+}

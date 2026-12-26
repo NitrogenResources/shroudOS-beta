@@ -1,0 +1,40 @@
+{
+  "id": "lockdown",
+  "name": "DIMENSION // LOCKDOWN",
+  "builtin": true,
+  "halfExtent": null,
+  "defaultBiome": "default",
+  "outdoor": false,
+  "lightsOutEnabled": false,
+  "rainEnabled": false,
+  "ephemeral": true,
+  "persistChunks": false,
+  "persistentWaypoints": false,
+  "allowProceduralWallText": true,
+  "biomeGlitchEnabled": true,
+  "franticLights": false,
+  "floorY": 19,
+  "topCapY": 34,
+  "voidThreshold": 0.5,
+  "voidBehavior": "damage",
+  "mobSpawnTimer": 1.2,
+  "mobDespawnDist": 68,
+  "disableLightReaction": false,
+  "maxBlockEntityDist": null,
+  "ambientBiomeOverride": null,
+  "allowedLightBlocks": [
+    "red_flashing_light"
+  ],
+  "multiplayerSynced": false,
+  "fogColor": [
+    0.025,
+    0.009,
+    0.01
+  ],
+  "ambientColor": [
+    0.14,
+    0.09,
+    0.09
+  ],
+  "notes": "Private, temporary lockdown mirror of the main dimension unlocked from working elevators once the player obtains the Hard Drive from Substructure's Security Room (until completing the Run dimension). Contains the Override Room, locked red terminals, locked elevators, red flashing ceiling fixtures, no outdoor sky/rain/Lights Out/personal waypoints, and hell-level entity spawns."
+}

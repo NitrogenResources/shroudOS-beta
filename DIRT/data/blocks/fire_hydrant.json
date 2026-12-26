@@ -1,0 +1,55 @@
+{
+  "id": "fire_hydrant",
+  "numericId": 153,
+  "name": "FIRE HYDRANT",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "model": "fire_hydrant.geo.json",
+  "directional": true,
+  "components": {
+    "light_passthrough": true
+  },
+  "collisionBox": [
+    [
+      0.25,
+      0,
+      0.25,
+      0.75,
+      0.95,
+      0.75
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.1875,
+      0,
+      0.1875,
+      0.8125,
+      1,
+      0.8125
+    ]
+  ],
+  "breakTime": 2,
+  "defaultBreakTime": 2.8,
+  "maxStack": 16,
+  "faces": {
+    "all": {
+      "color": [
+        0.72,
+        0.18,
+        0.15
+      ],
+      "texture": "fire_hydrant.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "acousticReflectance": 0.76,
+  "placement": {
+    "faceTowardPlayer": true
+  }
+}

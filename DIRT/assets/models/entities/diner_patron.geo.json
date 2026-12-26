@@ -1,0 +1,62 @@
+{
+  "format_version": "1.12.0",
+  "velum:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.diner_patron",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 2.5,
+        "visible_bounds_height": 3.0,
+        "visible_bounds_offset": [0, 1.15, 0]
+      },
+      "bones": [
+        {
+          "name": "body",
+          "pivot": [0, 12, 0],
+          "cubes": [
+            { "origin": [-3.5, 12, -2], "size": [7, 12, 4], "uv": [16, 16] }
+          ]
+        },
+        {
+          "name": "head",
+          "parent": "body",
+          "pivot": [0, 24, 0],
+          "cubes": [
+            { "origin": [-3.5, 24, -3.5], "size": [7, 7, 7], "uv": [0, 0] }
+          ]
+        },
+        {
+          "name": "left_arm",
+          "parent": "body",
+          "pivot": [-4.5, 23, 0],
+          "cubes": [
+            { "origin": [-6, 11, -1.5], "size": [2.5, 13, 3], "uv": [36, 16] }
+          ]
+        },
+        {
+          "name": "right_arm",
+          "parent": "body",
+          "pivot": [4.5, 23, 0],
+          "cubes": [
+            { "origin": [3.5, 11, -1.5], "size": [2.5, 13, 3], "uv": [36, 16], "mirror": true }
+          ]
+        },
+        {
+          "name": "left_leg",
+          "pivot": [-1.8, 12, 0],
+          "cubes": [
+            { "origin": [-3.3, 0, -1.5], "size": [3, 12, 3], "uv": [0, 16] }
+          ]
+        },
+        {
+          "name": "right_leg",
+          "pivot": [1.8, 12, 0],
+          "cubes": [
+            { "origin": [0.3, 0, -1.5], "size": [3, 12, 3], "uv": [0, 16], "mirror": true }
+          ]
+        }
+      ]
+    }
+  ]
+}

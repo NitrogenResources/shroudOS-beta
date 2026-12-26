@@ -1,0 +1,26 @@
+{
+  "id": "elevator_main",
+  "kind": "procedural",
+  "size": [11, 10, 11],
+  "palette": {
+    "F": { "id": "rusted_metal", "meta": 0 },
+    "W": { "id": "concrete", "meta": 0 },
+    "T": { "id": "hazard_stripe", "meta": 0 },
+    "D": { "id": "elevator_door", "meta": 0 },
+    "B": { "id": "elevator_button", "meta": 0 },
+    "L": { "id": "flashing_light", "meta": 0 }
+  },
+  "blocks": [],
+  "placement": { "enabled": false, "biomes": ["default", "red", "pool", "library", "party", "power"], "dimension": "main" },
+  "proceduralConfig": {
+    "cellSize": 224,
+    "minDistFromSpawn": 160,
+    "cabRadius": 2,
+    "frontApronExtent": 5,
+    "interiorHalfSize": 1,
+    "buttonRel": [-1, 21, -1],
+    "lightRel": [0, 24, 0],
+    "roofHeight": 25,
+    "exitRelPos": [0.5, 20.0, 4.2]
+  }
+}

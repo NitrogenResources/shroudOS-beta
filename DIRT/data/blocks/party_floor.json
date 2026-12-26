@@ -1,0 +1,25 @@
+{
+  "id": "party_floor",
+  "numericId": 30,
+  "name": "P FLOOR",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.16,
+        0.14,
+        0.24
+      ],
+      "texture": "party_floor.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "cloth_step"
+  },
+  "acousticReflectance": 0.88,
+  "minToolTier": 1
+}

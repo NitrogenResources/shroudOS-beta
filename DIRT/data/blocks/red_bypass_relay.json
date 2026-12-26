@@ -1,0 +1,63 @@
+{
+  "id": "red_bypass_relay",
+  "name": "ALARM RELAY",
+  "solid": false,
+  "opaque": false,
+  "shape": "power_box",
+  "components": {
+    "light_passthrough": true,
+    "procedural_shape": true,
+    "active_on_texture": true
+  },
+  "directional": true,
+  "collisionBox": [],
+  "selectionBox": [
+    0.2,
+    0.06,
+    0,
+    0.8,
+    0.94,
+    0.28
+  ],
+  "breakTime": 1.4,
+  "ambient_sound": "electric_spark",
+  "ambient_particle": "electrical_spark",
+  "ambient_interval": 4.2,
+  "maxStack": 16,
+  "faces": {
+    "all": {
+      "color": [
+        0.68,
+        0.2,
+        0.2
+      ],
+      "texture": "red_relay_on.png"
+    },
+    "on": {
+      "color": [
+        0.28,
+        0.56,
+        0.36
+      ],
+      "texture": "red_relay_off.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "model": "power_box.geo.json",
+  "acousticReflectance": 0.66,
+  "emitOffset": "wall_facing",
+  "interact": {
+    "type": "red_bypass_relay",
+    "hudAction": "use",
+    "usedBit": 4
+  },
+  "placement": {
+    "attachWallFace": true,
+    "wallAttachFlip": true
+  },
+  "minToolTier": 2
+}

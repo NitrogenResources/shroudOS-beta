@@ -1,0 +1,16 @@
+{
+  "type": "velum:crafting_shaped",
+  "pattern": [
+    "M",
+    "M"
+  ],
+  "key": {
+    "M": {
+      "item": "metal_scraps"
+    }
+  },
+  "result": {
+    "item": "pistol_ammo",
+    "count": 8
+  }
+}

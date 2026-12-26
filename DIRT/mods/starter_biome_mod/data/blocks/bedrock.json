@@ -1,0 +1,26 @@
+{
+  "id": "bedrock",
+  "name": "BEDROCK",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "breakTime": 999999,
+  "faces": {
+    "all": {
+      "color": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "texture": "bedrock.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.92,
+  "unbreakable": true,
+  "defaultBreakTime": 999999
+}

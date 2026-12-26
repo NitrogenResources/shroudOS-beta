@@ -1,0 +1,52 @@
+{
+  "id": "dream_binary",
+  "name": "REM POCKET // BINARY SUBSTRATE",
+  "builtin": true,
+  "baseDimension": "dream",
+  "parentDimension": "dream",
+  "isDefaultVariant": false,
+  "variantPriority": 10,
+  "doorRanges": [
+    {
+      "min": 401,
+      "max": 500
+    }
+  ],
+  "halfExtent": 44,
+  "defaultBiome": "binary_void",
+  "outdoor": false,
+  "lightsOutEnabled": false,
+  "rainEnabled": false,
+  "ephemeral": true,
+  "persistChunks": false,
+  "persistentWaypoints": false,
+  "allowProceduralWallText": false,
+  "biomeGlitchEnabled": false,
+  "franticLights": false,
+  "topCapY": 24,
+  "hasWakeBed": false,
+  "voidThreshold": 0.5,
+  "voidBehavior": "wake",
+  "mobSpawnTimer": 9999,
+  "mobDespawnDist": 64,
+  "disableLightReaction": true,
+  "ambientBiomeOverride": "server_room",
+  "multiplayerSynced": false,
+  "defaultSpawn": {
+    "x": 0.5,
+    "y": 4,
+    "z": 30.5,
+    "yaw": -90
+  },
+  "fogColor": [
+    0.004,
+    0.012,
+    0.006
+  ],
+  "ambientColor": [
+    0.24,
+    0.36,
+    0.26
+  ],
+  "notes": "Entity-free binary code substrate accessed through Limbo doors 401-500, featuring pitch-black blocks with seamless flowing phosphor-green 0s and 1s, a red corrupted glitch stream, and kernel CLI terminals that control Reality."
+}

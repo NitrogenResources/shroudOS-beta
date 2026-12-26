@@ -1,0 +1,54 @@
+{
+  "id": "sticky_note",
+  "numericId": 169,
+  "name": "STICKY NOTE",
+  "solid": false,
+  "opaque": false,
+  "shape": "model",
+  "model": "sticky_note.geo.json",
+  "components": {
+    "light_passthrough": true,
+    "lore_note": "sticky_note"
+  },
+  "directional": true,
+  "iconFacing": 0,
+  "breakTime": 0.15,
+  "maxStack": 64,
+  "selectionBox": [
+    0.22,
+    0.22,
+    0.0,
+    0.78,
+    0.78,
+    0.08
+  ],
+  "faces": {
+    "all": {
+      "color": [
+        0.96,
+        0.88,
+        0.45
+      ],
+      "texture": "sticky_note.png"
+    }
+  },
+  "sounds": {
+    "break": "cloth_break",
+    "place": "cloth_place",
+    "step": "cloth_step"
+  },
+  "itemTexture": "sticky_note.png",
+  "useAction": "read_lore_note",
+  "hudUseAction": "read",
+  "acousticReflectance": 0.2,
+  "placement": {
+    "attachWallFace": true,
+    "wallAttachFlip": true,
+    "faceTowardPlayer": true
+  },
+  "interact": {
+    "type": "read_lore_note",
+    "docType": "sticky_note",
+    "hudAction": "read"
+  }
+}

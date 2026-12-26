@@ -1,0 +1,33 @@
+{
+  "id": "pillar",
+  "numericId": 16,
+  "name": "PILLAR",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.85,
+        0.87,
+        0.9
+      ],
+      "texture": "pillar.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.88,
+  "proceduralWall": true,
+  "minToolTier": 2,
+  "components": {
+    "grunge": {
+      "dirt": 0.56,
+      "rust": 0.36,
+      "blood": 0.18
+    }
+  }
+}

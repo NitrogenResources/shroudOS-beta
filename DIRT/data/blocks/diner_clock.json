@@ -1,0 +1,54 @@
+{
+  "id": "diner_clock",
+  "numericId": 126,
+  "name": "FROZEN CLOCK",
+  "solid": false,
+  "opaque": false,
+  "shape": "model",
+  "model": "diner_clock.geo.json",
+  "components": {
+    "light_passthrough": true
+  },
+  "maxStack": 16,
+  "minToolTier": 2,
+  "breakTime": 1.0,
+  "directional": true,
+  "selectionBox": [
+    [
+      0.1,
+      0.1,
+      0.84,
+      0.9,
+      0.9,
+      1.0
+    ]
+  ],
+  "faces": {
+    "all": {
+      "color": [
+        0.76,
+        0.76,
+        0.78
+      ],
+      "texture": "diner_chrome.png"
+    },
+    "front": {
+      "color": [
+        0.94,
+        0.94,
+        0.96
+      ],
+      "texture": "diner_clock.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "acousticReflectance": 0.78,
+  "interact": {
+    "type": "diner_clock",
+    "hudAction": "use"
+  }
+}

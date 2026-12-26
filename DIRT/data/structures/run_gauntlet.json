@@ -1,0 +1,43 @@
+{
+  "id": "run_gauntlet",
+  "kind": "procedural",
+  "size": [13, 12, 238],
+  "palette": {
+    "F": { "id": "security_floor", "meta": 0 },
+    "W": { "id": "security_wall", "meta": 0 },
+    "C": { "id": "security_ceiling", "meta": 0 },
+    "T": { "id": "security_trim", "meta": 0 },
+    "L": { "id": "red_flashing_light", "meta": 0 },
+    "G": { "id": "green_flashing_light", "meta": 0 },
+    "D": { "id": "run_door", "meta": 0 }
+  },
+  "blocks": [],
+  "placement": { "enabled": false, "biomes": ["run"], "dimension": "run" },
+  "proceduralConfig": {
+    "minX": -14,
+    "maxX": 14,
+    "minZ": -228,
+    "maxZ": 14,
+    "segmentLength": 14,
+    "startZ": 2,
+    "endZ": -209,
+    "exitDoorPos": [0, 5, -221],
+    "segmentSequence": [
+      "default",
+      "red",
+      "pool",
+      "library",
+      "party",
+      "power",
+      "forest",
+      "suburb",
+      "hotel",
+      "arcade",
+      "office",
+      "server_room",
+      "control_panel",
+      "power_room",
+      "castle"
+    ]
+  }
+}

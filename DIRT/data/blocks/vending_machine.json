@@ -1,0 +1,91 @@
+{
+  "id": "vending_machine",
+  "numericId": 54,
+  "name": "VENDING",
+  "solid": true,
+  "opaque": false,
+  "shape": "vending_machine",
+  "components": {
+    "light_passthrough": true,
+    "procedural_shape": true,
+    "tall_appliance": true
+  },
+  "directional": true,
+  "collisionBox": [
+    [
+      0.06,
+      0,
+      0.06,
+      0.94,
+      1,
+      0.94
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.06,
+      0,
+      0.06,
+      0.94,
+      1,
+      0.94
+    ]
+  ],
+  "tool": "pickaxe",
+  "breakTime": 2,
+  "defaultBreakTime": 4.2,
+  "maxStack": 16,
+  "faces": {
+    "all": {
+      "color": [
+        0.22,
+        0.56,
+        0.62
+      ],
+      "texture": "vending_side.png"
+    },
+    "top": {
+      "color": [
+        0.2,
+        0.48,
+        0.54
+      ],
+      "texture": "vending_top.png"
+    },
+    "bottom_front": {
+      "color": [
+        0.24,
+        0.62,
+        0.68
+      ],
+      "texture": "vending_bottom_front.png"
+    },
+    "top_front": {
+      "color": [
+        0.28,
+        0.72,
+        0.78
+      ],
+      "texture": "vending_top_front.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "entityRender": true,
+  "entityTexture": "vending_machine.png",
+  "model": "vending_machine.geo.json",
+  "acousticReflectance": 0.66,
+  "interact": {
+    "type": "open_ui",
+    "ui": "vending",
+    "hudAction": "open"
+  },
+  "placement": {
+    "tallTwoBlock": true,
+    "faceTowardPlayer": true
+  },
+  "minToolTier": 2
+}

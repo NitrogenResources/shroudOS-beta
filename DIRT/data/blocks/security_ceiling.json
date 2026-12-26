@@ -1,0 +1,29 @@
+{
+  "id": "security_ceiling",
+  "numericId": 97,
+  "name": "SECURITY CEILING",
+  "solid": true,
+  "opaque": true,
+  "shape": "cube",
+  "tool": "pickaxe",
+  "breakTime": 4.8,
+  "defaultBreakTime": 2.8,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.19,
+        0.22,
+        0.26
+      ],
+      "texture": "security_ceiling.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.66,
+  "minToolTier": 3
+}

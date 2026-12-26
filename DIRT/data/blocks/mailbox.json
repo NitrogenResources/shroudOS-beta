@@ -1,0 +1,61 @@
+{
+  "id": "mailbox",
+  "numericId": 52,
+  "name": "MAILBOX",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "components": {
+    "light_passthrough": true
+  },
+  "model": "mailbox.geo.json",
+  "directional": true,
+  "collisionBox": [
+    [
+      0.25,
+      0,
+      0.125,
+      0.75,
+      1,
+      0.875
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.25,
+      0,
+      0.125,
+      0.75,
+      1,
+      0.875
+    ]
+  ],
+  "tool": "axe",
+  "breakTime": 0.9,
+  "defaultBreakTime": 1.4,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.36,
+        0.44,
+        0.56
+      ],
+      "texture": "mailbox.png"
+    }
+  },
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "wood_step"
+  },
+  "acousticReflectance": 0.66,
+  "emitOffset": [
+    0,
+    -0.02,
+    0
+  ],
+  "placement": {
+    "faceTowardPlayer": true
+  }
+}

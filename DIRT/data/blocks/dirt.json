@@ -1,0 +1,25 @@
+{
+  "id": "dirt",
+  "numericId": 2,
+  "name": "DIRT",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.52,
+        0.35,
+        0.2
+      ],
+      "texture": "dirt.png"
+    }
+  },
+  "sounds": {
+    "break": "dirt_break",
+    "place": "dirt_place",
+    "step": "dirt_step"
+  },
+  "acousticReflectance": 0.36,
+  "minToolTier": 1
+}

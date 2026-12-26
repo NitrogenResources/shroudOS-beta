@@ -1,0 +1,70 @@
+{
+  "id": "velum_utility_truck",
+  "numericId": 173,
+  "name": "VELUM UTILITY TRUCK",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "model": "classic_car.geo.json",
+  "directional": true,
+  "entityRender": true,
+  "entityTexture": "velum_utility_truck.png",
+  "customMesh": "velum_utility_truck",
+  "multiBlockCollision": true,
+  "lightsOutOff": true,
+  "renderBounds": [
+    -1.25,
+    0,
+    -2.55,
+    1.25,
+    2.25,
+    2.55
+  ],
+  "components": {
+    "light_passthrough": true
+  },
+  "collisionBox": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.86,
+      1.0
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  ],
+  "indestructible": true,
+  "breakTime": 999999,
+  "defaultBreakTime": 999999,
+  "tool": "pickaxe",
+  "maxStack": 1,
+  "faces": {
+    "all": {
+      "color": [
+        0.89,
+        0.89,
+        0.85
+      ],
+      "texture": "car_wheel.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "acousticReflectance": 0.72,
+  "placement": {
+    "faceTowardPlayer": true
+  }
+}

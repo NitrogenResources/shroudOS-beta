@@ -1,0 +1,31 @@
+{
+  "id": "diner_tile_white",
+  "numericId": 121,
+  "name": "DINER WHT TILE",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "minToolTier": 2,
+  "breakTime": 1.6,
+  "faces": {
+    "all": {
+      "color": [
+        0.92,
+        0.92,
+        0.93
+      ],
+      "texture": "diner_tile_white.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.88,
+  "components": {
+    "protected_in_dimensions": [
+      "dream_diner"
+    ]
+  }
+}

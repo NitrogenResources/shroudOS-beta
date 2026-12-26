@@ -1,0 +1,57 @@
+{
+  "id": "water_cooler",
+  "numericId": 93,
+  "name": "WATER COOLER",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "components": {
+    "light_passthrough": true
+  },
+  "model": "water_cooler.geo.json",
+  "directional": true,
+  "collisionBox": [
+    [
+      0.1875,
+      0,
+      0.1875,
+      0.8125,
+      1,
+      0.8125
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.1875,
+      0,
+      0.1875,
+      0.8125,
+      1,
+      0.8125
+    ]
+  ],
+  "tool": "pickaxe",
+  "breakTime": 0.9,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.76,
+        0.86,
+        0.92
+      ],
+      "texture": "water_cooler.png"
+    }
+  },
+  "sounds": {
+    "break": "glass_break",
+    "place": "glass_place",
+    "step": "glass_step"
+  },
+  "acousticReflectance": 0.66,
+  "emitOffset": [
+    0,
+    -0.02,
+    0
+  ]
+}

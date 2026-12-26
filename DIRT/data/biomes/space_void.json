@@ -1,0 +1,25 @@
+{
+  "id": "space_void",
+  "name": "REM Pocket // Orbital Void",
+  "dimension": "dream_space",
+  "outdoor": true,
+  "rainEligible": false,
+  "weatherMode": "none",
+  "ambientFallback": "dream",
+  "fogColor": [
+    0.005,
+    0.007,
+    0.016
+  ],
+  "ambientColor": [
+    0.58,
+    0.64,
+    0.78
+  ],
+  "skyColor": [
+    0.58,
+    0.64,
+    0.78
+  ],
+  "mobSpawns": []
+}

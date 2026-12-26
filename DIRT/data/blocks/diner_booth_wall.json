@@ -1,0 +1,26 @@
+{
+  "id": "diner_booth_wall",
+  "numericId": 124,
+  "name": "DINER BOOTH WALL",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "minToolTier": 2,
+  "breakTime": 1.4,
+  "faces": {
+    "all": {
+      "color": [
+        0.34,
+        0.34,
+        0.36
+      ],
+      "texture": "diner_booth_wall.png"
+    }
+  },
+  "sounds": {
+    "break": "cloth_break",
+    "place": "cloth_place",
+    "step": "cloth_step"
+  },
+  "acousticReflectance": 0.38
+}

@@ -1,0 +1,55 @@
+{
+  "id": "awning_blue",
+  "numericId": 162,
+  "name": "BLUE AWNING",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "model": "awning_blue.geo.json",
+  "directional": true,
+  "components": {
+    "light_passthrough": true
+  },
+  "collisionBox": [
+    [
+      0,
+      0.25,
+      0,
+      1,
+      1,
+      1
+    ]
+  ],
+  "selectionBox": [
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ]
+  ],
+  "breakTime": 0.6,
+  "defaultBreakTime": 0.9,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.19,
+        0.42,
+        0.58
+      ],
+      "texture": "awning_blue.png"
+    }
+  },
+  "sounds": {
+    "break": "cloth_break",
+    "place": "cloth_place",
+    "step": "cloth_step"
+  },
+  "acousticReflectance": 0.55,
+  "placement": {
+    "faceTowardPlayer": true
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "sentinel",
+  "name": "ARMORED SENTINEL",
+  "hostile": true,
+  "silent": true,
+  "persistent": true,
+  "patrolRadius": 24,
+  "spawnRules": null,
+  "maxHealth": 75,
+  "damage_particle": "blood",
+  "damageResistance": 0.45,
+  "speed": 3.2,
+  "chaseSpeed": 6.4,
+  "hitbox": {
+    "width": 0.72,
+    "height": 2.02
+  },
+  "aggroRange": 18,
+  "leashRange": 30,
+  "attack": {
+    "damage": 9,
+    "range": 2.35,
+    "cooldown": 1.15,
+    "knockback": 6.5
+  },
+  "lookReaction": {
+    "behavior": "none"
+  },
+  "lightReaction": {
+    "behavior": "none"
+  },
+  "lootTable": [
+    {
+      "itemId": "metal_scraps",
+      "min": 2,
+      "max": 4,
+      "chance": 0.9
+    },
+    {
+      "itemId": "pistol_ammo",
+      "min": 2,
+      "max": 6,
+      "chance": 0.55
+    },
+    {
+      "itemId": "battery",
+      "min": 1,
+      "max": 1,
+      "chance": 0.35
+    }
+  ],
+  "model": "sentinel.geo.json",
+  "animation": "humanoid.animation.json",
+  "texture": "sentinel.png",
+  "animations": {
+    "idle": "animation.humanoid.idle",
+    "walk": "animation.humanoid.walk",
+    "run": "animation.humanoid.run",
+    "jump": "animation.humanoid.jump",
+    "airborne": "animation.humanoid.airborne",
+    "land": "animation.humanoid.land",
+    "attack": "animation.humanoid.attack",
+    "death": "animation.humanoid.death"
+  },
+  "sounds": {},
+  "components": {
+    "persistent": true
+  }
+}

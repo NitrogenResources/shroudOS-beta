@@ -1,0 +1,26 @@
+{
+  "id": "red_floor",
+  "numericId": 9,
+  "name": "Red Floor",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.42,
+        0.1,
+        0.1
+      ],
+      "texture": "red_floor.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.88,
+  "minToolTier": 2,
+  "breakTime": 2.6
+}

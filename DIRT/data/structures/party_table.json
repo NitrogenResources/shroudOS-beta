@@ -1,0 +1,29 @@
+{
+  "id": "party_table",
+  "size": [5, 2, 4],
+  "palette": {
+    "D": { "id": "desk", "meta": 0 },
+    "K": { "id": "cake", "meta": 0 },
+    "CN": { "id": "chair", "meta": 2 },
+    "CS": { "id": "chair", "meta": 0 }
+  },
+  "blocks": [
+    { "pos": [1, 0, 0], "key": "CN" },
+    { "pos": [2, 0, 0], "key": "CN" },
+    { "pos": [3, 0, 0], "key": "CN" },
+    { "pos": [0, 0, 1], "key": "D" },
+    { "pos": [1, 0, 1], "key": "D" },
+    { "pos": [2, 0, 1], "key": "D" },
+    { "pos": [3, 0, 1], "key": "D" },
+    { "pos": [4, 0, 1], "key": "D" },
+    { "pos": [0, 0, 2], "key": "D" },
+    { "pos": [1, 0, 2], "key": "D" },
+    { "pos": [2, 0, 2], "key": "D" },
+    { "pos": [3, 0, 2], "key": "D" },
+    { "pos": [4, 0, 2], "key": "D" },
+    { "pos": [2, 1, 1], "key": "K" },
+    { "pos": [1, 0, 3], "key": "CS" },
+    { "pos": [2, 0, 3], "key": "CS" },
+    { "pos": [3, 0, 3], "key": "CS" }
+  ]
+}

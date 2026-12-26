@@ -1,0 +1,32 @@
+{
+  "id": "yellow_wall",
+  "numericId": 5,
+  "name": "Yellow Wall",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.55,
+        0.57,
+        0.6
+      ],
+      "texture": "yellow_wall.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.88,
+  "proceduralWall": true,
+  "minToolTier": 1,
+  "components": {
+    "grunge": {
+      "dirt": 0.52,
+      "blood": 0.1
+    }
+  }
+}

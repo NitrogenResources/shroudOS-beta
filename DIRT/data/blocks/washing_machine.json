@@ -1,0 +1,57 @@
+{
+  "id": "washing_machine",
+  "numericId": 165,
+  "name": "WASHING MACHINE",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "model": "washing_machine.geo.json",
+  "iconFacing": 0,
+  "components": {
+    "light_passthrough": true
+  },
+  "directional": true,
+  "collisionBox": [
+    [
+      0.02,
+      0,
+      0.05,
+      0.98,
+      1.0,
+      0.95
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.02,
+      0,
+      0.05,
+      0.98,
+      1.0,
+      0.95
+    ]
+  ],
+  "tool": "pickaxe",
+  "breakTime": 1.8,
+  "defaultBreakTime": 2.6,
+  "maxStack": 16,
+  "faces": {
+    "all": {
+      "color": [
+        0.88,
+        0.91,
+        0.94
+      ],
+      "texture": "washing_machine.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "acousticReflectance": 0.72,
+  "placement": {
+    "faceTowardPlayer": true
+  }
+}

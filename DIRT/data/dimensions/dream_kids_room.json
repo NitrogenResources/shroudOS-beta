@@ -1,0 +1,58 @@
+{
+  "id": "dream_kids_room",
+  "name": "REM POCKET // GIANT PLAYROOM",
+  "builtin": true,
+  "baseDimension": "dream",
+  "parentDimension": "dream",
+  "isDefaultVariant": false,
+  "variantPriority": 10,
+  "doorRanges": [
+    {
+      "min": 1,
+      "max": 100
+    }
+  ],
+  "halfExtent": 52,
+  "defaultBiome": "kids_room",
+  "outdoor": false,
+  "lightsOutEnabled": false,
+  "rainEnabled": false,
+  "ephemeral": true,
+  "persistChunks": false,
+  "persistentWaypoints": false,
+  "allowProceduralWallText": false,
+  "biomeGlitchEnabled": false,
+  "franticLights": false,
+  "topCapY": 52,
+  "voidThreshold": 1.5,
+  "voidBehavior": "wake",
+  "mobSpawnTimer": 6.5,
+  "mobDespawnDist": 64,
+  "disableLightReaction": true,
+  "maxBlockEntityDist": null,
+  "ambientBiomeOverride": "kids_room",
+  "allowedLightBlocks": null,
+  "multiplayerSynced": false,
+  "defaultSpawn": {
+    "x": 0.5,
+    "y": 4,
+    "z": 28.5,
+    "yaw": -90
+  },
+  "castleBedPos": {
+    "x": -33.5,
+    "y": 12.5,
+    "z": -33.5
+  },
+  "fogColor": [
+    0.76,
+    0.68,
+    0.86
+  ],
+  "ambientColor": [
+    0.76,
+    0.72,
+    0.8
+  ],
+  "notes": "Giant toy-scaled kid's bedroom accessed through Limbo doors 1-100."
+}

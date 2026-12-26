@@ -1,0 +1,104 @@
+{
+  "id": "armory_supply_bench",
+  "size": [
+    4,
+    3,
+    2
+  ],
+  "palette": {
+    "W": {
+      "id": "workstation",
+      "meta": 2
+    },
+    "D": {
+      "id": "desk",
+      "meta": 0
+    },
+    "C": {
+      "id": "chest",
+      "meta": 2
+    },
+    "S": {
+      "id": "chair",
+      "meta": 0
+    },
+    "G": {
+      "id": "pistol_block",
+      "meta": 0
+    },
+    "A": {
+      "id": "ammo_box",
+      "meta": 0
+    },
+    "B": {
+      "id": "crowbar_block",
+      "meta": 1
+    }
+  },
+  "blocks": [
+    {
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "key": "W"
+    },
+    {
+      "pos": [
+        1,
+        0,
+        0
+      ],
+      "key": "D"
+    },
+    {
+      "pos": [
+        2,
+        0,
+        0
+      ],
+      "key": "D"
+    },
+    {
+      "pos": [
+        3,
+        0,
+        0
+      ],
+      "key": "C"
+    },
+    {
+      "pos": [
+        1,
+        1,
+        0
+      ],
+      "key": "G"
+    },
+    {
+      "pos": [
+        2,
+        1,
+        0
+      ],
+      "key": "A"
+    },
+    {
+      "pos": [
+        2,
+        0,
+        1
+      ],
+      "key": "B"
+    },
+    {
+      "pos": [
+        1,
+        0,
+        1
+      ],
+      "key": "S"
+    }
+  ]
+}

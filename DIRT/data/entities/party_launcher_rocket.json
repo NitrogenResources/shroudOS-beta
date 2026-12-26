@@ -1,0 +1,32 @@
+{
+  "id": "party_launcher_rocket",
+  "name": "PARTY LAUNCHER POPPER",
+  "projectile": true,
+  "projectileKind": "rocket",
+  "hostile": false,
+  "passive": true,
+  "maxHealth": 1,
+  "speed": 28,
+  "maxDistance": 72,
+  "maxAge": 3.5,
+  "gravity": 1.2,
+  "hitbox": { "width": 0.34, "height": 0.34 },
+  "explosionRadius": 5.5,
+  "explosionDamage": 40,
+  "explosionKnockback": 14.0,
+  "explosionEffect": "confetti_blast",
+  "explosionKind": "concentrated",
+  "spawnRules": null,
+  "lootTable": [],
+  "model": "party_launcher_rocket.geo.json",
+  "animation": "party_launcher_rocket.animation.json",
+  "texture": "party_launcher_rocket.png",
+  "modelScale": 1.0,
+  "animations": {
+    "fly": "animation.party_launcher_rocket.fly"
+  },
+  "sounds": {
+    "shoot": "party_launcher_shoot",
+    "explode": "party_launcher_explode"
+  }
+}

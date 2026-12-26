@@ -1,0 +1,20 @@
+{
+  "id": "tech_power_room",
+  "kind": "procedural",
+  "size": [22, 9, 22],
+  "palette": {
+    "F": { "id": "cracked_concrete", "meta": 0 },
+    "W": { "id": "bricks", "meta": 0 },
+    "C": { "id": "power_ceiling", "meta": 0 },
+    "H": { "id": "hazard_stripe", "meta": 0 },
+    "M": { "id": "rusted_metal", "meta": 0 },
+    "K": { "id": "power_calibrator", "meta": 0 }
+  },
+  "blocks": [],
+  "placement": { "enabled": false, "biomes": ["power_room"], "dimension": "main" },
+  "proceduralConfig": {
+    "cellSize": 520,
+    "ceilY": 11,
+    "calibratorBayStructure": "power_calibrator_bay"
+  }
+}

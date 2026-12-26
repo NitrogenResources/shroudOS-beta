@@ -1,0 +1,58 @@
+{
+  "id": "filing_cabinet",
+  "numericId": 92,
+  "name": "FILING CABINET",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "components": {
+    "light_passthrough": true
+  },
+  "model": "filing_cabinet.geo.json",
+  "directional": true,
+  "collisionBox": [
+    [
+      0.0625,
+      0,
+      0.0625,
+      0.9375,
+      1,
+      0.9375
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.0625,
+      0,
+      0.0625,
+      0.9375,
+      1,
+      0.9375
+    ]
+  ],
+  "tool": "pickaxe",
+  "breakTime": 1.2,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.64,
+        0.63,
+        0.59
+      ],
+      "texture": "filing_cabinet.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "acousticReflectance": 0.66,
+  "emitOffset": [
+    0,
+    -0.02,
+    0
+  ],
+  "minToolTier": 1
+}

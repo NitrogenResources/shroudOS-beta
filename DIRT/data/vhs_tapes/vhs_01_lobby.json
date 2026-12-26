@@ -1,0 +1,2403 @@
+{
+  "id": "vhs_01_lobby",
+  "tapeId": 0,
+  "code": "VHS_01",
+  "shortKey": "form.ui.vhs.tape.0.short",
+  "shortFallback": "LOBBY_CAM_04",
+  "titleKey": "form.ui.vhs.tape.0.title",
+  "titleFallback": "HOTEL CHECK-IN // 03:14 AM",
+  "channel": "CAM-04 // GRAND HOTEL LOBBY",
+  "dateStamp": "1993-03-14 03:14",
+  "duration": 20,
+  "lockTime": 10.8,
+  "anomalyTime": 10.8,
+  "stage": {
+    "boxes": [
+      {
+        "min": [
+          -11,
+          4,
+          -11
+        ],
+        "max": [
+          11,
+          4,
+          -11
+        ],
+        "block": "oak_planks"
+      },
+      {
+        "min": [
+          -11,
+          4,
+          -10
+        ],
+        "max": [
+          -4,
+          4,
+          -4
+        ],
+        "block": "oak_planks"
+      },
+      {
+        "min": [
+          -3,
+          4,
+          -10
+        ],
+        "max": [
+          3,
+          4,
+          26
+        ],
+        "block": "hotel_carpet"
+      },
+      {
+        "min": [
+          4,
+          4,
+          -10
+        ],
+        "max": [
+          11,
+          4,
+          -4
+        ],
+        "block": "oak_planks"
+      },
+      {
+        "min": [
+          -11,
+          4,
+          -3
+        ],
+        "max": [
+          -11,
+          4,
+          11
+        ],
+        "block": "oak_planks"
+      },
+      {
+        "min": [
+          -10,
+          4,
+          -3
+        ],
+        "max": [
+          -4,
+          4,
+          2
+        ],
+        "block": "hotel_carpet"
+      },
+      {
+        "min": [
+          4,
+          4,
+          -3
+        ],
+        "max": [
+          10,
+          4,
+          2
+        ],
+        "block": "hotel_carpet"
+      },
+      {
+        "min": [
+          11,
+          4,
+          -3
+        ],
+        "max": [
+          11,
+          4,
+          11
+        ],
+        "block": "oak_planks"
+      },
+      {
+        "min": [
+          -10,
+          4,
+          3
+        ],
+        "max": [
+          -4,
+          4,
+          10
+        ],
+        "block": "oak_planks"
+      },
+      {
+        "min": [
+          4,
+          4,
+          3
+        ],
+        "max": [
+          10,
+          4,
+          10
+        ],
+        "block": "oak_planks"
+      },
+      {
+        "min": [
+          -10,
+          4,
+          11
+        ],
+        "max": [
+          -5,
+          4,
+          11
+        ],
+        "block": "oak_planks"
+      },
+      {
+        "min": [
+          -4,
+          4,
+          11
+        ],
+        "max": [
+          -4,
+          4,
+          26
+        ],
+        "block": "hotel_carpet"
+      },
+      {
+        "min": [
+          4,
+          4,
+          11
+        ],
+        "max": [
+          4,
+          4,
+          26
+        ],
+        "block": "hotel_carpet"
+      },
+      {
+        "min": [
+          5,
+          4,
+          11
+        ],
+        "max": [
+          10,
+          4,
+          11
+        ],
+        "block": "oak_planks"
+      },
+      {
+        "min": [
+          -11,
+          5,
+          -11
+        ],
+        "max": [
+          -11,
+          9,
+          -11
+        ],
+        "block": "hotel_wall"
+      },
+      {
+        "min": [
+          -10,
+          5,
+          -11
+        ],
+        "max": [
+          10,
+          5,
+          -11
+        ],
+        "block": "hotel_trim"
+      },
+      {
+        "min": [
+          11,
+          5,
+          -11
+        ],
+        "max": [
+          11,
+          9,
+          -11
+        ],
+        "block": "hotel_wall"
+      },
+      {
+        "min": [
+          -11,
+          5,
+          -10
+        ],
+        "max": [
+          -11,
+          5,
+          10
+        ],
+        "block": "hotel_trim"
+      },
+      {
+        "min": [
+          11,
+          5,
+          -10
+        ],
+        "max": [
+          11,
+          5,
+          10
+        ],
+        "block": "hotel_trim"
+      },
+      {
+        "min": [
+          10,
+          5,
+          -8
+        ],
+        "max": [
+          10,
+          6,
+          -7
+        ],
+        "block": "bookshelf",
+        "meta": 1
+      },
+      {
+        "min": [
+          -5,
+          5,
+          -5
+        ],
+        "max": [
+          -5,
+          9,
+          -5
+        ],
+        "block": "hotel_trim"
+      },
+      {
+        "min": [
+          5,
+          5,
+          -5
+        ],
+        "max": [
+          5,
+          9,
+          -5
+        ],
+        "block": "hotel_trim"
+      },
+      {
+        "min": [
+          -6,
+          5,
+          -4
+        ],
+        "max": [
+          -6,
+          5,
+          2
+        ],
+        "block": "hotel_trim"
+      },
+      {
+        "min": [
+          -10,
+          5,
+          -3
+        ],
+        "max": [
+          -10,
+          7,
+          1
+        ],
+        "block": "bookshelf",
+        "meta": 3
+      },
+      {
+        "min": [
+          -8,
+          5,
+          2
+        ],
+        "max": [
+          -7,
+          5,
+          2
+        ],
+        "block": "hotel_trim"
+      },
+      {
+        "min": [
+          -5,
+          5,
+          5
+        ],
+        "max": [
+          -5,
+          9,
+          5
+        ],
+        "block": "hotel_trim"
+      },
+      {
+        "min": [
+          5,
+          5,
+          5
+        ],
+        "max": [
+          5,
+          9,
+          5
+        ],
+        "block": "hotel_trim"
+      },
+      {
+        "min": [
+          -11,
+          5,
+          11
+        ],
+        "max": [
+          -11,
+          9,
+          11
+        ],
+        "block": "hotel_wall"
+      },
+      {
+        "min": [
+          -10,
+          5,
+          11
+        ],
+        "max": [
+          -5,
+          5,
+          11
+        ],
+        "block": "hotel_trim"
+      },
+      {
+        "min": [
+          -4,
+          5,
+          11
+        ],
+        "max": [
+          -4,
+          9,
+          11
+        ],
+        "block": "hotel_wall"
+      },
+      {
+        "min": [
+          -3,
+          5,
+          11
+        ],
+        "max": [
+          -3,
+          10,
+          11
+        ],
+        "block": "hotel_trim"
+      },
+      {
+        "min": [
+          3,
+          5,
+          11
+        ],
+        "max": [
+          3,
+          10,
+          11
+        ],
+        "block": "hotel_trim"
+      },
+      {
+        "min": [
+          4,
+          5,
+          11
+        ],
+        "max": [
+          4,
+          9,
+          11
+        ],
+        "block": "hotel_wall"
+      },
+      {
+        "min": [
+          5,
+          5,
+          11
+        ],
+        "max": [
+          10,
+          5,
+          11
+        ],
+        "block": "hotel_trim"
+      },
+      {
+        "min": [
+          11,
+          5,
+          11
+        ],
+        "max": [
+          11,
+          9,
+          11
+        ],
+        "block": "hotel_wall"
+      },
+      {
+        "min": [
+          -4,
+          5,
+          12
+        ],
+        "max": [
+          -4,
+          5,
+          25
+        ],
+        "block": "hotel_trim"
+      },
+      {
+        "min": [
+          4,
+          5,
+          12
+        ],
+        "max": [
+          4,
+          5,
+          15
+        ],
+        "block": "hotel_trim"
+      },
+      {
+        "min": [
+          4,
+          5,
+          17
+        ],
+        "max": [
+          4,
+          5,
+          25
+        ],
+        "block": "hotel_trim"
+      },
+      {
+        "min": [
+          -4,
+          5,
+          26
+        ],
+        "max": [
+          -4,
+          9,
+          26
+        ],
+        "block": "hotel_wall"
+      },
+      {
+        "min": [
+          -3,
+          5,
+          26
+        ],
+        "max": [
+          3,
+          5,
+          26
+        ],
+        "block": "hotel_trim"
+      },
+      {
+        "min": [
+          4,
+          5,
+          26
+        ],
+        "max": [
+          4,
+          9,
+          26
+        ],
+        "block": "hotel_wall"
+      },
+      {
+        "min": [
+          -10,
+          6,
+          -11
+        ],
+        "max": [
+          10,
+          9,
+          -11
+        ],
+        "block": "hotel_wall"
+      },
+      {
+        "min": [
+          -11,
+          6,
+          -10
+        ],
+        "max": [
+          -11,
+          9,
+          10
+        ],
+        "block": "hotel_wall"
+      },
+      {
+        "min": [
+          11,
+          6,
+          -10
+        ],
+        "max": [
+          11,
+          9,
+          10
+        ],
+        "block": "hotel_wall"
+      },
+      {
+        "min": [
+          -10,
+          6,
+          11
+        ],
+        "max": [
+          -5,
+          9,
+          11
+        ],
+        "block": "hotel_wall"
+      },
+      {
+        "min": [
+          5,
+          6,
+          11
+        ],
+        "max": [
+          10,
+          9,
+          11
+        ],
+        "block": "hotel_wall"
+      },
+      {
+        "min": [
+          -4,
+          6,
+          12
+        ],
+        "max": [
+          -4,
+          9,
+          25
+        ],
+        "block": "hotel_wall"
+      },
+      {
+        "min": [
+          4,
+          6,
+          12
+        ],
+        "max": [
+          4,
+          9,
+          15
+        ],
+        "block": "hotel_wall"
+      },
+      {
+        "min": [
+          4,
+          6,
+          17
+        ],
+        "max": [
+          4,
+          9,
+          25
+        ],
+        "block": "hotel_wall"
+      },
+      {
+        "min": [
+          -3,
+          6,
+          26
+        ],
+        "max": [
+          3,
+          9,
+          26
+        ],
+        "block": "hotel_wall"
+      },
+      {
+        "min": [
+          4,
+          7,
+          16
+        ],
+        "max": [
+          4,
+          9,
+          16
+        ],
+        "block": "hotel_wall"
+      },
+      {
+        "min": [
+          -2,
+          8,
+          11
+        ],
+        "max": [
+          2,
+          10,
+          11
+        ],
+        "block": "hotel_trim"
+      },
+      {
+        "min": [
+          -11,
+          10,
+          -11
+        ],
+        "max": [
+          11,
+          10,
+          -6
+        ],
+        "block": "hotel_ceiling"
+      },
+      {
+        "min": [
+          -11,
+          10,
+          -5
+        ],
+        "max": [
+          -6,
+          10,
+          11
+        ],
+        "block": "hotel_ceiling"
+      },
+      {
+        "min": [
+          -4,
+          10,
+          -5
+        ],
+        "max": [
+          4,
+          10,
+          10
+        ],
+        "block": "hotel_ceiling"
+      },
+      {
+        "min": [
+          6,
+          10,
+          -5
+        ],
+        "max": [
+          11,
+          10,
+          11
+        ],
+        "block": "hotel_ceiling"
+      },
+      {
+        "min": [
+          -5,
+          10,
+          -4
+        ],
+        "max": [
+          -5,
+          10,
+          4
+        ],
+        "block": "hotel_ceiling"
+      },
+      {
+        "min": [
+          5,
+          10,
+          -4
+        ],
+        "max": [
+          5,
+          10,
+          4
+        ],
+        "block": "hotel_ceiling"
+      },
+      {
+        "min": [
+          -5,
+          10,
+          6
+        ],
+        "max": [
+          -5,
+          10,
+          11
+        ],
+        "block": "hotel_ceiling"
+      },
+      {
+        "min": [
+          5,
+          10,
+          6
+        ],
+        "max": [
+          5,
+          10,
+          11
+        ],
+        "block": "hotel_ceiling"
+      },
+      {
+        "min": [
+          -4,
+          10,
+          11
+        ],
+        "max": [
+          -4,
+          10,
+          26
+        ],
+        "block": "hotel_ceiling"
+      },
+      {
+        "min": [
+          4,
+          10,
+          11
+        ],
+        "max": [
+          4,
+          10,
+          26
+        ],
+        "block": "hotel_ceiling"
+      },
+      {
+        "min": [
+          -3,
+          10,
+          12
+        ],
+        "max": [
+          3,
+          10,
+          15
+        ],
+        "block": "hotel_ceiling"
+      },
+      {
+        "min": [
+          -3,
+          10,
+          16
+        ],
+        "max": [
+          -1,
+          10,
+          26
+        ],
+        "block": "hotel_ceiling"
+      },
+      {
+        "min": [
+          1,
+          10,
+          16
+        ],
+        "max": [
+          3,
+          10,
+          26
+        ],
+        "block": "hotel_ceiling"
+      },
+      {
+        "min": [
+          0,
+          10,
+          17
+        ],
+        "max": [
+          0,
+          10,
+          21
+        ],
+        "block": "hotel_ceiling"
+      },
+      {
+        "min": [
+          0,
+          10,
+          23
+        ],
+        "max": [
+          0,
+          10,
+          26
+        ],
+        "block": "hotel_ceiling"
+      }
+    ],
+    "blocks": [
+      {
+        "pos": [
+          9,
+          5,
+          -10
+        ],
+        "block": "vending_machine"
+      },
+      {
+        "pos": [
+          7,
+          5,
+          -2
+        ],
+        "block": "chair",
+        "meta": 2
+      },
+      {
+        "pos": [
+          -8,
+          5,
+          -1
+        ],
+        "block": "chair",
+        "meta": 1
+      },
+      {
+        "pos": [
+          -7,
+          5,
+          -1
+        ],
+        "block": "desk",
+        "meta": 1
+      },
+      {
+        "pos": [
+          7,
+          5,
+          0
+        ],
+        "block": "desk"
+      },
+      {
+        "pos": [
+          7,
+          5,
+          2
+        ],
+        "block": "chair"
+      },
+      {
+        "pos": [
+          0,
+          5,
+          11
+        ],
+        "block": "hotel_door",
+        "meta": 16
+      },
+      {
+        "pos": [
+          4,
+          5,
+          16
+        ],
+        "block": "hotel_door",
+        "meta": 17
+      },
+      {
+        "pos": [
+          -6,
+          6,
+          -4
+        ],
+        "block": "candelabra"
+      },
+      {
+        "pos": [
+          -6,
+          6,
+          -2
+        ],
+        "block": "tv",
+        "meta": 3
+      },
+      {
+        "pos": [
+          -7,
+          6,
+          -1
+        ],
+        "block": "computer",
+        "meta": 3
+      },
+      {
+        "pos": [
+          7,
+          6,
+          0
+        ],
+        "block": "candelabra"
+      },
+      {
+        "pos": [
+          -6,
+          6,
+          2
+        ],
+        "block": "candelabra"
+      },
+      {
+        "pos": [
+          0,
+          6,
+          11
+        ],
+        "block": "hotel_door",
+        "meta": 24
+      },
+      {
+        "pos": [
+          4,
+          6,
+          16
+        ],
+        "block": "hotel_door",
+        "meta": 25
+      },
+      {
+        "pos": [
+          -4,
+          7,
+          -10
+        ],
+        "block": "wall_sconce"
+      },
+      {
+        "pos": [
+          -2,
+          7,
+          -10
+        ],
+        "block": "painting",
+        "meta": 24
+      },
+      {
+        "pos": [
+          2,
+          7,
+          -10
+        ],
+        "block": "painting",
+        "meta": 56
+      },
+      {
+        "pos": [
+          4,
+          7,
+          -10
+        ],
+        "block": "wall_sconce"
+      },
+      {
+        "pos": [
+          -10,
+          7,
+          -7
+        ],
+        "block": "wall_sconce",
+        "meta": 3
+      },
+      {
+        "pos": [
+          10,
+          7,
+          -7
+        ],
+        "block": "wall_sconce",
+        "meta": 1
+      },
+      {
+        "pos": [
+          -3,
+          7,
+          15
+        ],
+        "block": "wall_sconce",
+        "meta": 3
+      },
+      {
+        "pos": [
+          3,
+          7,
+          15
+        ],
+        "block": "wall_sconce",
+        "meta": 1
+      },
+      {
+        "pos": [
+          -3,
+          7,
+          21
+        ],
+        "block": "wall_sconce",
+        "meta": 3
+      },
+      {
+        "pos": [
+          3,
+          7,
+          21
+        ],
+        "block": "wall_sconce",
+        "meta": 1
+      },
+      {
+        "pos": [
+          -5,
+          10,
+          -5
+        ],
+        "block": "flashing_light"
+      },
+      {
+        "pos": [
+          5,
+          10,
+          -5
+        ],
+        "block": "flashing_light"
+      },
+      {
+        "pos": [
+          -5,
+          10,
+          5
+        ],
+        "block": "flashing_light"
+      },
+      {
+        "pos": [
+          5,
+          10,
+          5
+        ],
+        "block": "flashing_light"
+      },
+      {
+        "pos": [
+          0,
+          10,
+          16
+        ],
+        "block": "flashing_light"
+      },
+      {
+        "pos": [
+          0,
+          10,
+          22
+        ],
+        "block": "flashing_light"
+      }
+    ],
+    "structures": [],
+    "doors": [],
+    "lightGroups": {}
+  },
+  "actors": [
+    {
+      "id": "guest",
+      "entityId": "npc",
+      "pos": [
+        0.5,
+        5,
+        1.5
+      ],
+      "yaw": 0,
+      "headYaw": 0,
+      "onGround": true,
+      "keyframes": [
+        {
+          "t": 0,
+          "pos": [
+            0.5,
+            5,
+            1.5
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 0.2,
+          "pos": [
+            0.5,
+            5,
+            1.5
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 0.4,
+          "pos": [
+            0.5,
+            5,
+            1.5
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "walk",
+          "speed": 2.6
+        },
+        {
+          "t": 0.8,
+          "pos": [
+            0.5,
+            5,
+            1.85
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "walk",
+          "speed": 2.6
+        },
+        {
+          "t": 1.6,
+          "pos": [
+            0.5,
+            5,
+            4.06
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "walk",
+          "speed": 2.6
+        },
+        {
+          "t": 2.6,
+          "pos": [
+            0.5,
+            5,
+            7.72
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "walk",
+          "speed": 2.6
+        },
+        {
+          "t": 3.2,
+          "pos": [
+            0.5,
+            5,
+            9.25
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "walk",
+          "speed": 2.6
+        },
+        {
+          "t": 3.4,
+          "pos": [
+            0.5,
+            5,
+            9.51
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "walk",
+          "speed": 2.6
+        },
+        {
+          "t": 3.6,
+          "pos": [
+            0.5,
+            5,
+            9.6
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 3.8,
+          "pos": [
+            0.5,
+            5,
+            9.6
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "walk",
+          "speed": 1.5
+        },
+        {
+          "t": 4.8,
+          "pos": [
+            0.5,
+            5,
+            9.87
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "walk",
+          "speed": 1.5
+        },
+        {
+          "t": 5.8,
+          "pos": [
+            0.5,
+            5,
+            10.76
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "walk",
+          "speed": 1.5
+        },
+        {
+          "t": 6.8,
+          "pos": [
+            0.5,
+            5,
+            11.94
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "walk",
+          "speed": 1.5
+        },
+        {
+          "t": 7.8,
+          "pos": [
+            0.5,
+            5,
+            13.05
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "walk",
+          "speed": 1.5
+        },
+        {
+          "t": 8.8,
+          "pos": [
+            0.5,
+            5,
+            13.73
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "walk",
+          "speed": 1.5
+        },
+        {
+          "t": 9,
+          "pos": [
+            0.5,
+            5,
+            13.78
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "walk",
+          "speed": 1.5
+        },
+        {
+          "t": 9.2,
+          "pos": [
+            0.5,
+            5,
+            13.8
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 10.2,
+          "pos": [
+            0.5,
+            5,
+            13.8
+          ],
+          "yaw": 0.619,
+          "headYaw": 0.619,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 10.4,
+          "pos": [
+            0.5,
+            5,
+            13.8
+          ],
+          "yaw": 0.691,
+          "headYaw": 0.691,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 10.6,
+          "pos": [
+            0.5,
+            5,
+            13.8
+          ],
+          "yaw": -2.789,
+          "headYaw": 0,
+          "animState": "run",
+          "speed": 4.8
+        },
+        {
+          "t": 11.2,
+          "pos": [
+            0.42,
+            5,
+            13.58
+          ],
+          "yaw": -2.789,
+          "headYaw": 0.024,
+          "animState": "run",
+          "speed": 4.8
+        },
+        {
+          "t": 12,
+          "pos": [
+            -0.13,
+            5,
+            12.02
+          ],
+          "yaw": -2.787,
+          "headYaw": 0.137,
+          "animState": "run",
+          "speed": 4.8
+        },
+        {
+          "t": 13,
+          "pos": [
+            -1.33,
+            5,
+            8.62
+          ],
+          "yaw": -2.783,
+          "headYaw": 0.308,
+          "animState": "run",
+          "speed": 4.8
+        },
+        {
+          "t": 14,
+          "pos": [
+            -2.75,
+            5,
+            4.57
+          ],
+          "yaw": -2.771,
+          "headYaw": 0.487,
+          "animState": "run",
+          "speed": 4.8
+        },
+        {
+          "t": 15,
+          "pos": [
+            -4.06,
+            5,
+            0.87
+          ],
+          "yaw": -2.737,
+          "headYaw": -2.737,
+          "animState": "run",
+          "speed": 4.8
+        },
+        {
+          "t": 15.8,
+          "pos": [
+            -4.77,
+            5,
+            -1.15
+          ],
+          "yaw": -2.646,
+          "headYaw": -2.646,
+          "animState": "run",
+          "speed": 4.8
+        },
+        {
+          "t": 16.4,
+          "pos": [
+            -4.99,
+            5,
+            -1.79
+          ],
+          "yaw": -2.526,
+          "headYaw": -2.526,
+          "animState": "run",
+          "speed": 4.8
+        },
+        {
+          "t": 16.6,
+          "pos": [
+            -5,
+            5,
+            -1.8
+          ],
+          "yaw": -2.521,
+          "headYaw": -2.521,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 20,
+          "pos": [
+            -5,
+            5,
+            -1.8
+          ],
+          "yaw": -2.521,
+          "headYaw": -2.521,
+          "animState": "idle",
+          "speed": 0
+        }
+      ],
+      "weapon": "flashlight"
+    },
+    {
+      "id": "clerk",
+      "entityId": "npc",
+      "pos": [
+        -7.2,
+        5,
+        -2.8
+      ],
+      "yaw": 0.295,
+      "headYaw": 0.295,
+      "onGround": true,
+      "keyframes": [
+        {
+          "t": 0,
+          "pos": [
+            -7.2,
+            5,
+            -2.8
+          ],
+          "yaw": 0.295,
+          "headYaw": 0.295,
+          "animState": "idle",
+          "speed": 0,
+          "aimPitch": -2
+        },
+        {
+          "t": 10.4,
+          "pos": [
+            -7.2,
+            5,
+            -2.8
+          ],
+          "yaw": 0.38,
+          "headYaw": 0.38,
+          "animState": "idle",
+          "speed": 0,
+          "aimPitch": -2
+        },
+        {
+          "t": 10.6,
+          "pos": [
+            -7.2,
+            5,
+            -2.8
+          ],
+          "yaw": 0.38,
+          "headYaw": 0.38,
+          "animState": "walk",
+          "speed": 2.8,
+          "aimPitch": -2
+        },
+        {
+          "t": 11.2,
+          "pos": [
+            -6.79,
+            5,
+            -2.27
+          ],
+          "yaw": 0.371,
+          "headYaw": 0.371,
+          "animState": "walk",
+          "speed": 2.8,
+          "aimPitch": -2
+        },
+        {
+          "t": 12.2,
+          "pos": [
+            -5.27,
+            5,
+            -0.28
+          ],
+          "yaw": 0.349,
+          "headYaw": 0.349,
+          "animState": "walk",
+          "speed": 2.8,
+          "aimPitch": 4
+        },
+        {
+          "t": 12.8,
+          "pos": [
+            -4.65,
+            5,
+            0.53
+          ],
+          "yaw": 0.353,
+          "headYaw": 0.353,
+          "animState": "walk",
+          "speed": 2.8,
+          "aimPitch": 4
+        },
+        {
+          "t": 13,
+          "pos": [
+            -4.6,
+            5,
+            0.6
+          ],
+          "yaw": 0.362,
+          "headYaw": 0.362,
+          "animState": "idle",
+          "speed": 0,
+          "aimPitch": 4
+        },
+        {
+          "t": 13.4,
+          "pos": [
+            -4.6,
+            5,
+            0.6
+          ],
+          "yaw": 0.391,
+          "headYaw": 0.391,
+          "animState": "idle",
+          "speed": 0,
+          "aimPitch": 4,
+          "shoot": 0.24
+        },
+        {
+          "t": 14.6,
+          "pos": [
+            -4.6,
+            5,
+            0.6
+          ],
+          "yaw": 0.594,
+          "headYaw": 0.594,
+          "animState": "idle",
+          "speed": 0,
+          "aimPitch": 4
+        },
+        {
+          "t": 15.6,
+          "pos": [
+            -4.6,
+            5,
+            0.6
+          ],
+          "yaw": 1.31,
+          "headYaw": 1.31,
+          "animState": "idle",
+          "speed": 0,
+          "aimPitch": 4
+        },
+        {
+          "t": 16.6,
+          "pos": [
+            -4.6,
+            5,
+            0.6
+          ],
+          "yaw": 2.503,
+          "headYaw": 2.503,
+          "animState": "idle",
+          "speed": 0,
+          "aimPitch": 4
+        },
+        {
+          "t": 17.6,
+          "pos": [
+            -4.6,
+            5,
+            0.6
+          ],
+          "yaw": 2.817,
+          "headYaw": 2.817,
+          "animState": "idle",
+          "speed": 0,
+          "aimPitch": 4
+        },
+        {
+          "t": 20,
+          "pos": [
+            -4.6,
+            5,
+            0.6
+          ],
+          "yaw": 2.867,
+          "headYaw": 2.867,
+          "animState": "idle",
+          "speed": 0,
+          "aimPitch": 4
+        }
+      ],
+      "weapon": "pistol"
+    },
+    {
+      "id": "stalker",
+      "entityId": "stalker",
+      "pos": [
+        0.5,
+        5,
+        22.5
+      ],
+      "yaw": 3.142,
+      "headYaw": 3.142,
+      "onGround": true,
+      "keyframes": [
+        {
+          "t": 0,
+          "pos": [
+            0.5,
+            5,
+            22.5
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "frozen",
+          "speed": 0,
+          "frozen": true
+        },
+        {
+          "t": 5.4,
+          "pos": [
+            0.5,
+            5,
+            22.5
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "frozen",
+          "speed": 0,
+          "frozen": true
+        },
+        {
+          "t": 5.6,
+          "pos": [
+            0.5,
+            5,
+            22.49
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "walk",
+          "speed": 1.9
+        },
+        {
+          "t": 6.6,
+          "pos": [
+            0.5,
+            5,
+            21.34
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "walk",
+          "speed": 1.9
+        },
+        {
+          "t": 7.6,
+          "pos": [
+            0.5,
+            5,
+            19.15
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "walk",
+          "speed": 1.9
+        },
+        {
+          "t": 8.6,
+          "pos": [
+            0.5,
+            5,
+            17.15
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "walk",
+          "speed": 1.9
+        },
+        {
+          "t": 9.4,
+          "pos": [
+            0.5,
+            5,
+            16.5
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "walk",
+          "speed": 1.9
+        },
+        {
+          "t": 9.6,
+          "pos": [
+            0.5,
+            5,
+            16.5
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "frozen",
+          "speed": 0,
+          "frozen": true
+        },
+        {
+          "t": 10.6,
+          "pos": [
+            0.5,
+            5,
+            16.5
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "frozen",
+          "speed": 0,
+          "frozen": true
+        },
+        {
+          "t": 10.8,
+          "pos": [
+            0.5,
+            5,
+            16.5
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true,
+          "staticBurst": 0.6
+        },
+        {
+          "t": 11.6,
+          "pos": [
+            0.39,
+            5,
+            15.77
+          ],
+          "yaw": -3.075,
+          "headYaw": -3.075,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true
+        },
+        {
+          "t": 12.6,
+          "pos": [
+            0.01,
+            5,
+            13.18
+          ],
+          "yaw": -2.884,
+          "headYaw": -2.884,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true
+        },
+        {
+          "t": 13.4,
+          "pos": [
+            -0.44,
+            5,
+            10.18
+          ],
+          "yaw": -2.71,
+          "headYaw": -2.71,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true,
+          "attack": 0.45,
+          "staticBurst": 0.55
+        },
+        {
+          "t": 14.4,
+          "pos": [
+            -1.08,
+            5,
+            5.8
+          ],
+          "yaw": -2.471,
+          "headYaw": -2.471,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true
+        },
+        {
+          "t": 15.4,
+          "pos": [
+            -1.74,
+            5,
+            1.36
+          ],
+          "yaw": -2.114,
+          "headYaw": -2.114,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true
+        },
+        {
+          "t": 15.8,
+          "pos": [
+            -1.98,
+            5,
+            -0.28
+          ],
+          "yaw": -2.806,
+          "headYaw": -2.806,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true,
+          "attack": 0.48
+        },
+        {
+          "t": 16.8,
+          "pos": [
+            -2.49,
+            5,
+            -3.71
+          ],
+          "yaw": -2.654,
+          "headYaw": -2.654,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true
+        },
+        {
+          "t": 17.6,
+          "pos": [
+            -2.74,
+            5,
+            -5.38
+          ],
+          "yaw": -2.447,
+          "headYaw": -2.447,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true
+        },
+        {
+          "t": 18,
+          "pos": [
+            -2.79,
+            5,
+            -5.75
+          ],
+          "yaw": -2.368,
+          "headYaw": -2.368,
+          "animState": "run",
+          "speed": 5.6,
+          "aggro": true
+        },
+        {
+          "t": 18.2,
+          "pos": [
+            -2.8,
+            5,
+            -5.8
+          ],
+          "yaw": -2.356,
+          "headYaw": -2.356,
+          "animState": "idle",
+          "speed": 0,
+          "aggro": true
+        },
+        {
+          "t": 20,
+          "pos": [
+            -2.8,
+            5,
+            -5.8
+          ],
+          "yaw": -2.356,
+          "headYaw": -2.356,
+          "animState": "idle",
+          "speed": 0,
+          "aggro": true
+        }
+      ]
+    }
+  ],
+  "cameras": [
+    {
+      "t": 0,
+      "end": 6,
+      "label": "CAM-04A // LOBBY EAST",
+      "pos": [
+        9.2,
+        8.7,
+        -8.5
+      ],
+      "posEnd": [
+        9.2,
+        8.7,
+        -6.31
+      ],
+      "target": [
+        4.05,
+        7.16,
+        -2.58
+      ],
+      "targetMid": [
+        5.39,
+        7.56,
+        -0.57
+      ],
+      "targetEnd": [
+        5.6,
+        7.62,
+        0.76
+      ],
+      "shake": 0.008,
+      "glitch": 0.14
+    },
+    {
+      "t": 6,
+      "end": 13.8,
+      "label": "CAM-04B // ROOM 404 ARCH",
+      "pos": [
+        -2.6,
+        8.4,
+        9.6
+      ],
+      "posEnd": [
+        -2.6,
+        8.4,
+        9.6
+      ],
+      "target": [
+        0.75,
+        6.14,
+        16.5
+      ],
+      "targetMid": [
+        0.65,
+        6.19,
+        16.57
+      ],
+      "targetEnd": [
+        3.03,
+        2.76,
+        8.91
+      ],
+      "shake": 0.03,
+      "glitch": 0.14
+    },
+    {
+      "t": 13.8,
+      "end": 20,
+      "label": "CAM-04C // DESK OVERWATCH",
+      "pos": [
+        -8.2,
+        8.6,
+        -8.2
+      ],
+      "posEnd": [
+        -8.2,
+        8.6,
+        -8.2
+      ],
+      "target": [
+        -4.95,
+        7.57,
+        -0.96
+      ],
+      "targetMid": [
+        -2.23,
+        6.12,
+        -3.49
+      ],
+      "targetEnd": [
+        -1.42,
+        5.59,
+        -5.22
+      ],
+      "shake": 0.055,
+      "glitch": 0.14
+    }
+  ],
+  "events": [
+    {
+      "t": 0,
+      "kind": "sound",
+      "sound": "door_close",
+      "volume": 0.72
+    },
+    {
+      "t": 3.8,
+      "kind": "sound",
+      "sound": "door_open",
+      "volume": 0.72
+    },
+    {
+      "t": 3.8,
+      "kind": "blocks",
+      "changes": [
+        {
+          "pos": [
+            0,
+            5,
+            11
+          ],
+          "block": "hotel_door",
+          "meta": 20
+        },
+        {
+          "pos": [
+            0,
+            6,
+            11
+          ],
+          "block": "hotel_door",
+          "meta": 28
+        }
+      ]
+    },
+    {
+      "t": 10.4,
+      "kind": "sound",
+      "sound": "power_down",
+      "volume": 0.56
+    },
+    {
+      "t": 10.4,
+      "kind": "particle",
+      "effect": "electrical_spark",
+      "pos": [
+        3.2,
+        7.2,
+        15
+      ]
+    },
+    {
+      "t": 10.4,
+      "kind": "particle",
+      "effect": "electrical_spark",
+      "pos": [
+        -3.2,
+        7.2,
+        21
+      ]
+    },
+    {
+      "t": 10.4,
+      "kind": "blocks",
+      "changes": [
+        {
+          "pos": [
+            -3,
+            7,
+            15
+          ],
+          "block": "air",
+          "meta": 3
+        },
+        {
+          "pos": [
+            3,
+            7,
+            15
+          ],
+          "block": "air",
+          "meta": 1
+        },
+        {
+          "pos": [
+            -3,
+            7,
+            21
+          ],
+          "block": "air",
+          "meta": 3
+        },
+        {
+          "pos": [
+            3,
+            7,
+            21
+          ],
+          "block": "air",
+          "meta": 1
+        },
+        {
+          "pos": [
+            0,
+            10,
+            16
+          ],
+          "block": "air"
+        },
+        {
+          "pos": [
+            0,
+            10,
+            22
+          ],
+          "block": "air"
+        }
+      ]
+    },
+    {
+      "t": 10.8,
+      "kind": "sound",
+      "sound": "stalker_aggro",
+      "volume": 0.78
+    },
+    {
+      "t": 12.2,
+      "kind": "blocks",
+      "changes": [
+        {
+          "pos": [
+            -3,
+            7,
+            15
+          ],
+          "block": "wall_sconce",
+          "meta": 3
+        },
+        {
+          "pos": [
+            3,
+            7,
+            15
+          ],
+          "block": "wall_sconce",
+          "meta": 1
+        },
+        {
+          "pos": [
+            0,
+            10,
+            16
+          ],
+          "block": "flashing_light"
+        }
+      ]
+    },
+    {
+      "t": 13.4,
+      "kind": "particle",
+      "effect": "muzzle_flash",
+      "pos": [
+        -4.1,
+        6.4,
+        1.2
+      ]
+    },
+    {
+      "t": 13.4,
+      "kind": "particle",
+      "effect": "gun_smoke",
+      "pos": [
+        -4,
+        6.4,
+        1.4
+      ]
+    },
+    {
+      "t": 13.4,
+      "kind": "particle",
+      "effect": "smoke_puff",
+      "pos": [
+        -0.32,
+        6.3,
+        10.98
+      ]
+    },
+    {
+      "t": 13.4,
+      "kind": "sound",
+      "sound": "pistol_shoot",
+      "volume": 0.74
+    },
+    {
+      "t": 13.4,
+      "kind": "sound",
+      "sound": "stalker_attack",
+      "volume": 0.75
+    },
+    {
+      "t": 13.6,
+      "kind": "sound",
+      "sound": "power_down",
+      "volume": 0.56
+    },
+    {
+      "t": 13.6,
+      "kind": "particle",
+      "effect": "electrical_spark",
+      "pos": [
+        3.2,
+        7.2,
+        15
+      ]
+    },
+    {
+      "t": 13.6,
+      "kind": "particle",
+      "effect": "electrical_spark",
+      "pos": [
+        -3.2,
+        7.2,
+        21
+      ]
+    },
+    {
+      "t": 13.6,
+      "kind": "blocks",
+      "changes": [
+        {
+          "pos": [
+            -3,
+            7,
+            15
+          ],
+          "block": "air",
+          "meta": 3
+        },
+        {
+          "pos": [
+            3,
+            7,
+            15
+          ],
+          "block": "air",
+          "meta": 1
+        },
+        {
+          "pos": [
+            0,
+            10,
+            16
+          ],
+          "block": "air"
+        },
+        {
+          "pos": [
+            -5,
+            10,
+            5
+          ],
+          "block": "air"
+        },
+        {
+          "pos": [
+            5,
+            10,
+            5
+          ],
+          "block": "air"
+        }
+      ]
+    },
+    {
+      "t": 15.8,
+      "kind": "sound",
+      "sound": "stalker_attack_2",
+      "volume": 0.8
+    }
+  ],
+  "cues": [
+    {
+      "t": 0.5,
+      "end": 5,
+      "key": "form.ui.vhs.tape.0.cue0",
+      "text": "[03:14:01] LOBBY CHECK-IN CAMERA ONLINE."
+    },
+    {
+      "t": 5.3,
+      "end": 10.4,
+      "key": "form.ui.vhs.tape.0.cue1",
+      "text": "UNIDENTIFIED GUEST UNLOCKED ROOM 404 ARCH..."
+    },
+    {
+      "t": 10.7,
+      "end": 14.9,
+      "key": "form.ui.vhs.tape.0.cue2",
+      "text": "[SIGNAL ANOMALY] CORRIDOR SCONCE VOLTAGE DROP!"
+    },
+    {
+      "t": 15.1,
+      "end": 19.6,
+      "key": "form.ui.vhs.tape.0.cue3",
+      "text": "SIGNAL LOCKED // DO NOT TURN YOUR BACK ON THE ARCHWAY."
+    }
+  ]
+}

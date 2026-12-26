@@ -1,0 +1,71 @@
+{
+  "id": "forest",
+  "name": "Sector 07 // Pine Woodland",
+  "dimension": "main",
+  "builtin": true,
+  "enabled": true,
+  "floorBlock": "grass",
+  "wallBlock": "pine_log",
+  "ceilingBlock": "pine_leaves",
+  "lightBlock": "campfire",
+  "pillarBlock": "pine_log",
+  "trimBlock": "forest_path",
+  "ceilingHeight": 14,
+  "corridorScale": 16,
+  "corridorWidth": 3,
+  "wallDensity": 0.2,
+  "roomChance": 0.55,
+  "pillarDensity": 0.56,
+  "voidChance": 0,
+  "lightSpacing": 16,
+  "propDensity": 0.56,
+  "waterLevel": 0,
+  "regionScale": 0.0025,
+  "spawnThreshold": 0.14,
+  "outdoor": true,
+  "clouds": {
+    "enabled": true,
+    "height": 108,
+    "thickness": 4,
+    "speed": 1.2
+  },
+  "rainEligible": true,
+  "ambientColor": [
+    0.045,
+    0.048,
+    0.056
+  ],
+  "fogColor": [
+    0.22,
+    0.36,
+    0.52
+  ],
+  "ambientMinGap": 1,
+  "ambientMaxGap": 1,
+  "ambientVolMin": 0.35,
+  "ambientVolMax": 0.55,
+  "includeInDreamAmalgam": true,
+  "wallText": {
+    "enabled": false,
+    "messages": []
+  },
+  "surroundingPalette": {
+    "wall": "yellow_wall",
+    "floor": "yellow_floor"
+  },
+  "runPalette": {
+    "floor": "grass",
+    "centerFloor": "forest_path",
+    "centerAbsX": 1,
+    "wall": "pine_log",
+    "ceiling": "pine_leaves",
+    "trim": "pine_log",
+    "propHurdle": "pine_log",
+    "propTall": "pine_log",
+    "propAccent": "pine_leaves",
+    "railTop": "dirt",
+    "treeCrown": "pine_leaves",
+    "outdoor": true
+  },
+  "notes": "Open solar sky, pine trees, berry bushes, survivor camps, and Toxic Rain."
+}

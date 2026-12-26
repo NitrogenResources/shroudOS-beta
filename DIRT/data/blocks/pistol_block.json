@@ -1,0 +1,72 @@
+{
+  "id": "pistol_block",
+  "numericId": 103,
+  "name": "PISTOL",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "components": {
+    "light_passthrough": true
+  },
+  "directional": true,
+  "dropSelf": false,
+  "dropsItem": "pistol",
+  "breakTime": 0,
+  "defaultBreakTime": 0,
+  "maxStack": 1,
+  "collisionBox": [
+    [
+      0.125,
+      0,
+      0.125,
+      0.875,
+      0.25,
+      0.875
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.125,
+      0,
+      0.125,
+      0.875,
+      0.25,
+      0.875
+    ]
+  ],
+  "faces": {
+    "all": {
+      "color": [
+        0.42,
+        0.45,
+        0.48
+      ],
+      "texture": "pistol_block.png"
+    },
+    "outline": {
+      "color": [
+        0.35,
+        1,
+        0.58
+      ],
+      "texture": "pistol_block_outline.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "model": "pistol_block.geo.json",
+  "itemTexture": "pistol.png",
+  "acousticReflectance": 0.66,
+  "emitOffset": [
+    0,
+    -0.02,
+    0
+  ],
+  "interact": {
+    "type": "pickup_self",
+    "hudAction": "use"
+  }
+}

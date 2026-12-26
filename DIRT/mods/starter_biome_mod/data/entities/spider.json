@@ -1,0 +1,63 @@
+{
+  "id": "spider",
+  "name": "SPIDER",
+  "hostile": true,
+  "neutralInLight": true,
+  "neutralLightThreshold": 0.55,
+  "maxHealth": 16,
+  "speed": 2.6,
+  "chaseSpeed": 4.5,
+  "hitbox": {
+    "width": 1.3,
+    "height": 0.85
+  },
+  "senseMode": "sight",
+  "visionFovDot": -0.2,
+  "bumpDetectRange": 3.2,
+  "aggroRange": 20,
+  "leashRange": 30,
+  "attack": {
+    "damage": 2,
+    "range": 1.85,
+    "cooldown": 0.85,
+    "knockback": 4
+  },
+  "spawnRules": {
+    "biomes": [
+      "plains",
+      "forest",
+      "pine_valley",
+      "desert"
+    ],
+    "allowCaveSpawn": true,
+    "maxCount": 5,
+    "weight": 10,
+    "minDistFromPlayer": 16,
+    "maxDistFromPlayer": 46,
+    "minDistFromSpawn": 12,
+    "maxLightLevel": 0.45
+  },
+  "lootTable": [
+    {
+      "itemId": "string",
+      "min": 0,
+      "max": 2,
+      "chance": 0.85
+    }
+  ],
+  "model": "spider.geo.json",
+  "animation": "spider.animation.json",
+  "texture": "spider.png",
+  "animations": {
+    "idle": "animation.spider.idle",
+    "walk": "animation.spider.walk",
+    "run": "animation.spider.run",
+    "attack": "animation.spider.attack",
+    "death": "animation.spider.death"
+  },
+  "sounds": {
+    "idle": "spider_idle",
+    "hurt": "mob_hurt",
+    "death": "mob_hurt"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "sidewalk",
+  "numericId": 50,
+  "name": "SIDEWALK",
+  "solid": true,
+  "shape": "cube",
+  "tool": "pickaxe",
+  "breakTime": 1.2,
+  "defaultBreakTime": 2.4,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.66,
+        0.67,
+        0.65
+      ],
+      "texture": "sidewalk.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.88,
+  "minToolTier": 2,
+  "components": {
+    "grunge": {
+      "dirt": 0.52,
+      "rust": 0.28
+    }
+  }
+}

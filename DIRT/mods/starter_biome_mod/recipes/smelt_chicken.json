@@ -1,0 +1,10 @@
+{
+  "type": "velum:smelting",
+  "ingredient": "raw_chicken",
+  "cookingTime": 6,
+  "experience": 0.35,
+  "result": {
+    "item": "cooked_chicken",
+    "count": 1
+  }
+}

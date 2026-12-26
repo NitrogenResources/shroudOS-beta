@@ -1,0 +1,55 @@
+{
+  "id": "payphone",
+  "numericId": 155,
+  "name": "PAYPHONE",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "model": "payphone.geo.json",
+  "directional": true,
+  "components": {
+    "light_passthrough": true
+  },
+  "collisionBox": [
+    [
+      0.1875,
+      0,
+      0.1875,
+      0.8125,
+      1.6,
+      0.8125
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.15,
+      0,
+      0.15,
+      0.85,
+      1.7,
+      0.85
+    ]
+  ],
+  "breakTime": 1.8,
+  "defaultBreakTime": 2.2,
+  "maxStack": 16,
+  "faces": {
+    "all": {
+      "color": [
+        0.22,
+        0.36,
+        0.56
+      ],
+      "texture": "payphone.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "acousticReflectance": 0.74,
+  "placement": {
+    "faceTowardPlayer": true
+  }
+}

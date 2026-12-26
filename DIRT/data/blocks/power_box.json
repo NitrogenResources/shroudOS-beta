@@ -1,0 +1,64 @@
+{
+  "id": "power_box",
+  "numericId": 39,
+  "name": "PWR BOX",
+  "solid": false,
+  "opaque": false,
+  "shape": "power_box",
+  "components": {
+    "light_passthrough": true,
+    "procedural_shape": true,
+    "active_on_texture": true
+  },
+  "directional": true,
+  "collisionBox": [],
+  "selectionBox": [
+    0.2,
+    0.06,
+    0,
+    0.8,
+    0.94,
+    0.28
+  ],
+  "breakTime": 1,
+  "ambient_sound": "electric_spark",
+  "ambient_particle": "electrical_spark",
+  "ambient_interval": 4.8,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.32,
+        0.36,
+        0.38
+      ],
+      "texture": "power_box_off.png"
+    },
+    "on": {
+      "color": [
+        0.34,
+        0.52,
+        0.38
+      ],
+      "texture": "power_box_on.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "model": "power_box.geo.json",
+  "acousticReflectance": 0.66,
+  "emitOffset": "wall_facing",
+  "interact": {
+    "type": "open_power_box",
+    "hudAction": "use",
+    "solvedBit": 4
+  },
+  "placement": {
+    "attachWallFace": true,
+    "wallAttachFlip": true
+  },
+  "minToolTier": 2
+}

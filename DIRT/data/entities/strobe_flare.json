@@ -1,0 +1,34 @@
+{
+  "id": "strobe_flare",
+  "name": "STROBE FLARE",
+  "projectile": true,
+  "projectileKind": "throwable",
+  "hostile": false,
+  "passive": true,
+  "maxHealth": 1,
+  "speed": 17.0,
+  "upwardBoost": 2.5,
+  "gravity": 18.0,
+  "fuseTime": 0.95,
+  "maxAge": 5.0,
+  "hitbox": { "width": 0.28, "height": 0.28 },
+  "explosionRadius": 28,
+  "explosionDamage": 0,
+  "explosionKnockback": 0,
+  "explosionEffect": "electrical_spark",
+  "explosionKind": "strobe_flare",
+  "spawnRules": null,
+  "lootTable": [],
+  "itemId": "strobe_flare",
+  "model": "strobe_flare.geo.json",
+  "animation": "strobe_flare.animation.json",
+  "texture": null,
+  "modelScale": 0.92,
+  "animations": {
+    "fly": "animation.strobe_flare.fly"
+  },
+  "sounds": {
+    "throw": "player_swing",
+    "explode": "strobe_flare"
+  }
+}

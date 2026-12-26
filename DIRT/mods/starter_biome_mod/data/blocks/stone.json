@@ -1,0 +1,28 @@
+{
+  "id": "stone",
+  "name": "STONE",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "breakTime": 2.2,
+  "faces": {
+    "all": {
+      "color": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "texture": "stone.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.88,
+  "tool": "pickaxe",
+  "minToolTier": 1,
+  "defaultBreakTime": 7.5,
+  "scaleBreakTimeWithTool": true
+}

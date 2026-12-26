@@ -1,0 +1,33 @@
+{
+  "id": "castle_brick",
+  "numericId": 63,
+  "name": "CASTLE BRICK",
+  "solid": true,
+  "opaque": true,
+  "shape": "cube",
+  "breakTime": 1.35,
+  "preferredTool": "pickaxe",
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.22,
+        0.2,
+        0.28
+      ],
+      "texture": "castle_brick.png"
+    }
+  },
+  "sounds": {
+    "break": "brick_break",
+    "place": "brick_place",
+    "step": "brick_step"
+  },
+  "acousticReflectance": 0.66,
+  "minToolTier": 2,
+  "components": {
+    "grunge": {
+      "dirt": 0.44
+    }
+  }
+}

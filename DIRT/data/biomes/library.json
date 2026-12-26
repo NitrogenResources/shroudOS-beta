@@ -1,0 +1,68 @@
+{
+  "id": "library",
+  "name": "Sector 02 // Archive Library",
+  "dimension": "main",
+  "builtin": true,
+  "enabled": true,
+  "floorBlock": "yellow_floor",
+  "wallBlock": "yellow_wall",
+  "ceilingBlock": "yellow_ceiling",
+  "lightBlock": "flashing_light",
+  "pillarBlock": "wooden_pillar",
+  "trimBlock": "bookshelf",
+  "ceilingHeight": 12,
+  "corridorScale": 24,
+  "corridorWidth": 4,
+  "wallDensity": 0.35,
+  "roomChance": 0.86,
+  "pillarDensity": 0.4,
+  "voidChance": 0,
+  "lightSpacing": 10,
+  "propDensity": 0.85,
+  "waterLevel": 0,
+  "regionScale": 0.0052,
+  "spawnThreshold": 0.24,
+  "outdoor": false,
+  "ambientColor": [
+    0.18,
+    0.16,
+    0.14
+  ],
+  "fogColor": [
+    0.025,
+    0.02,
+    0.016
+  ],
+  "ambientMinGap": 8,
+  "ambientMaxGap": 22,
+  "ambientVolMin": 0.35,
+  "ambientVolMax": 0.55,
+  "includeInDreamAmalgam": true,
+  "wallText": {
+    "enabled": true,
+    "messages": [
+      "READ THE NOTES",
+      "QUIET IN THE STACKS",
+      "THE ARCHIVE REMEMBERS",
+      "THEY BURNED THE EXIT",
+      "FIND THE CIPHER",
+      "> HOSTILES.PURGE",
+      "> CLOCK.NIGHT"
+    ]
+  },
+  "surroundingPalette": {
+    "wall": "yellow_wall",
+    "floor": "yellow_floor"
+  },
+  "runPalette": {
+    "floor": "oak_planks",
+    "wall": "bookshelf",
+    "ceiling": "oak_planks",
+    "trim": "wooden_pillar",
+    "propHurdle": "desk",
+    "propTall": "bookshelf",
+    "propAccent": "wooden_pillar",
+    "outdoor": false
+  },
+  "notes": "Yellow-carpeted 24x24 chambers, wooden pillars, lofts, ladders, and tall bookcases."
+}

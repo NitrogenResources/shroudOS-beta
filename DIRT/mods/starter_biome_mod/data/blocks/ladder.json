@@ -1,0 +1,44 @@
+{
+  "id": "ladder",
+  "name": "LADDER",
+  "solid": false,
+  "opaque": false,
+  "climbable": true,
+  "shape": "model",
+  "components": {
+    "light_passthrough": true
+  },
+  "model": "ladder.geo.json",
+  "directional": true,
+  "collisionBox": [],
+  "selectionBox": [
+    0.125,
+    0,
+    0.8875,
+    0.875,
+    1,
+    1
+  ],
+  "tool": "axe",
+  "breakTime": 0.4,
+  "defaultBreakTime": 0.5,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.66,
+        0.48,
+        0.28
+      ],
+      "texture": "ladder.png"
+    }
+  },
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "wood_step"
+  },
+  "placement": {
+    "attachWallFace": true
+  }
+}

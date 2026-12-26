@@ -1,0 +1,48 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.wooden_door.open": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 0.36,
+			"bones": {
+				"handle": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.06": [0, 0, 28],
+						"0.2": [0, 0, 0]
+					}
+				},
+				"door_panel": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.06": [0, -8, 0],
+						"0.12": [0, -64, 0],
+						"0.24": [0, -87, 0],
+						"0.3": [0, -90, 0]
+					}
+				}
+			}
+		},
+		"animation.wooden_door.close": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 0.34,
+			"bones": {
+				"handle": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.24": [0, 0, 16],
+						"0.34": [0, 0, 0]
+					}
+				},
+				"door_panel": {
+					"rotation": {
+						"0.0": [0, -90, 0],
+						"0.06": [0, -48, 0],
+						"0.18": [0, -10, 0],
+						"0.28": [0, 0, 0]
+					}
+				}
+			}
+		}
+	}
+}

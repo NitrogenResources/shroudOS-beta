@@ -1,0 +1,126 @@
+{
+  "id": "berry_bush",
+  "numericId": 29,
+  "name": "B BUSH",
+  "solid": false,
+  "opaque": false,
+  "shape": "cross",
+  "components": {
+    "light_passthrough": true,
+    "harvest_yield": {
+      "metaMask": 3,
+      "stages": {
+        "2": [
+          1,
+          2
+        ],
+        "3": [
+          2,
+          3
+        ]
+      }
+    }
+  },
+  "growable": true,
+  "maxStage": 3,
+  "harvestMinStage": 2,
+  "resetStage": 1,
+  "stageHeights": [
+    0.55,
+    0.78,
+    0.9,
+    0.95
+  ],
+  "collisionBox": [],
+  "selectionBoxStates": [
+    [
+      0.15,
+      0,
+      0.15,
+      0.85,
+      0.55,
+      0.85
+    ],
+    [
+      0.15,
+      0,
+      0.15,
+      0.85,
+      0.78,
+      0.85
+    ],
+    [
+      0.15,
+      0,
+      0.15,
+      0.85,
+      0.9,
+      0.85
+    ],
+    [
+      0.15,
+      0,
+      0.15,
+      0.85,
+      0.95,
+      0.85
+    ]
+  ],
+  "dropSelf": false,
+  "dropsItem": "berries",
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.22,
+        0.54,
+        0.22
+      ],
+      "texture": "berry_bush_stage3.png"
+    },
+    "stage0": {
+      "color": [
+        0.22,
+        0.54,
+        0.22
+      ],
+      "texture": "berry_bush_stage0.png"
+    },
+    "stage1": {
+      "color": [
+        0.22,
+        0.54,
+        0.22
+      ],
+      "texture": "berry_bush_stage1.png"
+    },
+    "stage2": {
+      "color": [
+        0.42,
+        0.44,
+        0.22
+      ],
+      "texture": "berry_bush_stage2.png"
+    },
+    "stage3": {
+      "color": [
+        0.68,
+        0.24,
+        0.24
+      ],
+      "texture": "berry_bush_stage3.png"
+    }
+  },
+  "sounds": {
+    "break": "grass_break",
+    "place": "grass_place",
+    "step": "grass_step"
+  },
+  "model": "berry_bush.geo.json",
+  "acousticReflectance": 0.36,
+  "interact": {
+    "type": "harvest_crop",
+    "hudAction": "use",
+    "sound": "grass_break"
+  }
+}

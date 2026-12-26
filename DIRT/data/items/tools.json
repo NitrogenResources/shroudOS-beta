@@ -1,0 +1,219 @@
+[
+  {
+    "id": "hammer",
+    "name": "HAMMER",
+    "category": "tool",
+    "toolType": "pickaxe",
+    "breakingTool": true,
+    "toolTier": 1,
+    "maxStack": 1,
+    "texture": "hammer.png",
+    "color": [
+      0.64,
+      0.56,
+      0.48
+    ],
+    "miningSpeed": 3,
+    "attackCooldown": 0.55,
+    "damage": 2
+  },
+  {
+    "id": "crowbar",
+    "name": "CROWBAR",
+    "category": "tool",
+    "toolType": "crowbar",
+    "breakingTool": true,
+    "toolTier": 2,
+    "maxStack": 1,
+    "texture": "crowbar.png",
+    "color": [
+      0.78,
+      0.22,
+      0.18
+    ],
+    "miningSpeed": 4.5,
+    "attackCooldown": 0.48,
+    "damage": 5
+  },
+  {
+    "id": "decompiler",
+    "name": "DECOMPILER",
+    "category": "tool",
+    "toolType": "decompiler",
+    "breakingTool": true,
+    "toolTier": 3,
+    "keepOnDeath": true,
+    "excludeFromNpcTrades": true,
+    "maxStack": 1,
+    "texture": "decompiler.png",
+    "color": [
+      0.22,
+      0.92,
+      0.96
+    ],
+    "miningSpeed": 10,
+    "attackCooldown": 0.42,
+    "damage": 7
+  },
+  {
+    "id": "rusty_knife",
+    "name": "KNIFE",
+    "category": "tool",
+    "toolType": "sword",
+    "breakingTool": false,
+    "components": {
+      "can_break_in_creative": false
+    },
+    "maxStack": 1,
+    "texture": "rusty_knife.png",
+    "color": [
+      0.66,
+      0.5,
+      0.42
+    ],
+    "attackCooldown": 0.5,
+    "damage": 6
+  },
+  {
+    "id": "black_blade",
+    "name": "BLACK BLADE",
+    "category": "tool",
+    "toolType": "sword",
+    "breakingTool": false,
+    "components": {
+      "can_break_in_creative": false
+    },
+    "keepOnDeath": true,
+    "maxStack": 1,
+    "color": [
+      0.42,
+      0.28,
+      0.72
+    ],
+    "texture": "black_blade.png",
+    "attackCooldown": 0.38,
+    "damage": 13,
+    "excludeFromNpcTrades": true
+  },
+  {
+    "id": "pistol",
+    "name": "PISTOL",
+    "category": "tool",
+    "toolType": "gun",
+    "breakingTool": false,
+    "maxStack": 1,
+    "maxAmmo": 8,
+    "reloadTime": 1.35,
+    "fireCooldown": 0.28,
+    "gunDamage": 14,
+    "projectileSpeed": 72,
+    "projectileRange": 96,
+    "ammoItem": "pistol_ammo",
+    "model": "pistol.geo.json",
+    "modelTexture": "pistol_model.png",
+    "texture": "pistol.png",
+    "viewmodelTransform": {
+      "offset": [
+        -0.04,
+        0.09,
+        -0.25
+      ],
+      "rotation": [
+        -2,
+        2,
+        0
+      ],
+      "scale": [
+        1.06,
+        1.06,
+        1.06
+      ]
+    },
+    "thirdPersonTransform": {
+      "offset": [
+        0.375,
+        0.85,
+        -0.14
+      ],
+      "rotation": [
+        -86,
+        0,
+        0
+      ],
+      "scale": [
+        0.92,
+        0.92,
+        0.92
+      ]
+    },
+    "color": [
+      0.34,
+      0.38,
+      0.44
+    ],
+    "attackCooldown": 0.28,
+    "damage": 2
+  },
+  {
+    "id": "pistol_flashlight",
+    "name": "PISTOL [LIGHT]",
+    "category": "tool",
+    "toolType": "gun",
+    "hasFlashlight": true,
+    "breakingTool": false,
+    "maxStack": 1,
+    "maxAmmo": 8,
+    "maxCharge": 120,
+    "reloadTime": 1.35,
+    "fireCooldown": 0.28,
+    "gunDamage": 14,
+    "projectileSpeed": 72,
+    "projectileRange": 96,
+    "ammoItem": "pistol_ammo",
+    "model": "pistol_flashlight.geo.json",
+    "modelTexture": "pistol_flashlight_model.png",
+    "texture": "pistol_flashlight.png",
+    "viewmodelTransform": {
+      "offset": [
+        -0.04,
+        0.09,
+        -0.25
+      ],
+      "rotation": [
+        -2,
+        2,
+        0
+      ],
+      "scale": [
+        1.06,
+        1.06,
+        1.06
+      ]
+    },
+    "thirdPersonTransform": {
+      "offset": [
+        0.375,
+        0.85,
+        -0.14
+      ],
+      "rotation": [
+        -86,
+        0,
+        0
+      ],
+      "scale": [
+        0.92,
+        0.92,
+        0.92
+      ]
+    },
+    "color": [
+      0.38,
+      0.44,
+      0.5
+    ],
+    "attackCooldown": 0.28,
+    "damage": 2,
+    "useAction": "toggle_flashlight"
+  }
+]

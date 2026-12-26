@@ -1,0 +1,30 @@
+{
+  "id": "binary_void",
+  "name": "REM Pocket // Binary Substrate",
+  "dimension": "dream_binary",
+  "builtin": true,
+  "enabled": true,
+  "outdoor": false,
+  "rainEligible": false,
+  "weatherMode": "none",
+  "ambientFallback": "server_room",
+  "fogColor": [
+    0.004,
+    0.012,
+    0.006
+  ],
+  "ambientColor": [
+    0.24,
+    0.36,
+    0.26
+  ],
+  "ambientMinGap": 4,
+  "ambientMaxGap": 12,
+  "ambientVolMin": 0.28,
+  "ambientVolMax": 0.45,
+  "mobSpawns": [],
+  "wallText": {
+    "enabled": false,
+    "messages": []
+  }
+}

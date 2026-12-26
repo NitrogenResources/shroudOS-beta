@@ -1,0 +1,70 @@
+{
+  "id": "dream_space",
+  "name": "REM POCKET // ORBITAL VOID",
+  "baseDimension": "dream",
+  "parentDimension": "dream",
+  "doorRanges": [
+    {
+      "min": 301,
+      "max": 400
+    }
+  ],
+  "variantPriority": 10,
+  "halfExtent": null,
+  "defaultBiome": "space_void",
+  "outdoor": true,
+  "clouds": {
+    "enabled": false
+  },
+  "lightsOutEnabled": false,
+  "rainEnabled": false,
+  "ephemeral": true,
+  "persistChunks": false,
+  "persistentWaypoints": false,
+  "allowProceduralWallText": false,
+  "biomeGlitchEnabled": false,
+  "franticLights": false,
+  "hasWakeBed": false,
+  "allowsLightsOut": false,
+  "multiplayerSynced": false,
+  "fogColor": [
+    0.005,
+    0.007,
+    0.016
+  ],
+  "ambientColor": [
+    0.58,
+    0.64,
+    0.78
+  ],
+  "skyColor": [
+    0.58,
+    0.64,
+    0.78
+  ],
+  "skyTop": [
+    0.003,
+    0.004,
+    0.01
+  ],
+  "skyBottom": [
+    0.006,
+    0.009,
+    0.02
+  ],
+  "fogClearColor": [
+    0.004,
+    0.006,
+    0.014
+  ],
+  "voidBehavior": "space_orbit",
+  "sleepBehavior": "block",
+  "mobSpawnTimer": 9999,
+  "music": null,
+  "defaultSpawn": {
+    "x": 0.5,
+    "y": 32,
+    "z": 0.5,
+    "yaw": -90
+  }
+}

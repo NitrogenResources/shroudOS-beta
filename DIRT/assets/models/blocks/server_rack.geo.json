@@ -1,0 +1,59 @@
+{
+	"format_version": "1.12.0",
+	"velum:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.server_rack",
+				"texture_width": 16,
+				"texture_height": 16,
+				"visible_bounds_width": 2,
+				"visible_bounds_height": 2.5,
+				"visible_bounds_offset": [0, 0.75, 0]
+			},
+			"bones": [
+				{
+					"name": "root",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{
+							"origin": [-6.72, 0, -6.72],
+							"size": [13.44, 15.04, 12.48],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [16, 16]},
+								"east": {"uv": [0, 0], "uv_size": [16, 16]},
+								"south": {"uv": [0, 0], "uv_size": [16, 16]},
+								"west": {"uv": [0, 0], "uv_size": [16, 16]},
+								"up": {"uv": [0, 0], "uv_size": [16, 16]},
+								"down": {"uv": [0, 0], "uv_size": [16, 16]}
+							}
+						},
+						{
+							"origin": [-6.72, 15.04, -6.72],
+							"size": [13.44, 0.96, 13.44],
+							"uv": {
+								"north": {"uv": [0, 15], "uv_size": [16, 1]},
+								"east": {"uv": [0, 15], "uv_size": [16, 1]},
+								"south": {"uv": [0, 15], "uv_size": [16, 1]},
+								"west": {"uv": [0, 15], "uv_size": [16, 1]},
+								"up": {"uv": [0, 0], "uv_size": [16, 16]},
+								"down": {"uv": [0, 0], "uv_size": [16, 16]}
+							}
+						},
+						{
+							"origin": [-6.4, 0.64, 5.76],
+							"size": [12.8, 14.4, 0.96],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [16, 16], "face": "all"},
+								"east": {"uv": [15, 0], "uv_size": [1, 16], "face": "all"},
+								"south": {"uv": [0, 0], "uv_size": [16, 16], "face": "front"},
+								"west": {"uv": [0, 0], "uv_size": [1, 16], "face": "all"},
+								"up": {"uv": [0, 0], "uv_size": [16, 1], "face": "all"},
+								"down": {"uv": [0, 15], "uv_size": [16, 1], "face": "all"}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

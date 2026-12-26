@@ -1,0 +1,120 @@
+{
+  "id": "bed",
+  "numericId": 55,
+  "name": "BED",
+  "solid": true,
+  "opaque": false,
+  "shape": "bed",
+  "components": {
+    "light_passthrough": true,
+    "procedural_shape": true,
+    "bed_respawn": true
+  },
+  "directional": true,
+  "collisionBox": [
+    [
+      0,
+      0,
+      0,
+      1,
+      0.5625,
+      1
+    ]
+  ],
+  "selectionBox": [
+    [
+      0,
+      0,
+      0,
+      1,
+      0.5625,
+      1
+    ]
+  ],
+  "breakTime": 0.9,
+  "defaultBreakTime": 0.9,
+  "maxStack": 16,
+  "faces": {
+    "frame": {
+      "color": [
+        0.68,
+        0.5,
+        0.3
+      ],
+      "texture": "bed_frame.png"
+    },
+    "foot_top": {
+      "color": [
+        0.78,
+        0.24,
+        0.24
+      ],
+      "texture": "bed_foot_top.png"
+    },
+    "head_top": {
+      "color": [
+        0.92,
+        0.92,
+        0.9
+      ],
+      "texture": "bed_head_top.png"
+    },
+    "pillow": {
+      "color": [
+        0.95,
+        0.95,
+        0.93
+      ],
+      "texture": "bed_pillow.png"
+    },
+    "foot_side": {
+      "color": [
+        0.76,
+        0.24,
+        0.24
+      ],
+      "texture": "bed_foot_side.png"
+    },
+    "head_side": {
+      "color": [
+        0.84,
+        0.84,
+        0.82
+      ],
+      "texture": "bed_head_side.png"
+    },
+    "bottom": {
+      "color": [
+        0.68,
+        0.5,
+        0.3
+      ],
+      "texture": "oak_planks.png"
+    },
+    "all": {
+      "color": [
+        0.76,
+        0.24,
+        0.24
+      ],
+      "texture": "bed_side.png"
+    }
+  },
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "cloth_step"
+  },
+  "entityRender": true,
+  "entityTexture": "bed.png",
+  "model": "bed.geo.json",
+  "acousticReflectance": 0.36,
+  "interact": {
+    "type": "sleep",
+    "hudAction": "use"
+  },
+  "placement": {
+    "horizontalPair": true
+  },
+  "iconFacing": 2
+}

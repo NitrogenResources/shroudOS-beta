@@ -1,0 +1,16 @@
+{
+  "type": "velum:crafting_shaped",
+  "pattern": [
+    "M",
+    "M",
+    "S"
+  ],
+  "key": {
+    "M": "cobblestone",
+    "S": "stick"
+  },
+  "result": {
+    "item": "stone_sword",
+    "count": 1
+  }
+}

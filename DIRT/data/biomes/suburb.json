@@ -1,0 +1,64 @@
+{
+  "id": "suburb",
+  "name": "Sector 08 // Infinite Suburbia",
+  "dimension": "main",
+  "builtin": true,
+  "enabled": true,
+  "floorBlock": "asphalt",
+  "wallBlock": "pink_concrete",
+  "ceilingBlock": "roof_shingles",
+  "lightBlock": "flashing_light",
+  "pillarBlock": "grass",
+  "trimBlock": "sidewalk",
+  "ceilingHeight": 10,
+  "corridorScale": 32,
+  "corridorWidth": 6,
+  "wallDensity": 0.35,
+  "roomChance": 0.86,
+  "pillarDensity": 0.25,
+  "voidChance": 0,
+  "lightSpacing": 16,
+  "propDensity": 0.65,
+  "waterLevel": 0,
+  "regionScale": 0.004,
+  "spawnThreshold": 0.22,
+  "outdoor": true,
+  "rainEligible": true,
+  "ambientColor": [
+    0.045,
+    0.048,
+    0.056
+  ],
+  "fogColor": [
+    0.22,
+    0.36,
+    0.52
+  ],
+  "ambientMinGap": 6,
+  "ambientMaxGap": 16,
+  "ambientVolMin": 0.35,
+  "ambientVolMax": 0.55,
+  "includeInDreamAmalgam": true,
+  "wallText": {
+    "enabled": false,
+    "messages": []
+  },
+  "surroundingPalette": {
+    "wall": "yellow_wall",
+    "floor": "yellow_floor"
+  },
+  "runPalette": {
+    "floor": "sidewalk",
+    "centerFloor": "asphalt",
+    "centerAbsX": 2,
+    "wall": "pink_concrete",
+    "altWall": "blue_concrete",
+    "ceiling": "concrete",
+    "trim": "bricks",
+    "propHurdle": "sidewalk",
+    "propTall": "pink_concrete",
+    "propAccent": "mailbox",
+    "outdoor": true
+  },
+  "notes": "Residential streets, furnished houses, gas stations, and locked safes."
+}

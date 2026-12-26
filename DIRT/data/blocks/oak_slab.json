@@ -1,0 +1,25 @@
+{
+  "id": "oak_slab",
+  "numericId": 4,
+  "name": "SLAB",
+  "solid": true,
+  "shape": "slab",
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.72,
+        0.56,
+        0.32
+      ],
+      "texture": "oak_planks.png"
+    }
+  },
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "wood_step"
+  },
+  "model": "oak_slab.geo.json",
+  "acousticReflectance": 0.66
+}

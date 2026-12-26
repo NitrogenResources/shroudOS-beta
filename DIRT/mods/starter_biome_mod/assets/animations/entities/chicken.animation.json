@@ -1,0 +1,157 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.chicken.idle": {
+      "loop": true,
+      "animation_length": 2,
+      "bones": {
+        "head": {
+          "rotation": {
+            "0.0": [
+              "math.sin(q.life_time * 120) * 6",
+              "math.sin(q.life_time * 60) * 12",
+              0
+            ]
+          }
+        }
+      }
+    },
+    "animation.chicken.walk": {
+      "loop": true,
+      "animation_length": 0.65,
+      "bones": {
+        "body": {
+          "position": {
+            "0.0": [
+              0,
+              "math.abs(math.cos(q.anim_time * 550)) * 0.5",
+              0
+            ]
+          }
+        },
+        "left_leg": {
+          "rotation": {
+            "0.0": [
+              "math.sin(q.anim_time * 550) * 42",
+              0,
+              0
+            ]
+          }
+        },
+        "right_leg": {
+          "rotation": {
+            "0.0": [
+              "math.sin(q.anim_time * 550) * -42",
+              0,
+              0
+            ]
+          }
+        },
+        "left_wing": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              "-math.abs(math.sin(q.anim_time * 550)) * 24"
+            ]
+          }
+        },
+        "right_wing": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              "math.abs(math.sin(q.anim_time * 550)) * 24"
+            ]
+          }
+        }
+      }
+    },
+    "animation.chicken.run": {
+      "loop": true,
+      "animation_length": 0.45,
+      "bones": {
+        "left_leg": {
+          "rotation": {
+            "0.0": [
+              "math.sin(q.anim_time * 800) * 56",
+              0,
+              0
+            ]
+          }
+        },
+        "right_leg": {
+          "rotation": {
+            "0.0": [
+              "math.sin(q.anim_time * 800) * -56",
+              0,
+              0
+            ]
+          }
+        },
+        "left_wing": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              "-math.abs(math.sin(q.anim_time * 900)) * 55"
+            ]
+          }
+        },
+        "right_wing": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              "math.abs(math.sin(q.anim_time * 900)) * 55"
+            ]
+          }
+        }
+      }
+    },
+    "animation.chicken.airborne": {
+      "loop": true,
+      "animation_length": 0.4,
+      "bones": {
+        "left_wing": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              "-45 - math.sin(q.anim_time * 1200) * 35"
+            ]
+          }
+        },
+        "right_wing": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              "45 + math.sin(q.anim_time * 1200) * 35"
+            ]
+          }
+        }
+      }
+    },
+    "animation.chicken.death": {
+      "loop": false,
+      "animation_length": 0.4,
+      "bones": {
+        "body": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.35": [
+              0,
+              0,
+              90
+            ]
+          }
+        }
+      }
+    }
+  }
+}

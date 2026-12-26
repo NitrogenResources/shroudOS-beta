@@ -1,0 +1,30 @@
+{
+  "id": "binary_block",
+  "numericId": 142,
+  "name": "BINARY CODE BLOCK",
+  "solid": true,
+  "opaque": true,
+  "shape": "cube",
+  "indestructible": true,
+  "breakTime": 999999,
+  "defaultBreakTime": 999999,
+  "dropSelf": false,
+  "emissive": true,
+  "lightLevel": 0,
+  "emissiveLevel": 1.0,
+  "screenType": "binary_green",
+  "writableWall": false,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [0.03, 0.06, 0.04],
+      "texture": "binary_block.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.78
+}

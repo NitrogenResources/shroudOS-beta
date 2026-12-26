@@ -1,0 +1,16 @@
+{
+  "type": "velum:crafting_shaped",
+  "pattern": [
+    "MM",
+    "MS",
+    " S"
+  ],
+  "key": {
+    "M": "diamond",
+    "S": "stick"
+  },
+  "result": {
+    "item": "diamond_axe",
+    "count": 1
+  }
+}

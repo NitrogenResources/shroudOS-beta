@@ -1,0 +1,104 @@
+{
+  "id": "parking_pillar_island",
+  "size": [
+    3,
+    6,
+    3
+  ],
+  "palette": {
+    "H": {
+      "id": "hazard_stripe"
+    },
+    "C": {
+      "id": "concrete"
+    },
+    "K": {
+      "id": "cracked_concrete"
+    },
+    "B": {
+      "id": "parking_bollard"
+    }
+  },
+  "blocks": [
+    {
+      "pos": [
+        1,
+        0,
+        1
+      ],
+      "key": "H"
+    },
+    {
+      "pos": [
+        1,
+        1,
+        1
+      ],
+      "key": "H"
+    },
+    {
+      "pos": [
+        1,
+        2,
+        1
+      ],
+      "key": "C"
+    },
+    {
+      "pos": [
+        1,
+        3,
+        1
+      ],
+      "key": "K"
+    },
+    {
+      "pos": [
+        1,
+        4,
+        1
+      ],
+      "key": "C"
+    },
+    {
+      "pos": [
+        1,
+        5,
+        1
+      ],
+      "key": "C"
+    },
+    {
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "key": "B"
+    },
+    {
+      "pos": [
+        2,
+        0,
+        0
+      ],
+      "key": "B"
+    },
+    {
+      "pos": [
+        0,
+        0,
+        2
+      ],
+      "key": "B"
+    },
+    {
+      "pos": [
+        2,
+        0,
+        2
+      ],
+      "key": "B"
+    }
+  ]
+}

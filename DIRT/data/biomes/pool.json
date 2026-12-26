@@ -1,0 +1,69 @@
+{
+  "id": "pool",
+  "name": "Sector 05 // Poolrooms",
+  "dimension": "main",
+  "builtin": true,
+  "enabled": true,
+  "floorBlock": "white_tile",
+  "wallBlock": "white_tile",
+  "ceilingBlock": "white_tile",
+  "lightBlock": "flashing_light",
+  "pillarBlock": "pillar",
+  "trimBlock": "blue_tile",
+  "fluidBlock": "water",
+  "ceilingHeight": 12,
+  "corridorScale": 32,
+  "corridorWidth": 6,
+  "wallDensity": 0.28,
+  "roomChance": 0.85,
+  "pillarDensity": 0.45,
+  "voidChance": 0,
+  "lightSpacing": 10,
+  "propDensity": 0.6,
+  "waterLevel": 2,
+  "regionScale": 0.0045,
+  "spawnThreshold": 0.26,
+  "outdoor": false,
+  "ambientColor": [
+    0.22,
+    0.26,
+    0.28
+  ],
+  "fogColor": [
+    0.04,
+    0.08,
+    0.09
+  ],
+  "ambientMinGap": 5,
+  "ambientMaxGap": 14,
+  "ambientVolMin": 0.35,
+  "ambientVolMax": 0.55,
+  "includeInDreamAmalgam": true,
+  "wallText": {
+    "enabled": true,
+    "messages": [
+      "DEEP WATER BELOW",
+      "ECHOES LIE",
+      "SOMETHING SWIMS HERE",
+      "DON'T DRINK IT",
+      "COLD TILES"
+    ]
+  },
+  "surroundingPalette": {
+    "wall": "white_tile",
+    "floor": "white_tile"
+  },
+  "runPalette": {
+    "floor": "white_tile",
+    "centerFloor": "blue_tile",
+    "centerStripeMod": 3,
+    "wall": "white_tile",
+    "ceiling": "white_tile",
+    "trim": "blue_tile",
+    "propHurdle": "blue_tile",
+    "propTall": "pillar",
+    "propAccent": "white_tile",
+    "outdoor": false
+  },
+  "notes": "Deep ceramic plunge pools, winding aqueducts, submerged wall arches, and subterranean pipe culverts & cisterns."
+}

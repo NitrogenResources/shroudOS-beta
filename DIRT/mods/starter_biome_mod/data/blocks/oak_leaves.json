@@ -1,0 +1,32 @@
+{
+  "id": "oak_leaves",
+  "name": "OAK LEAVES",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "breakTime": 0.25,
+  "faces": {
+    "all": {
+      "color": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "texture": "oak_leaves.png"
+    }
+  },
+  "sounds": {
+    "break": "grass_break",
+    "place": "grass_place",
+    "step": "grass_step"
+  },
+  "acousticReflectance": 0.36,
+  "opaque": false,
+  "components": {
+    "light_passthrough": true
+  },
+  "tool": "shears",
+  "defaultBreakTime": 0.3,
+  "scaleBreakTimeWithTool": true,
+  "acousticSemiTransparent": true
+}

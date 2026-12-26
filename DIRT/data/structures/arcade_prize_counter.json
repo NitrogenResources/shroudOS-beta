@@ -1,0 +1,21 @@
+{
+  "id": "arcade_prize_counter",
+  "size": [6, 2, 3],
+  "palette": {
+    "T": { "id": "arcade_trim" },
+    "M": { "id": "computer", "meta": 0 },
+    "C": { "id": "chair", "meta": 2 }
+  },
+  "blocks": [
+    { "pos": [5, 0, 0], "key": "T" },
+    { "pos": [5, 0, 1], "key": "T" },
+    { "pos": [0, 0, 2], "key": "T" },
+    { "pos": [1, 0, 2], "key": "T" },
+    { "pos": [2, 0, 2], "key": "T" },
+    { "pos": [3, 0, 2], "key": "T" },
+    { "pos": [4, 0, 2], "key": "T" },
+    { "pos": [5, 0, 2], "key": "T" },
+    { "pos": [2, 1, 2], "key": "M" },
+    { "pos": [2, 0, 1], "key": "C" }
+  ]
+}

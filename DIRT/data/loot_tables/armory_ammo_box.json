@@ -1,0 +1,13 @@
+{
+  "id": "armory_ammo_box",
+  "slots": 4,
+  "flagPrefix": "aab",
+  "mode": "multi_slot_roll",
+  "slotCountBase": 1,
+  "slotCountSpan": 4,
+  "slotCountHashSeed": 9761,
+  "itemId": "pistol_ammo",
+  "minCount": 4,
+  "maxCount": 16,
+  "itemHashSeed": 9763
+}

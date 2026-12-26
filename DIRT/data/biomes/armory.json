@@ -1,0 +1,49 @@
+{
+  "id": "armory",
+  "name": "Facility // Armory Vault",
+  "dimension": "both",
+  "builtin": true,
+  "enabled": true,
+  "floorBlock": "concrete",
+  "wallBlock": "bricks",
+  "ceilingBlock": "power_ceiling",
+  "lightBlock": "red_flashing_light",
+  "trimBlock": "hazard_stripe",
+  "pillarBlock": "rusted_metal",
+  "ceilingHeight": 8,
+  "corridorScale": 18,
+  "corridorWidth": 4,
+  "wallDensity": 0.35,
+  "roomChance": 0.75,
+  "pillarDensity": 0.25,
+  "voidChance": 0,
+  "lightSpacing": 6,
+  "propDensity": 0.85,
+  "waterLevel": 0,
+  "regionScale": 0.004,
+  "spawnThreshold": 0.5,
+  "outdoor": false,
+  "ambientColor": [
+    0.15,
+    0.16,
+    0.14
+  ],
+  "fogColor": [
+    0.02,
+    0.022,
+    0.02
+  ],
+  "ambientMinGap": 6,
+  "ambientMaxGap": 16,
+  "ambientVolMin": 0.28,
+  "ambientVolMax": 0.45,
+  "wallText": {
+    "enabled": true,
+    "messages": []
+  },
+  "surroundingPalette": {
+    "wall": "yellow_wall",
+    "floor": "yellow_floor"
+  },
+  "notes": "Semi-rare reinforced armory room stocked with weapons, ammo boxes, flashlights, and MRE rations."
+}

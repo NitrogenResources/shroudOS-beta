@@ -1,0 +1,109 @@
+{
+  "id": "elevator_door",
+  "numericId": 74,
+  "name": "ELEVATOR DOOR",
+  "solid": true,
+  "opaque": false,
+  "shape": "door",
+  "components": {
+    "light_passthrough": true,
+    "procedural_shape": true
+  },
+  "dynamicSolid": true,
+  "directional": true,
+  "indestructible": true,
+  "collisionBoxStates": {
+    "closed": [
+      0,
+      0,
+      0.36,
+      1,
+      1,
+      0.64
+    ],
+    "open": []
+  },
+  "selectionBoxStates": {
+    "closed": [
+      0,
+      0,
+      0.36,
+      1,
+      1,
+      0.64
+    ],
+    "open": [
+      [
+        0,
+        0,
+        0.36,
+        0.18,
+        1,
+        0.64
+      ],
+      [
+        0.82,
+        0,
+        0.36,
+        1,
+        1,
+        0.64
+      ]
+    ]
+  },
+  "tool": "pickaxe",
+  "breakTime": 3.5,
+  "maxStack": 64,
+  "faces": {
+    "frame": {
+      "color": [
+        0.28,
+        0.29,
+        0.32
+      ],
+      "texture": "elevator_wall.png"
+    },
+    "top": {
+      "color": [
+        0.56,
+        0.58,
+        0.62
+      ],
+      "texture": "elevator_wall.png"
+    },
+    "bottom": {
+      "color": [
+        0.56,
+        0.58,
+        0.62
+      ],
+      "texture": "elevator_wall.png"
+    },
+    "all": {
+      "color": [
+        0.56,
+        0.58,
+        0.62
+      ],
+      "texture": "elevator_wall.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "entityRender": true,
+  "entityTexture": "elevator_door.png",
+  "animation": "elevator_door.animation.json",
+  "model": "elevator_door.geo.json",
+  "acousticReflectance": 0.66,
+  "interact": {
+    "type": "elevator_door",
+    "hudAction": "use"
+  },
+  "placement": {
+    "tallTwoBlock": true,
+    "onPlaceMetaMask": 16
+  }
+}

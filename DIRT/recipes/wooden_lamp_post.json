@@ -1,0 +1,23 @@
+{
+  "type": "velum:crafting_shaped",
+  "pattern": [
+    "PP ",
+    "PG ",
+    "PM "
+  ],
+  "key": {
+    "P": {
+      "item": "oak_planks"
+    },
+    "G": {
+      "item": "glass_shard"
+    },
+    "M": {
+      "item": "metal_scraps"
+    }
+  },
+  "result": {
+    "item": "wooden_lamp_post",
+    "count": 2
+  }
+}

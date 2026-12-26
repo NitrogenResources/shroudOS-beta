@@ -1,0 +1,49 @@
+{
+  "id": "arcade_trim",
+  "numericId": 87,
+  "name": "ARCADE NEON TRIM",
+  "solid": true,
+  "opaque": true,
+  "emissive": false,
+  "tool": "pickaxe",
+  "breakTime": 1.35,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.95,
+        0.2,
+        0.78
+      ],
+      "texture": "arcade_trim.png",
+      "emissiveOverlay": "arcade_trim_overlay.png"
+    },
+    "top": {
+      "color": [
+        0.08,
+        0.09,
+        0.12
+      ],
+      "texture": "arcade_wall.png",
+      "emissiveOverlay": null
+    },
+    "bottom": {
+      "color": [
+        0.08,
+        0.09,
+        0.12
+      ],
+      "texture": "arcade_wall.png",
+      "emissiveOverlay": null
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "flashing": false,
+  "emissiveLevel": 1.35,
+  "acousticReflectance": 0.66,
+  "minToolTier": 1
+}

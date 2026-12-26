@@ -1,0 +1,126 @@
+{
+  "id": "plains",
+  "name": "Plains",
+  "dimension": "overworld",
+  "enabled": true,
+  "outdoor": true,
+  "regionScale": 0.0028,
+  "weatherMode": "rain",
+  "ambientSound": "rain_loop",
+  "floorBlock": "grass",
+  "fluidBlock": "water",
+  "ambientColor": [
+    0.045,
+    0.048,
+    0.056
+  ],
+  "fogColor": [
+    0.46,
+    0.66,
+    0.88
+  ],
+  "climate": {
+    "continentMin": 0.40,
+    "continentMax": 1.0,
+    "tempMin": 0.42,
+    "tempMax": 0.72,
+    "humidMin": 0.34,
+    "humidMax": 0.68
+  },
+  "weight": 1.25,
+  "terrain": {
+    "surfaceBlock": "grass",
+    "subsurfaceBlock": "dirt",
+    "underwaterSurfaceBlock": "sand",
+    "shoreBlock": "sand",
+    "shoreAboveWater": 1,
+    "shoreBelowWater": 2,
+    "deepBlock": "stone",
+    "bedrockBlock": "bedrock",
+    "bedrockRough": true,
+    "fluidBlock": "water",
+    "undergroundLavaBlock": "lava",
+    "lavaLevel": 8,
+    "baseHeight": 65.5,
+    "amplitude": 3.8,
+    "frequency": 0.018,
+    "detailAmplitude": 1,
+    "detailFrequency": 0.055,
+    "subsurfaceDepth": 3,
+    "waterLevel": 63,
+    "waterPonds": true,
+    "pondFrequency": 0.032,
+    "pondThreshold": 0.22,
+    "pondDepth": 3.8,
+    "caves": {
+      "enabled": true,
+      "minY": 4,
+      "surfaceMargin": 4,
+      "threshold": 0.165,
+      "frequency": 0.055
+    },
+    "ores": [
+      {
+        "block": "coal_ore",
+        "minY": 5,
+        "maxY": 60,
+        "veinsPerChunk": 14,
+        "size": 9
+      },
+      {
+        "block": "iron_ore",
+        "minY": 5,
+        "maxY": 52,
+        "veinsPerChunk": 10,
+        "size": 7
+      },
+      {
+        "block": "gold_ore",
+        "minY": 3,
+        "maxY": 28,
+        "veinsPerChunk": 3,
+        "size": 5
+      },
+      {
+        "block": "diamond_ore",
+        "minY": 2,
+        "maxY": 16,
+        "veinsPerChunk": 2,
+        "size": 4
+      }
+    ],
+    "trees": {
+      "enabled": true,
+      "style": "oak",
+      "logBlock": "oak_log",
+      "leafBlock": "oak_leaves",
+      "spacing": 7,
+      "chance": 0.06,
+      "minHeight": 4,
+      "maxHeight": 6,
+      "canopyRadius": 2,
+      "avoidWater": true,
+      "spawnExclusionRadius": 3.5
+    },
+    "scatter": [
+      {
+        "block": "tall_grass",
+        "chance": 0.16,
+        "surfaceBlock": "grass",
+        "avoidWater": true
+      },
+      {
+        "block": "dandelion",
+        "chance": 0.025,
+        "surfaceBlock": "grass",
+        "avoidWater": true
+      },
+      {
+        "block": "rose",
+        "chance": 0.015,
+        "surfaceBlock": "grass",
+        "avoidWater": true
+      }
+    ]
+  }
+}

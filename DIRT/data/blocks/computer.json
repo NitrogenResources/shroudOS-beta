@@ -1,0 +1,109 @@
+{
+  "id": "computer",
+  "numericId": 19,
+  "name": "TERMINAL",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "components": {
+    "light_passthrough": true
+  },
+  "model": "computer.geo.json",
+  "directional": true,
+  "collisionBox": [
+    [
+      0.125,
+      0,
+      0.3125,
+      0.875,
+      0.75,
+      0.9375
+    ],
+    [
+      0.15625,
+      0,
+      0.05,
+      0.84375,
+      0.08,
+      0.3125
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.125,
+      0,
+      0.3125,
+      0.875,
+      0.75,
+      0.9375
+    ],
+    [
+      0.15625,
+      0,
+      0.05,
+      0.84375,
+      0.08,
+      0.3125
+    ]
+  ],
+  "emissive": false,
+  "lightsOutOff": true,
+  "offTexture": "computer_off.png",
+  "redTexture": "computer_red.png",
+  "lightLevel": 0.36,
+  "lightColor": [
+    0.46,
+    0.94,
+    0.65
+  ],
+  "redLightColor": [
+    0.95,
+    0.22,
+    0.2
+  ],
+  "maxStack": 64,
+  "minToolTier": 1,
+  "breakTime": 1.2,
+  "faces": {
+    "all": {
+      "color": [
+        0.62,
+        0.66,
+        0.58
+      ],
+      "texture": "computer.png"
+    },
+    "off": {
+      "color": [
+        0.22,
+        0.24,
+        0.22
+      ],
+      "texture": "computer_off.png"
+    },
+    "red": {
+      "color": [
+        0.66,
+        0.58,
+        0.58
+      ],
+      "texture": "computer_red.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "acousticReflectance": 0.66,
+  "emitOffset": [
+    0,
+    -0.02,
+    0
+  ],
+  "interact": {
+    "type": "open_ui",
+    "ui": "computer",
+    "hudAction": "open"
+  }
+}

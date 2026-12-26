@@ -1,0 +1,36 @@
+{
+  "id": "security_wall",
+  "numericId": 95,
+  "name": "SECURITY WALL",
+  "solid": true,
+  "opaque": true,
+  "shape": "cube",
+  "tool": "pickaxe",
+  "breakTime": 5.5,
+  "defaultBreakTime": 3.4,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.22,
+        0.26,
+        0.31
+      ],
+      "texture": "security_wall.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.66,
+  "minToolTier": 3,
+  "components": {
+    "grunge": {
+      "dirt": 0.58,
+      "rust": 0.45,
+      "blood": 0.24
+    }
+  }
+}

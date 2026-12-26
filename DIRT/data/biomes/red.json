@@ -1,0 +1,73 @@
+{
+  "id": "red",
+  "name": "Sector 01 // Red Emergency Corridors",
+  "dimension": "main",
+  "builtin": true,
+  "enabled": true,
+  "floorBlock": "red_floor",
+  "wallBlock": "red_wall",
+  "ceilingBlock": "red_ceiling",
+  "lightBlock": "red_flashing_light",
+  "pillarBlock": "red_wall",
+  "ceilingHeight": 10,
+  "corridorScale": 16,
+  "corridorWidth": 6,
+  "wallDensity": 0.42,
+  "roomChance": 0.45,
+  "pillarDensity": 0.4,
+  "voidChance": 0,
+  "lightSpacing": 6,
+  "propDensity": 0.2,
+  "waterLevel": 0,
+  "regionScale": 0.0046,
+  "spawnThreshold": 0.2,
+  "outdoor": false,
+  "ambientColor": [
+    0.16,
+    0.14,
+    0.14
+  ],
+  "fogColor": [
+    0.03,
+    0.015,
+    0.018
+  ],
+  "ambientMinGap": 4,
+  "ambientMaxGap": 12,
+  "ambientVolMin": 0.35,
+  "ambientVolMax": 0.55,
+  "includeInDreamAmalgam": true,
+  "wallText": {
+    "enabled": true,
+    "messages": [
+      "RUN FASTER",
+      "TOO LATE",
+      "BREATHE QUIETLY",
+      "NO MERCY IN RED",
+      "IT FOUND YOU",
+      "DOORS WON'T SAVE YOU",
+      "TRIAGE WING SEALED",
+      "DO NOT BREACH QUARANTINE",
+      "THE WARDEN HEARS THE SIRENS",
+      "WRONG STAIRWELL",
+      "CLEARANCE REVOKED",
+      "KEEP YOUR LIGHT LOW",
+      "> ALARM.PURGE"
+    ]
+  },
+  "surroundingPalette": {
+    "wall": "red_wall",
+    "floor": "red_floor"
+  },
+  "runPalette": {
+    "floor": "red_floor",
+    "wall": "red_wall",
+    "ceiling": "red_ceiling",
+    "trim": "red_wall",
+    "propHurdle": "red_wall",
+    "propTall": "red_wall",
+    "propAccent": "red_flashing_light",
+    "outdoor": false
+  },
+  "notes": "Wide arterial 6-block hallways and colonnaded halls."
+}

@@ -1,0 +1,45 @@
+{
+  "id": "pine_log",
+  "numericId": 24,
+  "name": "PINE LOG",
+  "solid": true,
+  "shape": "cube",
+  "axisRotatable": true,
+  "maxStack": 64,
+  "faces": {
+    "top": {
+      "color": [
+        0.58,
+        0.42,
+        0.24
+      ],
+      "texture": "pine_log_top.png"
+    },
+    "bottom": {
+      "color": [
+        0.58,
+        0.42,
+        0.24
+      ],
+      "texture": "pine_log_top.png"
+    },
+    "side": {
+      "color": [
+        0.32,
+        0.22,
+        0.14
+      ],
+      "texture": "pine_log_side.png"
+    }
+  },
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "wood_step"
+  },
+  "acousticReflectance": 0.66,
+  "placement": {
+    "axisRotatable": true
+  },
+  "minToolTier": 1
+}

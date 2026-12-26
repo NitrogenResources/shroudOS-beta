@@ -1,0 +1,35 @@
+{
+  "id": "bricks",
+  "numericId": 35,
+  "name": "BRICKS",
+  "solid": true,
+  "shape": "cube",
+  "tool": "pickaxe",
+  "breakTime": 3.2,
+  "defaultBreakTime": 999999,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.48,
+        0.24,
+        0.2
+      ],
+      "texture": "bricks.png"
+    }
+  },
+  "sounds": {
+    "break": "brick_break",
+    "place": "brick_place",
+    "step": "brick_step"
+  },
+  "acousticReflectance": 0.88,
+  "proceduralWall": true,
+  "minToolTier": 2,
+  "components": {
+    "grunge": {
+      "dirt": 0.62,
+      "rust": 0.45
+    }
+  }
+}

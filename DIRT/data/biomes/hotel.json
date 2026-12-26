@@ -1,0 +1,70 @@
+{
+  "id": "hotel",
+  "name": "Sub-Sector H1 // Grand Hotel",
+  "dimension": "substructure",
+  "builtin": true,
+  "enabled": true,
+  "floorBlock": "hotel_carpet",
+  "wallBlock": "hotel_wall",
+  "ceilingBlock": "hotel_ceiling",
+  "lightBlock": "wall_sconce",
+  "pillarBlock": "hotel_trim",
+  "trimBlock": "oak_planks",
+  "ceilingHeight": 6,
+  "corridorScale": 24,
+  "corridorWidth": 6,
+  "wallDensity": 0.38,
+  "roomChance": 0.72,
+  "pillarDensity": 0.35,
+  "voidChance": 0,
+  "lightSpacing": 8,
+  "propDensity": 0.8,
+  "waterLevel": 0,
+  "regionScale": 0.005,
+  "spawnThreshold": 0,
+  "outdoor": false,
+  "ambientColor": [
+    0.19,
+    0.15,
+    0.14
+  ],
+  "fogColor": [
+    0.03,
+    0.018,
+    0.018
+  ],
+  "ambientMinGap": 6,
+  "ambientMaxGap": 16,
+  "ambientVolMin": 0.35,
+  "ambientVolMax": 0.55,
+  "wallText": {
+    "enabled": true,
+    "messages": [
+      "CHECKED IN FOREVER",
+      "WRONG ELEVATOR",
+      "NO ROOM SERVICE",
+      "FIND THE OTHER LIFT",
+      "DO NOT ANSWER ROOM 237",
+      "THEY NEVER CHECKED OUT",
+      "> THREAT.MUTE",
+      "> VITAL.PATCH"
+    ]
+  },
+  "surroundingPalette": {
+    "wall": "hotel_wall",
+    "floor": "hotel_carpet"
+  },
+  "runPalette": {
+    "floor": "oak_planks",
+    "centerFloor": "hotel_carpet",
+    "centerAbsX": 2,
+    "wall": "hotel_wall",
+    "ceiling": "hotel_ceiling",
+    "trim": "hotel_trim",
+    "propHurdle": "desk",
+    "propTall": "hotel_wall",
+    "propAccent": "chair",
+    "outdoor": false
+  },
+  "notes": "Grand Lobby, burgundy carpet corridors, suites, and return exit elevators."
+}

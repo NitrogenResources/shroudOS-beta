@@ -1,0 +1,115 @@
+{
+  "id": "wooden_door",
+  "numericId": 56,
+  "name": "WOOD DOOR",
+  "solid": true,
+  "opaque": false,
+  "shape": "door",
+  "components": {
+    "light_passthrough": true,
+    "procedural_shape": true
+  },
+  "dynamicSolid": true,
+  "directional": true,
+  "collisionBoxStates": {
+    "closed": [
+      0,
+      0,
+      0.36,
+      1,
+      1,
+      0.64
+    ],
+    "open": []
+  },
+  "selectionBoxStates": {
+    "closed": [
+      0,
+      0,
+      0.36,
+      1,
+      1,
+      0.64
+    ],
+    "open": [
+      [
+        0,
+        0,
+        0.36,
+        0.24,
+        1,
+        0.98
+      ],
+      [
+        0.88,
+        0,
+        0.36,
+        1,
+        1,
+        0.64
+      ]
+    ]
+  },
+  "tool": "axe",
+  "breakTime": 1,
+  "defaultBreakTime": 1.2,
+  "maxStack": 64,
+  "faces": {
+    "frame": {
+      "color": [
+        0.56,
+        0.37,
+        0.21
+      ]
+    },
+    "top": {
+      "color": [
+        0.7,
+        0.48,
+        0.3
+      ]
+    },
+    "bottom": {
+      "color": [
+        0.66,
+        0.44,
+        0.26
+      ]
+    },
+    "all": {
+      "color": [
+        0.68,
+        0.46,
+        0.28
+      ]
+    },
+    "open": {
+      "color": [
+        0.62,
+        0.42,
+        0.25
+      ]
+    }
+  },
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "wood_step",
+    "open": "door_open",
+    "close": "door_close"
+  },
+  "entityRender": true,
+  "entityTexture": "wooden_door.png",
+  "animation": "wooden_door.animation.json",
+  "model": "wooden_door.geo.json",
+  "acousticSemiTransparent": true,
+  "acousticReflectance": 0.66,
+  "interact": {
+    "type": "toggle_door",
+    "hudAction": "use"
+  },
+  "placement": {
+    "tallTwoBlock": true,
+    "onPlaceMetaMask": 16
+  }
+}

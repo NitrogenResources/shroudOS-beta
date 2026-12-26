@@ -1,0 +1,76 @@
+{
+  "id": "security_operator_station",
+  "size": [
+    2,
+    2,
+    3
+  ],
+  "palette": {
+    "D": {
+      "id": "desk",
+      "meta": 3
+    },
+    "M": {
+      "id": "security_monitor",
+      "meta": 3
+    },
+    "PC": {
+      "id": "computer",
+      "meta": 1
+    },
+    "C": {
+      "id": "chair",
+      "meta": 3
+    }
+  },
+  "blocks": [
+    {
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "key": "D"
+    },
+    {
+      "pos": [
+        0,
+        1,
+        0
+      ],
+      "key": "M"
+    },
+    {
+      "pos": [
+        1,
+        0,
+        0
+      ],
+      "key": "C"
+    },
+    {
+      "pos": [
+        0,
+        0,
+        2
+      ],
+      "key": "D"
+    },
+    {
+      "pos": [
+        0,
+        1,
+        2
+      ],
+      "key": "PC"
+    },
+    {
+      "pos": [
+        1,
+        0,
+        2
+      ],
+      "key": "C"
+    }
+  ]
+}

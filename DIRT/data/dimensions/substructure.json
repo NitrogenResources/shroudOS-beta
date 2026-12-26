@@ -1,0 +1,44 @@
+{
+  "id": "substructure",
+  "name": "DIMENSION // THE SUBSTRUCTURE",
+  "builtin": true,
+  "halfExtent": null,
+  "defaultBiome": "hotel",
+  "outdoor": false,
+  "lightsOutEnabled": true,
+  "rainEnabled": false,
+  "ephemeral": false,
+  "persistChunks": true,
+  "persistentWaypoints": true,
+  "allowProceduralWallText": true,
+  "biomeGlitchEnabled": true,
+  "franticLights": false,
+  "floorY": 19,
+  "topCapY": 28,
+  "voidThreshold": 0.5,
+  "voidBehavior": "damage",
+  "mobSpawnTimer": 4,
+  "mobDespawnDist": 68,
+  "disableLightReaction": false,
+  "maxBlockEntityDist": 68,
+  "ambientBiomeOverride": null,
+  "allowedLightBlocks": null,
+  "multiplayerSynced": false,
+  "defaultSpawn": {
+    "x": 0.5,
+    "y": 20,
+    "z": -8,
+    "yaw": 90
+  },
+  "fogColor": [
+    0.024,
+    0.018,
+    0.018
+  ],
+  "ambientColor": [
+    0.18,
+    0.15,
+    0.14
+  ],
+  "notes": "Lower hotel/arcade/office/security/armory/power substation grid reached through one-way sector elevators."
+}

@@ -1,0 +1,2066 @@
+{
+  "id": "vhs_08_security",
+  "tapeId": 7,
+  "code": "VHS_08",
+  "shortKey": "form.ui.vhs.tape.7.short",
+  "shortFallback": "SECURITY_FINAL",
+  "titleKey": "form.ui.vhs.tape.7.title",
+  "titleFallback": "SECURITY BUNKER 01 // BREACH",
+  "channel": "CAM-SEC // MATRIX BUNKER 01",
+  "dateStamp": "1993-05-03 02:19",
+  "duration": 21,
+  "lockTime": 11.4,
+  "anomalyTime": 11.4,
+  "stage": {
+    "boxes": [
+      {
+        "min": [
+          -10,
+          4,
+          -10
+        ],
+        "max": [
+          10,
+          4,
+          9
+        ],
+        "block": "security_floor"
+      },
+      {
+        "min": [
+          -10,
+          4,
+          10
+        ],
+        "max": [
+          -4,
+          4,
+          10
+        ],
+        "block": "security_floor"
+      },
+      {
+        "min": [
+          -3,
+          4,
+          10
+        ],
+        "max": [
+          3,
+          4,
+          22
+        ],
+        "block": "hotel_carpet"
+      },
+      {
+        "min": [
+          4,
+          4,
+          10
+        ],
+        "max": [
+          10,
+          4,
+          10
+        ],
+        "block": "security_floor"
+      },
+      {
+        "min": [
+          -10,
+          5,
+          -10
+        ],
+        "max": [
+          -10,
+          11,
+          -10
+        ],
+        "block": "security_wall"
+      },
+      {
+        "min": [
+          -9,
+          5,
+          -10
+        ],
+        "max": [
+          9,
+          5,
+          -10
+        ],
+        "block": "security_trim"
+      },
+      {
+        "min": [
+          10,
+          5,
+          -10
+        ],
+        "max": [
+          10,
+          11,
+          -10
+        ],
+        "block": "security_wall"
+      },
+      {
+        "min": [
+          -10,
+          5,
+          -9
+        ],
+        "max": [
+          -10,
+          5,
+          9
+        ],
+        "block": "security_trim"
+      },
+      {
+        "min": [
+          10,
+          5,
+          -9
+        ],
+        "max": [
+          10,
+          5,
+          9
+        ],
+        "block": "security_trim"
+      },
+      {
+        "min": [
+          -7,
+          5,
+          -7
+        ],
+        "max": [
+          -7,
+          11,
+          -7
+        ],
+        "block": "security_trim"
+      },
+      {
+        "min": [
+          -4,
+          5,
+          -7
+        ],
+        "max": [
+          -4,
+          10,
+          -7
+        ],
+        "block": "security_trim"
+      },
+      {
+        "min": [
+          -3,
+          5,
+          -7
+        ],
+        "max": [
+          3,
+          6,
+          -7
+        ],
+        "block": "security_wall"
+      },
+      {
+        "min": [
+          4,
+          5,
+          -7
+        ],
+        "max": [
+          4,
+          10,
+          -7
+        ],
+        "block": "security_trim"
+      },
+      {
+        "min": [
+          7,
+          5,
+          -7
+        ],
+        "max": [
+          7,
+          11,
+          -7
+        ],
+        "block": "security_trim"
+      },
+      {
+        "min": [
+          -3,
+          5,
+          -6
+        ],
+        "max": [
+          -3,
+          6,
+          -6
+        ],
+        "block": "security_trim"
+      },
+      {
+        "min": [
+          -2,
+          5,
+          -6
+        ],
+        "max": [
+          -2,
+          6,
+          -6
+        ],
+        "block": "server_rack"
+      },
+      {
+        "min": [
+          2,
+          5,
+          -6
+        ],
+        "max": [
+          2,
+          6,
+          -6
+        ],
+        "block": "server_rack"
+      },
+      {
+        "min": [
+          3,
+          5,
+          -6
+        ],
+        "max": [
+          3,
+          6,
+          -6
+        ],
+        "block": "security_trim"
+      },
+      {
+        "min": [
+          -8,
+          5,
+          -4
+        ],
+        "max": [
+          -8,
+          6,
+          -3
+        ],
+        "block": "server_rack",
+        "meta": 3
+      },
+      {
+        "min": [
+          8,
+          5,
+          -4
+        ],
+        "max": [
+          8,
+          6,
+          -3
+        ],
+        "block": "server_rack",
+        "meta": 1
+      },
+      {
+        "min": [
+          -8,
+          5,
+          3
+        ],
+        "max": [
+          -8,
+          6,
+          4
+        ],
+        "block": "server_rack",
+        "meta": 3
+      },
+      {
+        "min": [
+          8,
+          5,
+          3
+        ],
+        "max": [
+          8,
+          6,
+          4
+        ],
+        "block": "server_rack",
+        "meta": 1
+      },
+      {
+        "min": [
+          -7,
+          5,
+          7
+        ],
+        "max": [
+          -7,
+          11,
+          7
+        ],
+        "block": "security_trim"
+      },
+      {
+        "min": [
+          7,
+          5,
+          7
+        ],
+        "max": [
+          7,
+          11,
+          7
+        ],
+        "block": "security_trim"
+      },
+      {
+        "min": [
+          -10,
+          5,
+          10
+        ],
+        "max": [
+          -10,
+          11,
+          10
+        ],
+        "block": "security_wall"
+      },
+      {
+        "min": [
+          -9,
+          5,
+          10
+        ],
+        "max": [
+          -4,
+          5,
+          10
+        ],
+        "block": "security_trim"
+      },
+      {
+        "min": [
+          -3,
+          5,
+          10
+        ],
+        "max": [
+          -3,
+          9,
+          10
+        ],
+        "block": "hotel_wall"
+      },
+      {
+        "min": [
+          3,
+          5,
+          10
+        ],
+        "max": [
+          3,
+          9,
+          10
+        ],
+        "block": "hotel_wall"
+      },
+      {
+        "min": [
+          4,
+          5,
+          10
+        ],
+        "max": [
+          9,
+          5,
+          10
+        ],
+        "block": "security_trim"
+      },
+      {
+        "min": [
+          10,
+          5,
+          10
+        ],
+        "max": [
+          10,
+          11,
+          10
+        ],
+        "block": "security_wall"
+      },
+      {
+        "min": [
+          -3,
+          5,
+          11
+        ],
+        "max": [
+          -3,
+          5,
+          21
+        ],
+        "block": "security_trim"
+      },
+      {
+        "min": [
+          3,
+          5,
+          11
+        ],
+        "max": [
+          3,
+          5,
+          21
+        ],
+        "block": "security_trim"
+      },
+      {
+        "min": [
+          -3,
+          5,
+          22
+        ],
+        "max": [
+          -3,
+          9,
+          22
+        ],
+        "block": "hotel_wall"
+      },
+      {
+        "min": [
+          -2,
+          5,
+          22
+        ],
+        "max": [
+          2,
+          5,
+          22
+        ],
+        "block": "security_trim"
+      },
+      {
+        "min": [
+          3,
+          5,
+          22
+        ],
+        "max": [
+          3,
+          9,
+          22
+        ],
+        "block": "hotel_wall"
+      },
+      {
+        "min": [
+          -9,
+          6,
+          -10
+        ],
+        "max": [
+          9,
+          11,
+          -10
+        ],
+        "block": "security_wall"
+      },
+      {
+        "min": [
+          -10,
+          6,
+          -9
+        ],
+        "max": [
+          -10,
+          11,
+          9
+        ],
+        "block": "security_wall"
+      },
+      {
+        "min": [
+          10,
+          6,
+          -9
+        ],
+        "max": [
+          10,
+          11,
+          9
+        ],
+        "block": "security_wall"
+      },
+      {
+        "min": [
+          -9,
+          6,
+          10
+        ],
+        "max": [
+          -4,
+          11,
+          10
+        ],
+        "block": "security_wall"
+      },
+      {
+        "min": [
+          4,
+          6,
+          10
+        ],
+        "max": [
+          9,
+          11,
+          10
+        ],
+        "block": "security_wall"
+      },
+      {
+        "min": [
+          -3,
+          6,
+          11
+        ],
+        "max": [
+          -3,
+          9,
+          21
+        ],
+        "block": "hotel_wall"
+      },
+      {
+        "min": [
+          3,
+          6,
+          11
+        ],
+        "max": [
+          3,
+          9,
+          21
+        ],
+        "block": "hotel_wall"
+      },
+      {
+        "min": [
+          -2,
+          6,
+          22
+        ],
+        "max": [
+          2,
+          9,
+          22
+        ],
+        "block": "hotel_wall"
+      },
+      {
+        "min": [
+          -3,
+          7,
+          -7
+        ],
+        "max": [
+          3,
+          9,
+          -7
+        ],
+        "block": "security_monitor"
+      },
+      {
+        "min": [
+          -2,
+          9,
+          10
+        ],
+        "max": [
+          2,
+          10,
+          10
+        ],
+        "block": "security_trim"
+      },
+      {
+        "min": [
+          -3,
+          10,
+          -7
+        ],
+        "max": [
+          3,
+          10,
+          -7
+        ],
+        "block": "security_wall"
+      },
+      {
+        "min": [
+          -3,
+          10,
+          10
+        ],
+        "max": [
+          -3,
+          10,
+          22
+        ],
+        "block": "security_ceiling"
+      },
+      {
+        "min": [
+          3,
+          10,
+          10
+        ],
+        "max": [
+          3,
+          10,
+          22
+        ],
+        "block": "security_ceiling"
+      },
+      {
+        "min": [
+          -2,
+          10,
+          11
+        ],
+        "max": [
+          2,
+          10,
+          14
+        ],
+        "block": "security_ceiling"
+      },
+      {
+        "min": [
+          -2,
+          10,
+          15
+        ],
+        "max": [
+          -1,
+          10,
+          22
+        ],
+        "block": "security_ceiling"
+      },
+      {
+        "min": [
+          1,
+          10,
+          15
+        ],
+        "max": [
+          2,
+          10,
+          22
+        ],
+        "block": "security_ceiling"
+      },
+      {
+        "min": [
+          0,
+          10,
+          16
+        ],
+        "max": [
+          0,
+          10,
+          22
+        ],
+        "block": "security_ceiling"
+      },
+      {
+        "min": [
+          -8,
+          11,
+          -8
+        ],
+        "max": [
+          8,
+          11,
+          -8
+        ],
+        "block": "pipe",
+        "meta": 1
+      },
+      {
+        "min": [
+          -8,
+          11,
+          8
+        ],
+        "max": [
+          8,
+          11,
+          8
+        ],
+        "block": "pipe",
+        "meta": 1
+      },
+      {
+        "min": [
+          -3,
+          11,
+          10
+        ],
+        "max": [
+          3,
+          11,
+          10
+        ],
+        "block": "security_wall"
+      },
+      {
+        "min": [
+          -10,
+          12,
+          -10
+        ],
+        "max": [
+          10,
+          12,
+          -5
+        ],
+        "block": "security_ceiling"
+      },
+      {
+        "min": [
+          -10,
+          12,
+          -4
+        ],
+        "max": [
+          -5,
+          12,
+          10
+        ],
+        "block": "security_ceiling"
+      },
+      {
+        "min": [
+          -3,
+          12,
+          -4
+        ],
+        "max": [
+          -1,
+          12,
+          10
+        ],
+        "block": "security_ceiling"
+      },
+      {
+        "min": [
+          1,
+          12,
+          -4
+        ],
+        "max": [
+          3,
+          12,
+          10
+        ],
+        "block": "security_ceiling"
+      },
+      {
+        "min": [
+          5,
+          12,
+          -4
+        ],
+        "max": [
+          10,
+          12,
+          10
+        ],
+        "block": "security_ceiling"
+      },
+      {
+        "min": [
+          -4,
+          12,
+          -3
+        ],
+        "max": [
+          -4,
+          12,
+          -1
+        ],
+        "block": "security_ceiling"
+      },
+      {
+        "min": [
+          0,
+          12,
+          -3
+        ],
+        "max": [
+          0,
+          12,
+          3
+        ],
+        "block": "security_ceiling"
+      },
+      {
+        "min": [
+          4,
+          12,
+          -3
+        ],
+        "max": [
+          4,
+          12,
+          -1
+        ],
+        "block": "security_ceiling"
+      },
+      {
+        "min": [
+          -4,
+          12,
+          1
+        ],
+        "max": [
+          -4,
+          12,
+          3
+        ],
+        "block": "security_ceiling"
+      },
+      {
+        "min": [
+          4,
+          12,
+          1
+        ],
+        "max": [
+          4,
+          12,
+          3
+        ],
+        "block": "security_ceiling"
+      },
+      {
+        "min": [
+          -4,
+          12,
+          5
+        ],
+        "max": [
+          -4,
+          12,
+          10
+        ],
+        "block": "security_ceiling"
+      },
+      {
+        "min": [
+          0,
+          12,
+          5
+        ],
+        "max": [
+          0,
+          12,
+          10
+        ],
+        "block": "security_ceiling"
+      },
+      {
+        "min": [
+          4,
+          12,
+          5
+        ],
+        "max": [
+          4,
+          12,
+          10
+        ],
+        "block": "security_ceiling"
+      }
+    ],
+    "blocks": [
+      {
+        "pos": [
+          5,
+          5,
+          -8
+        ],
+        "block": "override_console"
+      },
+      {
+        "pos": [
+          -1,
+          5,
+          -6
+        ],
+        "block": "rusted_metal"
+      },
+      {
+        "pos": [
+          0,
+          5,
+          -6
+        ],
+        "block": "security_panel"
+      },
+      {
+        "pos": [
+          1,
+          5,
+          -6
+        ],
+        "block": "rusted_metal"
+      },
+      {
+        "pos": [
+          -5,
+          5,
+          -1
+        ],
+        "block": "desk",
+        "meta": 3
+      },
+      {
+        "pos": [
+          -4,
+          5,
+          -1
+        ],
+        "block": "chair",
+        "meta": 3
+      },
+      {
+        "pos": [
+          4,
+          5,
+          -1
+        ],
+        "block": "chair",
+        "meta": 3
+      },
+      {
+        "pos": [
+          5,
+          5,
+          -1
+        ],
+        "block": "desk",
+        "meta": 3
+      },
+      {
+        "pos": [
+          -5,
+          5,
+          1
+        ],
+        "block": "desk",
+        "meta": 3
+      },
+      {
+        "pos": [
+          -4,
+          5,
+          1
+        ],
+        "block": "chair",
+        "meta": 3
+      },
+      {
+        "pos": [
+          4,
+          5,
+          1
+        ],
+        "block": "chair",
+        "meta": 3
+      },
+      {
+        "pos": [
+          5,
+          5,
+          1
+        ],
+        "block": "desk",
+        "meta": 3
+      },
+      {
+        "pos": [
+          -7,
+          5,
+          5
+        ],
+        "block": "chest",
+        "meta": 1
+      },
+      {
+        "pos": [
+          -1,
+          6,
+          -6
+        ],
+        "block": "security_monitor"
+      },
+      {
+        "pos": [
+          1,
+          6,
+          -6
+        ],
+        "block": "security_monitor"
+      },
+      {
+        "pos": [
+          -5,
+          6,
+          -1
+        ],
+        "block": "security_monitor",
+        "meta": 3
+      },
+      {
+        "pos": [
+          5,
+          6,
+          -1
+        ],
+        "block": "computer",
+        "meta": 1
+      },
+      {
+        "pos": [
+          -5,
+          6,
+          1
+        ],
+        "block": "computer",
+        "meta": 1
+      },
+      {
+        "pos": [
+          5,
+          6,
+          1
+        ],
+        "block": "security_monitor",
+        "meta": 3
+      },
+      {
+        "pos": [
+          0,
+          10,
+          15
+        ],
+        "block": "flashing_light"
+      },
+      {
+        "pos": [
+          -6,
+          11,
+          0
+        ],
+        "block": "hanging_wires"
+      },
+      {
+        "pos": [
+          6,
+          11,
+          0
+        ],
+        "block": "hanging_wires"
+      },
+      {
+        "pos": [
+          -3,
+          11,
+          7
+        ],
+        "block": "hanging_wires"
+      },
+      {
+        "pos": [
+          3,
+          11,
+          7
+        ],
+        "block": "hanging_wires"
+      },
+      {
+        "pos": [
+          0,
+          11,
+          14
+        ],
+        "block": "hanging_wires"
+      },
+      {
+        "pos": [
+          -4,
+          12,
+          -4
+        ],
+        "block": "flashing_light"
+      },
+      {
+        "pos": [
+          0,
+          12,
+          -4
+        ],
+        "block": "red_flashing_light"
+      },
+      {
+        "pos": [
+          4,
+          12,
+          -4
+        ],
+        "block": "flashing_light"
+      },
+      {
+        "pos": [
+          -4,
+          12,
+          0
+        ],
+        "block": "flashing_light"
+      },
+      {
+        "pos": [
+          4,
+          12,
+          0
+        ],
+        "block": "flashing_light"
+      },
+      {
+        "pos": [
+          -4,
+          12,
+          4
+        ],
+        "block": "flashing_light"
+      },
+      {
+        "pos": [
+          0,
+          12,
+          4
+        ],
+        "block": "flashing_light"
+      },
+      {
+        "pos": [
+          4,
+          12,
+          4
+        ],
+        "block": "flashing_light"
+      }
+    ],
+    "structures": [],
+    "doors": [],
+    "lightGroups": {}
+  },
+  "actors": [
+    {
+      "id": "op",
+      "entityId": "npc",
+      "pos": [
+        0.5,
+        5,
+        -4.6
+      ],
+      "yaw": 3.142,
+      "headYaw": 3.142,
+      "onGround": true,
+      "keyframes": [
+        {
+          "t": 0,
+          "pos": [
+            0.5,
+            5,
+            -4.6
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 5.6,
+          "pos": [
+            0.5,
+            5,
+            -4.6
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 5.8,
+          "pos": [
+            0.5,
+            5,
+            -4.6
+          ],
+          "yaw": 0,
+          "headYaw": 0,
+          "animState": "walk",
+          "speed": 1.8,
+          "aimPitch": 4
+        },
+        {
+          "t": 6.8,
+          "pos": [
+            0.62,
+            5,
+            -4.36
+          ],
+          "yaw": -0.005,
+          "headYaw": -0.005,
+          "animState": "walk",
+          "speed": 1.8,
+          "aimPitch": 4
+        },
+        {
+          "t": 7.8,
+          "pos": [
+            0.89,
+            5,
+            -3.78
+          ],
+          "yaw": -0.019,
+          "headYaw": -0.019,
+          "animState": "walk",
+          "speed": 1.8,
+          "aimPitch": 4
+        },
+        {
+          "t": 8.8,
+          "pos": [
+            1.2,
+            5,
+            -3.13
+          ],
+          "yaw": -0.042,
+          "headYaw": -0.042,
+          "animState": "walk",
+          "speed": 1.8,
+          "aimPitch": 4
+        },
+        {
+          "t": 9.8,
+          "pos": [
+            1.44,
+            5,
+            -2.63
+          ],
+          "yaw": -0.067,
+          "headYaw": -0.067,
+          "animState": "walk",
+          "speed": 1.8,
+          "aimPitch": 4
+        },
+        {
+          "t": 10.4,
+          "pos": [
+            1.5,
+            5,
+            -2.5
+          ],
+          "yaw": -0.079,
+          "headYaw": -0.079,
+          "animState": "walk",
+          "speed": 1.8,
+          "aimPitch": 4
+        },
+        {
+          "t": 10.6,
+          "pos": [
+            1.5,
+            5,
+            -2.5
+          ],
+          "yaw": -0.081,
+          "headYaw": -0.081,
+          "animState": "idle",
+          "speed": 0,
+          "aimPitch": 4
+        },
+        {
+          "t": 11.8,
+          "pos": [
+            1.5,
+            5,
+            -2.5
+          ],
+          "yaw": -0.086,
+          "headYaw": -0.086,
+          "animState": "idle",
+          "speed": 0,
+          "aimPitch": 4
+        },
+        {
+          "t": 12,
+          "pos": [
+            1.5,
+            5,
+            -2.5
+          ],
+          "yaw": -2.034,
+          "headYaw": -0.088,
+          "animState": "run",
+          "speed": 4.8,
+          "aimPitch": 4
+        },
+        {
+          "t": 13,
+          "pos": [
+            1.12,
+            5,
+            -2.69
+          ],
+          "yaw": -2.034,
+          "headYaw": -0.078,
+          "animState": "run",
+          "speed": 4.8,
+          "aimPitch": 4
+        },
+        {
+          "t": 13.6,
+          "pos": [
+            0.58,
+            5,
+            -2.97
+          ],
+          "yaw": -2.034,
+          "headYaw": -0.052,
+          "animState": "run",
+          "speed": 4.8,
+          "aimPitch": 4,
+          "shoot": 0.24
+        },
+        {
+          "t": 14.6,
+          "pos": [
+            -0.67,
+            5,
+            -3.6
+          ],
+          "yaw": -2.032,
+          "headYaw": 0.027,
+          "animState": "run",
+          "speed": 4.8,
+          "aimPitch": 4
+        },
+        {
+          "t": 15.6,
+          "pos": [
+            -2.15,
+            5,
+            -4.35
+          ],
+          "yaw": -2.03,
+          "headYaw": 0.16,
+          "animState": "run",
+          "speed": 4.8,
+          "aimPitch": 4
+        },
+        {
+          "t": 16.6,
+          "pos": [
+            -3.63,
+            5,
+            -5.1
+          ],
+          "yaw": -2.025,
+          "headYaw": 0.352,
+          "animState": "run",
+          "speed": 4.8,
+          "aimPitch": 4
+        },
+        {
+          "t": 17.6,
+          "pos": [
+            -4.88,
+            5,
+            -5.73
+          ],
+          "yaw": -2.013,
+          "headYaw": 0.585,
+          "animState": "run",
+          "speed": 4.8,
+          "aimPitch": 4
+        },
+        {
+          "t": 18.6,
+          "pos": [
+            -5.66,
+            5,
+            -6.13
+          ],
+          "yaw": -1.987,
+          "headYaw": 0.792,
+          "animState": "run",
+          "speed": 4.8,
+          "aimPitch": 4
+        },
+        {
+          "t": 19,
+          "pos": [
+            -5.78,
+            5,
+            -6.19
+          ],
+          "yaw": -1.977,
+          "headYaw": 0.847,
+          "animState": "run",
+          "speed": 4.8,
+          "aimPitch": 4
+        },
+        {
+          "t": 19.2,
+          "pos": [
+            -5.8,
+            5,
+            -6.2
+          ],
+          "yaw": -1.976,
+          "headYaw": 0.865,
+          "animState": "idle",
+          "speed": 0,
+          "aimPitch": 4
+        },
+        {
+          "t": 21,
+          "pos": [
+            -5.8,
+            5,
+            -6.2
+          ],
+          "yaw": -1.976,
+          "headYaw": 0.885,
+          "animState": "idle",
+          "speed": 0,
+          "aimPitch": 4
+        }
+      ],
+      "weapon": "pistol"
+    },
+    {
+      "id": "maw",
+      "entityId": "hollow_maw",
+      "pos": [
+        0.5,
+        5,
+        19
+      ],
+      "yaw": 3.142,
+      "headYaw": 3.142,
+      "onGround": true,
+      "keyframes": [
+        {
+          "t": 0,
+          "pos": [
+            0.5,
+            5,
+            19
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 5.4,
+          "pos": [
+            0.5,
+            5,
+            19
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "idle",
+          "speed": 0
+        },
+        {
+          "t": 5.6,
+          "pos": [
+            0.5,
+            5,
+            19
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "walk",
+          "speed": 2
+        },
+        {
+          "t": 6.6,
+          "pos": [
+            0.5,
+            5,
+            18.2
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "walk",
+          "speed": 2
+        },
+        {
+          "t": 7.6,
+          "pos": [
+            0.5,
+            5,
+            16.23
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "walk",
+          "speed": 2
+        },
+        {
+          "t": 8.6,
+          "pos": [
+            0.5,
+            5,
+            13.71
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "walk",
+          "speed": 2
+        },
+        {
+          "t": 9.6,
+          "pos": [
+            0.5,
+            5,
+            11.3
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "walk",
+          "speed": 2
+        },
+        {
+          "t": 10.6,
+          "pos": [
+            0.5,
+            5,
+            9.61
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "walk",
+          "speed": 2
+        },
+        {
+          "t": 11.2,
+          "pos": [
+            0.5,
+            5,
+            9.21
+          ],
+          "yaw": 3.142,
+          "headYaw": 3.142,
+          "animState": "walk",
+          "speed": 2
+        },
+        {
+          "t": 11.4,
+          "pos": [
+            0.5,
+            5,
+            9.2
+          ],
+          "yaw": 3.056,
+          "headYaw": 3.056,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        },
+        {
+          "t": 12.4,
+          "pos": [
+            0.37,
+            5,
+            8.67
+          ],
+          "yaw": 3.047,
+          "headYaw": 3.047,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        },
+        {
+          "t": 13.4,
+          "pos": [
+            0.04,
+            5,
+            7.26
+          ],
+          "yaw": 3.069,
+          "headYaw": 3.069,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        },
+        {
+          "t": 14.4,
+          "pos": [
+            -0.43,
+            5,
+            5.26
+          ],
+          "yaw": 3.137,
+          "headYaw": 3.137,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        },
+        {
+          "t": 15.4,
+          "pos": [
+            -0.97,
+            5,
+            2.97
+          ],
+          "yaw": -3.02,
+          "headYaw": -3.02,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        },
+        {
+          "t": 16.4,
+          "pos": [
+            -1.52,
+            5,
+            0.66
+          ],
+          "yaw": -2.827,
+          "headYaw": -2.827,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        },
+        {
+          "t": 16.6,
+          "pos": [
+            -1.62,
+            5,
+            0.22
+          ],
+          "yaw": -2.51,
+          "headYaw": -2.51,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true,
+          "attack": 0.52
+        },
+        {
+          "t": 17.6,
+          "pos": [
+            -2.08,
+            5,
+            -1.73
+          ],
+          "yaw": -2.423,
+          "headYaw": -2.423,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        },
+        {
+          "t": 18.6,
+          "pos": [
+            -2.4,
+            5,
+            -3.06
+          ],
+          "yaw": -2.341,
+          "headYaw": -2.341,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        },
+        {
+          "t": 19.4,
+          "pos": [
+            -2.5,
+            5,
+            -3.49
+          ],
+          "yaw": -2.309,
+          "headYaw": -2.309,
+          "animState": "run",
+          "speed": 5.2,
+          "aggro": true
+        },
+        {
+          "t": 19.6,
+          "pos": [
+            -2.5,
+            5,
+            -3.5
+          ],
+          "yaw": -2.309,
+          "headYaw": -2.309,
+          "animState": "idle",
+          "speed": 0,
+          "aggro": true
+        },
+        {
+          "t": 21,
+          "pos": [
+            -2.5,
+            5,
+            -3.5
+          ],
+          "yaw": -2.309,
+          "headYaw": -2.309,
+          "animState": "idle",
+          "speed": 0,
+          "aggro": true
+        }
+      ]
+    }
+  ],
+  "cameras": [
+    {
+      "t": 0,
+      "end": 5.8,
+      "label": "CAM-SEC-A // COMMAND BAY",
+      "pos": [
+        -8.2,
+        9.6,
+        7.6
+      ],
+      "posEnd": [
+        -8.2,
+        9.6,
+        7.6
+      ],
+      "target": [
+        -3.81,
+        7.88,
+        1.14
+      ],
+      "targetMid": [
+        -3.81,
+        7.88,
+        1.14
+      ],
+      "targetEnd": [
+        -3.81,
+        7.88,
+        1.14
+      ],
+      "shake": 0.008,
+      "glitch": 0.14
+    },
+    {
+      "t": 5.8,
+      "end": 14,
+      "label": "CAM-SEC-B // SOUTH BREACH",
+      "pos": [
+        8.2,
+        9.4,
+        -7.8
+      ],
+      "posEnd": [
+        8.2,
+        9.4,
+        -7.8
+      ],
+      "target": [
+        6,
+        8.46,
+        -0.17
+      ],
+      "targetMid": [
+        5.19,
+        8.11,
+        -0.5
+      ],
+      "targetEnd": [
+        4.24,
+        7.87,
+        -1.02
+      ],
+      "shake": 0.03,
+      "glitch": 0.14
+    },
+    {
+      "t": 14,
+      "end": 21,
+      "label": "CAM-SEC-C // MATRIX PANEL",
+      "pos": [
+        -8.4,
+        9.8,
+        -8.4
+      ],
+      "posEnd": [
+        -8.4,
+        9.8,
+        -8.4
+      ],
+      "target": [
+        -4.54,
+        8.15,
+        -1.59
+      ],
+      "targetMid": [
+        -3.37,
+        6.98,
+        -2.85
+      ],
+      "targetEnd": [
+        -2.83,
+        6.36,
+        -3.81
+      ],
+      "shake": 0.055,
+      "glitch": 0.32
+    }
+  ],
+  "events": [
+    {
+      "t": 5.6,
+      "kind": "sound",
+      "sound": "power_down",
+      "volume": 0.58
+    },
+    {
+      "t": 5.6,
+      "kind": "sound",
+      "sound": "electric_spark",
+      "volume": 0.68
+    },
+    {
+      "t": 5.6,
+      "kind": "sound",
+      "sound": "hollow_maw_aggro",
+      "volume": 0.78
+    },
+    {
+      "t": 5.6,
+      "kind": "particle",
+      "effect": "electrical_spark",
+      "pos": [
+        7.8,
+        6.4,
+        3.5
+      ]
+    },
+    {
+      "t": 5.6,
+      "kind": "particle",
+      "effect": "electrical_spark",
+      "pos": [
+        -7.8,
+        6.4,
+        3.5
+      ]
+    },
+    {
+      "t": 5.6,
+      "kind": "blocks",
+      "changes": [
+        {
+          "pos": [
+            0,
+            10,
+            15
+          ],
+          "block": "air"
+        }
+      ]
+    },
+    {
+      "t": 11.4,
+      "kind": "sound",
+      "sound": "security_alarm",
+      "volume": 0.72
+    },
+    {
+      "t": 11.4,
+      "kind": "particle",
+      "effect": "electrical_spark",
+      "pos": [
+        0.5,
+        11,
+        7.5
+      ]
+    },
+    {
+      "t": 11.4,
+      "kind": "blocks",
+      "changes": [
+        {
+          "pos": [
+            -4,
+            12,
+            -4
+          ],
+          "block": "red_flashing_light"
+        },
+        {
+          "pos": [
+            4,
+            12,
+            -4
+          ],
+          "block": "air"
+        },
+        {
+          "pos": [
+            -4,
+            12,
+            0
+          ],
+          "block": "red_flashing_light"
+        },
+        {
+          "pos": [
+            4,
+            12,
+            0
+          ],
+          "block": "air"
+        },
+        {
+          "pos": [
+            -4,
+            12,
+            4
+          ],
+          "block": "red_flashing_light"
+        },
+        {
+          "pos": [
+            4,
+            12,
+            4
+          ],
+          "block": "air"
+        },
+        {
+          "pos": [
+            0,
+            12,
+            4
+          ],
+          "block": "red_flashing_light"
+        }
+      ]
+    },
+    {
+      "t": 13.6,
+      "kind": "particle",
+      "effect": "muzzle_flash",
+      "pos": [
+        0.78,
+        6.4,
+        -2.37
+      ]
+    },
+    {
+      "t": 13.6,
+      "kind": "particle",
+      "effect": "gun_smoke",
+      "pos": [
+        0.78,
+        6.4,
+        -2.07
+      ]
+    },
+    {
+      "t": 13.6,
+      "kind": "sound",
+      "sound": "pistol_shoot",
+      "volume": 0.74
+    },
+    {
+      "t": 13.6,
+      "kind": "particle",
+      "effect": "glass_shatter",
+      "pos": [
+        0.5,
+        6.2,
+        0
+      ]
+    },
+    {
+      "t": 16.6,
+      "kind": "sound",
+      "sound": "hollow_maw_attack",
+      "volume": 0.84
+    },
+    {
+      "t": 16.6,
+      "kind": "particle",
+      "effect": "smoke_puff",
+      "pos": [
+        -1.52,
+        6.2,
+        0.66
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "t": 0.5,
+      "end": 5.2,
+      "key": "form.ui.vhs.tape.7.cue0",
+      "text": "[02:19:00] SECURITY MATRIX PANEL TELEMETRY STANDBY."
+    },
+    {
+      "t": 5.5,
+      "end": 11,
+      "key": "form.ui.vhs.tape.7.cue1",
+      "text": "BREACH ALERT: SOUTH HOTEL PORTAL CONDUITS RUPTURED!"
+    },
+    {
+      "t": 11.4,
+      "end": 15.8,
+      "key": "form.ui.vhs.tape.7.cue2",
+      "text": "[SIGNAL ANOMALY] HOLLOW MAW INSIDE COMMAND BUNKER!"
+    },
+    {
+      "t": 16,
+      "end": 20.6,
+      "key": "form.ui.vhs.tape.7.cue3",
+      "text": "SIGNAL LOCKED // ALL 8 MATRIX KEYS REQUIRED."
+    }
+  ]
+}

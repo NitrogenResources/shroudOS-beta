@@ -1,0 +1,30 @@
+{
+  "shared": [
+    "NO EXIT",
+    "DON'T LOOK BACK",
+    "IT HEARS YOU",
+    "STOP WALKING",
+    "DO NOT SLEEP",
+    "YOU WERE HERE BEFORE",
+    "IT'S BEHIND YOU",
+    "STAY IN THE LIGHT",
+    "COUNT THE DOORS",
+    "WRONG TURN",
+    "RUN",
+    "HELP ME",
+    "THEY AREN'T PEOPLE",
+    "LISTEN TO THE HUM",
+    "KEEP MOVING",
+    "DO NOT TRUST IT"
+  ],
+  "inks": [
+    { "id": "charcoal", "labelKey": "form.ui.wall_write.ink_charcoal", "fallback": "MARKER", "color": [0.08, 0.08, 0.09] },
+    { "id": "crimson", "labelKey": "form.ui.wall_write.ink_crimson", "fallback": "CRIMSON", "color": [0.56, 0.05, 0.06] },
+    { "id": "chalk", "labelKey": "form.ui.wall_write.ink_chalk", "fallback": "CHALK", "color": [0.84, 0.83, 0.78] }
+  ],
+  "fonts": [
+    { "id": "scribble", "labelKey": "form.ui.wall_write.font_scribble", "fallback": "SCRIBBLE", "maxChars": 64 },
+    { "id": "bubble", "labelKey": "form.ui.wall_write.font_bubble", "fallback": "BUBBLE", "maxChars": 20 },
+    { "id": "draw", "labelKey": "form.ui.wall_write.font_draw", "fallback": "DOODLE", "maxChars": 0 }
+  ]
+}

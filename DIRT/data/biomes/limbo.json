@@ -1,0 +1,43 @@
+{
+  "id": "limbo",
+  "name": "REM Pocket // Limbo",
+  "dimension": "limbo",
+  "builtin": true,
+  "enabled": true,
+  "floorBlock": "white_void",
+  "wallBlock": "white_void",
+  "ceilingBlock": "white_void",
+  "ceilingHeight": 6,
+  "corridorScale": 12,
+  "corridorWidth": 5,
+  "wallDensity": 0,
+  "roomChance": 0,
+  "pillarDensity": 0,
+  "voidChance": 0,
+  "lightSpacing": 0,
+  "propDensity": 0,
+  "waterLevel": 0,
+  "regionScale": 0.01,
+  "spawnThreshold": 0,
+  "outdoor": false,
+  "ambientColor": [
+    0.96,
+    0.96,
+    0.96
+  ],
+  "fogColor": [
+    0.96,
+    0.96,
+    0.97
+  ],
+  "ambientMinGap": 6,
+  "ambientMaxGap": 14,
+  "ambientVolMin": 0.28,
+  "ambientVolMax": 0.44,
+  "ambientFallback": "dream",
+  "wallText": {
+    "enabled": false,
+    "messages": []
+  },
+  "notes": "Endless white-void hallway lined with numbered hotel doors."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "rusted_metal",
+  "numericId": 72,
+  "name": "RUSTED STEEL",
+  "solid": true,
+  "shape": "cube",
+  "tool": "pickaxe",
+  "breakTime": 2.8,
+  "defaultBreakTime": 3,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.46,
+        0.32,
+        0.24
+      ],
+      "texture": "rusted_metal.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "acousticReflectance": 0.66,
+  "proceduralWall": true,
+  "minToolTier": 2,
+  "components": {
+    "grunge": {
+      "dirt": 0.62,
+      "rust": 0.85,
+      "blood": 0.2
+    }
+  }
+}

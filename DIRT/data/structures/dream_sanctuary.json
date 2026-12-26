@@ -1,0 +1,19 @@
+{
+  "id": "dream_sanctuary",
+  "kind": "procedural",
+  "size": [19, 10, 19],
+  "palette": {
+    "B": { "id": "castle_brick", "meta": 0 },
+    "P": { "id": "castle_pillar", "meta": 0 },
+    "C": { "id": "castle_carpet", "meta": 0 },
+    "L": { "id": "candelabra", "meta": 0 }
+  },
+  "blocks": [],
+  "placement": { "enabled": false, "biomes": ["dream"], "dimension": "dream" },
+  "proceduralConfig": {
+    "centerX": 0,
+    "centerZ": 112,
+    "halfExtent": 9,
+    "spawnPos": { "x": 0.5, "y": 4.0, "z": 112.5 }
+  }
+}

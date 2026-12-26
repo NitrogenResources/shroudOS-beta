@@ -1,0 +1,26 @@
+{
+  "id": "red_ceiling",
+  "numericId": 10,
+  "name": "Red Ceiling",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.36,
+        0.1,
+        0.1
+      ],
+      "texture": "red_ceiling.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.66,
+  "minToolTier": 2,
+  "breakTime": 2.6
+}

@@ -1,0 +1,32 @@
+{
+  "id": "yellow_tile",
+  "numericId": 107,
+  "name": "YELLOW TILE",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.9,
+        0.78,
+        0.34
+      ],
+      "texture": "yellow_tile.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.88,
+  "proceduralWall": true,
+  "minToolTier": 1,
+  "components": {
+    "grunge": {
+      "dirt": 0.48,
+      "rust": 0.34
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "hotel_lobby",
+  "kind": "procedural",
+  "size": [23, 13, 23],
+  "palette": {
+    "C": { "id": "hotel_carpet", "meta": 0 },
+    "W": { "id": "hotel_wall", "meta": 0 },
+    "T": { "id": "hotel_trim", "meta": 0 },
+    "O": { "id": "oak_planks", "meta": 0 },
+    "G": { "id": "hotel_ceiling", "meta": 0 },
+    "L": { "id": "flashing_light", "meta": 0 },
+    "S": { "id": "wall_sconce", "meta": 0 },
+    "H": { "id": "chest", "meta": 0 }
+  },
+  "blocks": [],
+  "placement": { "enabled": false, "biomes": ["hotel"], "dimension": "substructure" },
+  "proceduralConfig": {
+    "halfExtent": 11,
+    "ceilY": 26,
+    "roofSealTopY": 28,
+    "lootTableId": "hotel_chest",
+    "chestRelPos": [-9, 20, 2],
+    "spawnPos": { "x": 0.5, "y": 20.0, "z": -8.0, "yaw": 90 }
+  }
+}

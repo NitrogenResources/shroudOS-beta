@@ -1,0 +1,32 @@
+{
+  "id": "party_wall",
+  "numericId": 31,
+  "name": "P WALL",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.92,
+        0.8,
+        0.26
+      ],
+      "texture": "party_wall.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.88,
+  "proceduralWall": true,
+  "minToolTier": 1,
+  "components": {
+    "grunge": {
+      "dirt": 0.32,
+      "blood": 0.18
+    }
+  }
+}

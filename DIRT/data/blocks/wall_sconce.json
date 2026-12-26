@@ -1,0 +1,75 @@
+{
+  "id": "wall_sconce",
+  "numericId": 80,
+  "name": "WALL SCONCE",
+  "solid": false,
+  "opaque": false,
+  "shape": "model",
+  "components": {
+    "light_passthrough": true
+  },
+  "flashing": true,
+  "ambient_interval": 4.6,
+  "directional": true,
+  "collisionBox": [],
+  "selectionBox": [
+    0.28,
+    0.18,
+    0,
+    0.72,
+    0.86,
+    0.34
+  ],
+  "lightLevel": 0.98,
+  "lightColor": [
+    1,
+    0.76,
+    0.42
+  ],
+  "tool": "pickaxe",
+  "breakTime": 0.45,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.76,
+        0.61,
+        0.28
+      ],
+      "texture": "wall_sconce_brass.png"
+    },
+    "shade": {
+      "color": [
+        1,
+        0.86,
+        0.56
+      ],
+      "texture": "wall_sconce_shade.png"
+    }
+  },
+  "sounds": {
+    "break": "metal_break",
+    "place": "metal_place",
+    "step": "metal_step"
+  },
+  "itemTexture": "wall_sconce.png",
+  "model": "wall_sconce.geo.json",
+  "acousticReflectance": 0.66,
+  "emitOffset": [
+    0,
+    -0.02,
+    0
+  ],
+  "ambientOffBit": 4,
+  "offBit": 4,
+  "interact": {
+    "type": "toggle_meta_bit",
+    "hudAction": null,
+    "bit": 4,
+    "sound": "flashlight_click"
+  },
+  "placement": {
+    "attachWallFace": true,
+    "wallAttachFlip": true
+  }
+}

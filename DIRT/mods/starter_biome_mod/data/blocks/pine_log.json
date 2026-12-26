@@ -1,0 +1,47 @@
+{
+  "id": "pine_log",
+  "name": "SPRUCE LOG",
+  "solid": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "breakTime": 1.5,
+  "faces": {
+    "top": {
+      "color": [
+        0.58,
+        0.42,
+        0.24
+      ],
+      "texture": "pine_log_top.png"
+    },
+    "bottom": {
+      "color": [
+        0.58,
+        0.42,
+        0.24
+      ],
+      "texture": "pine_log_top.png"
+    },
+    "side": {
+      "color": [
+        0.32,
+        0.22,
+        0.14
+      ],
+      "texture": "pine_log_side.png"
+    }
+  },
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "wood_step"
+  },
+  "acousticReflectance": 0.66,
+  "axisRotatable": true,
+  "placement": {
+    "axisRotatable": true
+  },
+  "tool": "axe",
+  "defaultBreakTime": 2.6,
+  "scaleBreakTimeWithTool": true
+}

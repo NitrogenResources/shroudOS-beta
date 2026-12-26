@@ -1,0 +1,38 @@
+{
+  "id": "prologue_town",
+  "name": "1993 // Oakridge",
+  "dimension": "prologue",
+  "builtin": true,
+  "enabled": true,
+  "floorBlock": "grass",
+  "wallBlock": "stone",
+  "ceilingBlock": "air",
+  "lightBlock": "suburb_lamp_post",
+  "ceilingHeight": 64,
+  "waterLevel": 0,
+  "regionScale": 0.01,
+  "spawnThreshold": 0,
+  "outdoor": true,
+  "rainEligible": true,
+  "weatherMode": "rain",
+  "ambientColor": [
+    0.42,
+    0.31,
+    0.26
+  ],
+  "fogColor": [
+    0.72,
+    0.44,
+    0.3
+  ],
+  "ambientMinGap": 4,
+  "ambientMaxGap": 12,
+  "ambientVolMin": 0.25,
+  "ambientVolMax": 0.42,
+  "ambientFallback": "forest",
+  "wallText": {
+    "enabled": false,
+    "messages": []
+  },
+  "notes": "Early morning sunrise 1990s pine-surrounded town biome for the story prologue."
+}

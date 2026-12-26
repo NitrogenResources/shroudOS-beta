@@ -1,0 +1,36 @@
+{
+  "id": "vance_pocket",
+  "name": "Site B // Annex Pocket",
+  "dimension": "vance_pocket",
+  "builtin": true,
+  "enabled": true,
+  "floorBlock": "concrete",
+  "wallBlock": "cracked_concrete",
+  "ceilingBlock": "red_ceiling",
+  "lightBlock": "red_flashing_light",
+  "ceilingHeight": 14,
+  "waterLevel": 0,
+  "regionScale": 0.01,
+  "spawnThreshold": 0,
+  "outdoor": false,
+  "ambientColor": [
+    0.46,
+    0.24,
+    0.24
+  ],
+  "fogColor": [
+    0.1,
+    0.03,
+    0.03
+  ],
+  "ambientMinGap": 6,
+  "ambientMaxGap": 14,
+  "ambientVolMin": 0.36,
+  "ambientVolMax": 0.52,
+  "ambientFallback": "red",
+  "wallText": {
+    "enabled": false,
+    "messages": []
+  },
+  "notes": "Crimson-lit hybrid of Velum sub-level B1 lab concrete and fractured Backrooms geometry."
+}

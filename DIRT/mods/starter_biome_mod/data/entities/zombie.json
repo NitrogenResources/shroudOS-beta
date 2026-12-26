@@ -1,0 +1,73 @@
+{
+  "id": "zombie",
+  "name": "ZOMBIE",
+  "hostile": true,
+  "humanoid": true,
+  "maxHealth": 20,
+  "speed": 2.1,
+  "chaseSpeed": 3.1,
+  "hitbox": {
+    "width": 0.65,
+    "height": 1.9
+  },
+  "senseMode": "sight",
+  "visionFovDot": 0.1,
+  "bumpDetectRange": 3,
+  "aggroRange": 22,
+  "leashRange": 32,
+  "attack": {
+    "damage": 3,
+    "range": 1.8,
+    "cooldown": 1,
+    "knockback": 4.5
+  },
+  "lightReaction": {
+    "behavior": "sun_burn",
+    "threshold": 0.85,
+    "burnDamagePerSec": 2.5
+  },
+  "spawnRules": {
+    "biomes": [
+      "plains",
+      "forest",
+      "pine_valley",
+      "desert"
+    ],
+    "allowCaveSpawn": true,
+    "maxCount": 6,
+    "weight": 12,
+    "minDistFromPlayer": 16,
+    "maxDistFromPlayer": 46,
+    "minDistFromSpawn": 12,
+    "maxLightLevel": 0.45
+  },
+  "lootTable": [
+    {
+      "itemId": "feather",
+      "min": 0,
+      "max": 2,
+      "chance": 0.5
+    },
+    {
+      "itemId": "iron_ingot",
+      "min": 1,
+      "max": 1,
+      "chance": 0.08
+    }
+  ],
+  "model": "zombie.geo.json",
+  "animation": "zombie.animation.json",
+  "texture": "zombie.png",
+  "animations": {
+    "idle": "animation.zombie.idle",
+    "walk": "animation.zombie.walk",
+    "run": "animation.zombie.run",
+    "attack": "animation.zombie.attack",
+    "death": "animation.zombie.death"
+  },
+  "sounds": {
+    "idle": "zombie_idle",
+    "hurt": "mob_hurt",
+    "death": "mob_hurt"
+  }
+}

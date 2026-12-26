@@ -1,0 +1,17 @@
+{
+  "type": "velum:crafting_shaped",
+  "pattern": [
+    "F",
+    "S",
+    "E"
+  ],
+  "key": {
+    "F": "flint",
+    "S": "stick",
+    "E": "feather"
+  },
+  "result": {
+    "item": "arrow",
+    "count": 4
+  }
+}

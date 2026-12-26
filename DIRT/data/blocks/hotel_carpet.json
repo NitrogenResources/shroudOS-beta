@@ -1,0 +1,29 @@
+{
+  "id": "hotel_carpet",
+  "numericId": 76,
+  "name": "HOTEL CARPET",
+  "solid": true,
+  "opaque": true,
+  "connectedTextures": true,
+  "connectedTexture": "hotel_carpet_connected.png",
+  "tool": "axe",
+  "breakTime": 0.65,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.54,
+        0.14,
+        0.16
+      ],
+      "texture": "hotel_carpet.png"
+    }
+  },
+  "sounds": {
+    "break": "cloth_break",
+    "place": "cloth_place",
+    "step": "cloth_step"
+  },
+  "acousticReflectance": 0.66,
+  "minToolTier": 1
+}

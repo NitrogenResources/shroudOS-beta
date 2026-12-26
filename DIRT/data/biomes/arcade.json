@@ -1,0 +1,61 @@
+{
+  "id": "arcade",
+  "name": "Sub-Sector A1 // Neon Arcade",
+  "dimension": "substructure",
+  "builtin": true,
+  "enabled": true,
+  "floorBlock": "arcade_floor",
+  "wallBlock": "arcade_wall",
+  "ceilingBlock": "arcade_ceiling",
+  "lightBlock": "pink_flashing_light",
+  "pillarBlock": "arcade_trim",
+  "ceilingHeight": 7,
+  "corridorScale": 18,
+  "corridorWidth": 5,
+  "wallDensity": 0.3,
+  "roomChance": 0.7,
+  "pillarDensity": 0.2,
+  "voidChance": 0,
+  "lightSpacing": 6,
+  "propDensity": 0.85,
+  "waterLevel": 0,
+  "regionScale": 0.006,
+  "spawnThreshold": 0.3,
+  "outdoor": false,
+  "ambientColor": [
+    0.18,
+    0.08,
+    0.16
+  ],
+  "fogColor": [
+    0.032,
+    0.012,
+    0.026
+  ],
+  "ambientMinGap": 4,
+  "ambientMaxGap": 13,
+  "ambientVolMin": 0.35,
+  "ambientVolMax": 0.55,
+  "wallText": {
+    "enabled": true,
+    "messages": [
+      "DO NOT INTERRUPT THEM",
+      "INSERT COIN TO BLEED",
+      "IT IS THEIR TURN",
+      "HIGH SCORE OR ELSE",
+      "WAIT IN LINE",
+      "DON'T TOUCH THE CABINET"
+    ]
+  },
+  "runPalette": {
+    "floor": "arcade_floor",
+    "wall": "arcade_wall",
+    "ceiling": "arcade_ceiling",
+    "trim": "arcade_trim",
+    "propHurdle": "arcade_trim",
+    "propTall": "arcade_wall",
+    "propAccent": "arcade_machine",
+    "outdoor": false
+  },
+  "notes": "Neon arcade complex with 2-block-tall cabinets guarded by Facelings."
+}

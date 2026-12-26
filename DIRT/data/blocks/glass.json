@@ -1,0 +1,34 @@
+{
+  "id": "glass",
+  "numericId": 57,
+  "name": "GLASS",
+  "solid": true,
+  "opaque": false,
+  "cullSameNeighbor": true,
+  "connectedTextures": true,
+  "shape": "cube",
+  "components": {
+    "light_passthrough": true
+  },
+  "breakTime": 0.75,
+  "defaultBreakTime": 0.4,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.76,
+        0.92,
+        0.96
+      ],
+      "texture": "glass.png"
+    }
+  },
+  "sounds": {
+    "break": "glass_break",
+    "place": "glass_place",
+    "step": "glass_step"
+  },
+  "acousticSemiTransparent": true,
+  "acousticReflectance": 0.88,
+  "minToolTier": 1
+}

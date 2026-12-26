@@ -1,0 +1,19 @@
+{
+  "id": "tech_server_room",
+  "kind": "procedural",
+  "size": [20, 8, 20],
+  "palette": {
+    "F": { "id": "concrete", "meta": 0 },
+    "W": { "id": "bricks", "meta": 0 },
+    "C": { "id": "power_ceiling", "meta": 0 },
+    "R": { "id": "server_rack", "meta": 0 },
+    "K": { "id": "floppy_console", "meta": 0 }
+  },
+  "blocks": [],
+  "placement": { "enabled": false, "biomes": ["server_room"], "dimension": "main" },
+  "proceduralConfig": {
+    "cellSize": 240,
+    "ceilY": 10,
+    "consoleBayStructure": "server_console_bay"
+  }
+}

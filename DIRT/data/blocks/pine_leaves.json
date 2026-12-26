@@ -1,0 +1,30 @@
+{
+  "id": "pine_leaves",
+  "numericId": 25,
+  "name": "PINE LVS",
+  "solid": true,
+  "opaque": false,
+  "shape": "cube",
+  "components": {
+    "light_passthrough": true
+  },
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.16,
+        0.38,
+        0.2
+      ],
+      "texture": "pine_leaves.png"
+    }
+  },
+  "sounds": {
+    "break": "grass_break",
+    "place": "grass_place",
+    "step": "grass_step"
+  },
+  "acousticSemiTransparent": true,
+  "acousticReflectance": 0.36,
+  "minToolTier": 1
+}

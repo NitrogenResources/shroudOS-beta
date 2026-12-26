@@ -1,0 +1,15 @@
+{
+  "hostileGraceSeconds": 180,
+  "items": [
+    {
+      "slot": 0,
+      "id": "rusty_knife",
+      "count": 1
+    },
+    {
+      "slot": 1,
+      "id": "mre",
+      "count": 3
+    }
+  ]
+}

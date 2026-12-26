@@ -1,0 +1,26 @@
+{
+  "id": "arcade_ceiling",
+  "numericId": 84,
+  "name": "ARCADE CEILING",
+  "solid": true,
+  "opaque": true,
+  "shape": "cube",
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.09,
+        0.1,
+        0.12
+      ],
+      "texture": "arcade_ceiling.png"
+    }
+  },
+  "sounds": {
+    "break": "stone_break",
+    "place": "stone_place",
+    "step": "stone_step"
+  },
+  "acousticReflectance": 0.66,
+  "minToolTier": 1
+}

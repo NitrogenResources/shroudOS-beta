@@ -1,0 +1,75 @@
+{
+  "id": "ocean",
+  "name": "Ocean",
+  "dimension": "overworld",
+  "enabled": true,
+  "outdoor": true,
+  "regionScale": 0.0028,
+  "weatherMode": "rain",
+  "ambientSound": "rain_loop",
+  "floorBlock": "sand",
+  "fluidBlock": "water",
+  "ambientColor": [0.045, 0.048, 0.056],
+  "fogColor": [0.42, 0.64, 0.90],
+  "climate": {
+    "continentMin": 0.0,
+    "continentMax": 0.43,
+    "tempMin": 0.0,
+    "tempMax": 1.0,
+    "humidMin": 0.0,
+    "humidMax": 1.0
+  },
+  "weight": 1.35,
+  "terrain": {
+    "surfaceBlock": "grass",
+    "subsurfaceBlock": "dirt",
+    "underwaterSurfaceBlock": "sand",
+    "shoreBlock": "sand",
+    "shoreAboveWater": 1,
+    "shoreBelowWater": 3,
+    "deepBlock": "stone",
+    "bedrockBlock": "bedrock",
+    "bedrockRough": true,
+    "fluidBlock": "water",
+    "undergroundLavaBlock": "lava",
+    "lavaLevel": 8,
+    "baseHeight": 53.5,
+    "amplitude": 14.5,
+    "frequency": 0.015,
+    "detailAmplitude": 1.5,
+    "detailFrequency": 0.055,
+    "subsurfaceDepth": 3,
+    "waterLevel": 63,
+    "waterPonds": false,
+    "caves": {
+      "enabled": true,
+      "minY": 4,
+      "surfaceMargin": 4,
+      "threshold": 0.165,
+      "frequency": 0.055
+    },
+    "ores": [
+      { "block": "coal_ore", "minY": 5, "maxY": 60, "veinsPerChunk": 14, "veinSize": 9 },
+      { "block": "iron_ore", "minY": 5, "maxY": 52, "veinsPerChunk": 10, "veinSize": 7 },
+      { "block": "gold_ore", "minY": 3, "maxY": 28, "veinsPerChunk": 3, "veinSize": 5 },
+      { "block": "diamond_ore", "minY": 2, "maxY": 16, "veinsPerChunk": 2, "veinSize": 4 }
+    ],
+    "trees": {
+      "enabled": true,
+      "style": "oak",
+      "logBlock": "oak_log",
+      "leafBlock": "oak_leaves",
+      "spacing": 6,
+      "chance": 0.24,
+      "minHeight": 4,
+      "maxHeight": 6,
+      "canopyRadius": 2,
+      "avoidWater": true,
+      "spawnExclusionRadius": 3.5
+    },
+    "scatter": [
+      { "block": "tall_grass", "chance": 0.14, "surfaceBlock": "grass", "avoidWater": true },
+      { "block": "dandelion", "chance": 0.025, "surfaceBlock": "grass", "avoidWater": true }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "warden",
+  "name": "THE WARDEN",
+  "hostile": true,
+  "maxHealth": 54,
+  "knockbackResistance": 0.55,
+  "damage_particle": "blood",
+  "speed": 3.0,
+  "chaseSpeed": 6.35,
+  "hitbox": { "width": 0.80, "height": 2.45 },
+  "senseMode": "sight",
+  "trackThroughWalls": true,
+  "preferDark": false,
+  "searchAtLastKnown": true,
+  "visionFovDot": 0.05,
+  "hearingRange": 38,
+  "bumpDetectRange": 2.8,
+  "loseSightTime": 15.0,
+  "aggroRange": 48,
+  "leashRange": 68,
+  "idleSoundMinGap": 4.0,
+  "idleSoundMaxGap": 8.5,
+  "attack": {
+    "damage": 7,
+    "range": 2.55,
+    "cooldown": 1.15,
+    "knockback": 8.2
+  },
+  "lookReaction": {
+    "behavior": "none"
+  },
+  "lightReaction": {
+    "behavior": "none"
+  },
+  "spawnRules": {
+    "biomes": ["red"],
+    "weight": 0,
+    "spawnChance": 0,
+    "maxCount": 1,
+    "minDistFromPlayer": 20,
+    "maxDistFromPlayer": 44,
+    "minDistFromSpawn": 16
+  },
+  "lootTable": [
+    { "itemId": "adrenaline_shot", "min": 1, "max": 2, "chance": 0.78 },
+    { "itemId": "strobe_flare", "min": 1, "max": 2, "chance": 0.75 },
+    { "itemId": "metal_scraps", "min": 2, "max": 5, "chance": 0.85 },
+    { "itemId": "wires", "min": 2, "max": 4, "chance": 0.82 }
+  ],
+  "model": "warden.geo.json",
+  "animation": "warden.animation.json",
+  "texture": "warden.png",
+  "emissiveAlpha": "cutout",
+  "emissiveIntensity": 1.75,
+  "emissiveAnim": [1, 1.35, 0.94, 0.42],
+  "animations": {
+    "idle": "animation.warden.idle",
+    "walk": "animation.warden.walk",
+    "run": "animation.warden.run",
+    "swim": "animation.warden.swim",
+    "jump": "animation.warden.jump",
+    "airborne": "animation.warden.airborne",
+    "land": "animation.warden.land",
+    "attack": "animation.warden.attack",
+    "frozen": "animation.warden.frozen",
+    "death": "animation.warden.death"
+  },
+  "sounds": {
+    "idle": "warden_idle",
+    "aggro": "warden_aggro",
+    "attack": "warden_attack",
+    "hurt": "warden_hurt",
+    "death": "warden_death"
+  }
+}

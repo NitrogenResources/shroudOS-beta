@@ -1,0 +1,15 @@
+{
+  "id": "computer_desk",
+  "size": [2, 2, 2],
+  "palette": {
+    "D": { "id": "desk", "meta": 0 },
+    "M": { "id": "computer", "meta": 2 },
+    "C": { "id": "chair", "meta": 0 }
+  },
+  "blocks": [
+    { "pos": [0, 0, 0], "key": "D" },
+    { "pos": [1, 0, 0], "key": "D" },
+    { "pos": [0, 1, 0], "key": "M" },
+    { "pos": [0, 0, 1], "key": "C" }
+  ]
+}

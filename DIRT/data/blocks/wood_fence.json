@@ -1,0 +1,59 @@
+{
+  "id": "wood_fence",
+  "numericId": 152,
+  "name": "PICKET FENCE",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "model": "wood_fence.geo.json",
+  "fenceConnect": true,
+  "fenceStyle": "picket",
+  "directional": true,
+  "components": {
+    "light_passthrough": true
+  },
+  "collisionBox": [
+    [
+      0,
+      0,
+      0.375,
+      1,
+      1,
+      0.625
+    ]
+  ],
+  "selectionBox": [
+    [
+      0,
+      0,
+      0.3125,
+      1,
+      1,
+      0.6875
+    ]
+  ],
+  "tool": "axe",
+  "breakTime": 0.7,
+  "defaultBreakTime": 1,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.87,
+        0.85,
+        0.8
+      ],
+      "texture": "wood_fence.png"
+    }
+  },
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "wood_step"
+  },
+  "acousticSemiTransparent": true,
+  "acousticReflectance": 0.64,
+  "placement": {
+    "faceTowardPlayer": true
+  }
+}

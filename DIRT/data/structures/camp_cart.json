@@ -1,0 +1,35 @@
+{
+  "id": "camp_cart",
+  "size": [5, 3, 3],
+  "palette": {
+    "L": { "id": "pine_log", "meta": 2 },
+    "R": { "id": "pine_log", "meta": 1 },
+    "W": { "id": "oak_planks" },
+    "S": { "id": "oak_slab" },
+    "C": { "id": "tent_canvas" }
+  },
+  "blocks": [
+    { "pos": [1, 0, 0], "key": "L" },
+    { "pos": [3, 0, 0], "key": "L" },
+    { "pos": [1, 0, 2], "key": "L" },
+    { "pos": [3, 0, 2], "key": "L" },
+
+    { "pos": [0, 1, 1], "key": "S" },
+    { "pos": [1, 1, 1], "key": "W" },
+    { "pos": [2, 1, 1], "key": "W" },
+    { "pos": [3, 1, 1], "key": "W" },
+    { "pos": [4, 1, 1], "key": "W" },
+    { "pos": [1, 1, 0], "key": "S" },
+    { "pos": [2, 1, 0], "key": "S" },
+    { "pos": [3, 1, 0], "key": "S" },
+    { "pos": [4, 1, 0], "key": "S" },
+    { "pos": [1, 1, 2], "key": "S" },
+    { "pos": [2, 1, 2], "key": "S" },
+    { "pos": [3, 1, 2], "key": "S" },
+    { "pos": [4, 1, 2], "key": "S" },
+
+    { "pos": [2, 2, 1], "key": "W" },
+    { "pos": [3, 2, 1], "key": "R" },
+    { "pos": [4, 2, 1], "key": "C" }
+  ]
+}

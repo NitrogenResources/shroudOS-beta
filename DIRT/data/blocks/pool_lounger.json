@@ -1,0 +1,60 @@
+{
+  "id": "pool_lounger",
+  "numericId": 109,
+  "name": "POOL LOUNGER",
+  "solid": true,
+  "opaque": false,
+  "shape": "model",
+  "components": {
+    "light_passthrough": false
+  },
+  "model": "pool_lounger.geo.json",
+  "directional": true,
+  "collisionBox": [
+    [
+      0.0625,
+      0,
+      0.03125,
+      0.9375,
+      0.4375,
+      0.96875
+    ]
+  ],
+  "selectionBox": [
+    [
+      0.0625,
+      0,
+      0.03125,
+      0.9375,
+      0.78,
+      0.96875
+    ]
+  ],
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.42,
+        0.72,
+        0.88
+      ],
+      "texture": "pool_lounger.png"
+    }
+  },
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "cloth_step"
+  },
+  "acousticSemiTransparent": true,
+  "acousticReflectance": 0.68,
+  "emitOffset": [
+    0,
+    -0.02,
+    0
+  ],
+  "interact": {
+    "type": "sit",
+    "hudAction": "use"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "cubicle_wall",
+  "numericId": 91,
+  "name": "CUBICLE PARTITION",
+  "solid": true,
+  "opaque": true,
+  "tool": "axe",
+  "breakTime": 0.85,
+  "maxStack": 64,
+  "faces": {
+    "all": {
+      "color": [
+        0.35,
+        0.39,
+        0.41
+      ],
+      "texture": "cubicle_wall.png"
+    },
+    "top": {
+      "color": [
+        0.64,
+        0.66,
+        0.68
+      ],
+      "texture": "cubicle_wall_top.png"
+    },
+    "bottom": {
+      "color": [
+        0.28,
+        0.3,
+        0.32
+      ],
+      "texture": "cubicle_wall_top.png"
+    }
+  },
+  "sounds": {
+    "break": "wood_break",
+    "place": "wood_place",
+    "step": "cloth_step"
+  },
+  "acousticReflectance": 0.66,
+  "proceduralWall": true,
+  "minToolTier": 1,
+  "components": {
+    "grunge": {
+      "dirt": 0.38,
+      "blood": 0.08
+    }
+  }
+}
