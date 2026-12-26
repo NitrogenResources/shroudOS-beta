@@ -19,8 +19,27 @@ export function tmpdir(): string {
   return '/tmp';
 }
 
+export function homedir(): string {
+  return '/';
+}
+
+export function endianness(): 'LE' | 'BE' {
+  const buf = new ArrayBuffer(2);
+  new Uint8Array(buf)[0] = 1;
+  return new Uint16Array(buf)[0] === 1 ? 'LE' : 'BE';
+}
+
 export function networkInterfaces() {
   return {};
 }
 
-export default { availableParallelism, cpus, platform, arch, tmpdir, networkInterfaces };
+export default {
+  availableParallelism,
+  cpus,
+  platform,
+  arch,
+  tmpdir,
+  homedir,
+  endianness,
+  networkInterfaces,
+};
